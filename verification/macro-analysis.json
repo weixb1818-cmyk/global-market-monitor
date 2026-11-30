@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T00:16:44.278873+00:00",
+  "generated_at": "2026-11-30T00:46:21.167821+00:00",
   "thresholds": {
     "dxy_pct": 1.0,
     "real_bp": 15,
@@ -803,6 +803,91 @@
             "20": {
               "status": "pending",
               "available_closes": 1,
+              "needed_closes": 21
+            }
+          }
+        }
+      },
+      {
+        "commit": "c75c1742d51d21ee3da0a72f0b97b8e7a31bdc6f",
+        "available_at": "2026-11-30T00:17:23+00:00",
+        "macro": {
+          "complete": true,
+          "mode": "full",
+          "missing": [],
+          "signal_dates": {
+            "dxy": "2026-11-27",
+            "real10y": "2026-11-25",
+            "us2y": "2026-11-25",
+            "hy": "2026-11-26",
+            "vix": "2026-11-26"
+          },
+          "risk_alerts": [
+            {
+              "id": "vix",
+              "as_of": "2026-11-26",
+              "value": 26.8,
+              "unit": "点",
+              "message": "波动率处于较高水平"
+            }
+          ],
+          "state": "金融压力扩散",
+          "reason": "信用利差与波动率共同上升，市场防御需求增强",
+          "uncertainty": "信用或波动风险仍处高位",
+          "signals": [
+            "美元 +2.03% · 2026-11-27",
+            "实际利率 +9bp · 2026-11-25",
+            "HY +51bp · 2026-11-26 / VIX +9.6点 · 2026-11-26"
+          ]
+        },
+        "input_dates": {
+          "dxy": "2026-11-27",
+          "us2y": "2026-11-25",
+          "real10y": "2026-11-25",
+          "vix": "2026-11-26",
+          "hy": "2026-11-26"
+        },
+        "input_statuses": {
+          "dxy": "ok",
+          "us2y": "ok",
+          "real10y": "ok",
+          "vix": "ok",
+          "hy": "ok"
+        },
+        "outcomes": {
+          "sp500": {
+            "5": {
+              "status": "pending",
+              "available_closes": 0,
+              "needed_closes": 6
+            },
+            "20": {
+              "status": "pending",
+              "available_closes": 0,
+              "needed_closes": 21
+            }
+          },
+          "nasdaq100": {
+            "5": {
+              "status": "pending",
+              "available_closes": 0,
+              "needed_closes": 6
+            },
+            "20": {
+              "status": "pending",
+              "available_closes": 0,
+              "needed_closes": 21
+            }
+          },
+          "btc": {
+            "5": {
+              "status": "pending",
+              "available_closes": 0,
+              "needed_closes": 6
+            },
+            "20": {
+              "status": "pending",
+              "available_closes": 0,
               "needed_closes": 21
             }
           }

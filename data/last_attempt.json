@@ -1,14 +1,14 @@
 {
-  "at": "2026-11-30T00:15:54.092081+00:00",
-  "status": "partial",
-  "message": "1 项来源未更新",
+  "at": "2026-11-30T00:45:38.706883+00:00",
+  "status": "ok",
+  "message": "更新完成",
   "update_context": {
     "event": "workflow_dispatch",
     "schedule": null,
-    "run_url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/46327762923",
+    "run_url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/46330758319",
     "origin": "host_cron",
-    "planned_at": "2026-11-30T08:15:00+08:00",
-    "requested_at": "2026-11-30T00:15:02.102846+00:00",
-    "dispatch_id": "2026-11-30_0815-c546c7e67382"
+    "planned_at": "2026-11-30T08:45:00+08:00",
+    "requested_at": "2026-11-30T00:45:01.284900+00:00",
+    "dispatch_id": "2026-11-30_0845-519e83efcb27"
   }
 }
