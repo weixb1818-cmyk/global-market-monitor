@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:16:37.245926+00:00",
+  "generated_at": "2026-11-30T00:16:44.278873+00:00",
   "thresholds": {
     "dxy_pct": 1.0,
     "real_bp": 15,
@@ -18,7 +18,7 @@
     "macro_date_gap_days": 3
   },
   "thresholds_sha256": "fbe8f2bd1bb11b5f5e92701c4c4613ebd51cb2acbed114d50f3c686c5a84bd1c",
-  "history_sha256": "3ccf825016a8ec9bf7bc0801cd766920180a4a27b605d4af8abcbe419908c084",
+  "history_sha256": "90592f2aaa0e3b154f6fab16a345fc8b4fb0d7d79816ecd5b55c50348595fc15",
   "strict_archived_availability": {
     "method": "Earliest archived snapshot each Beijing day; available=max(generated_at, Git commit time). New status boundary applied to then-archived inputs. No backfilled historical series used to create old signals.",
     "signals": [
@@ -107,7 +107,7 @@
             },
             "20": {
               "status": "pending",
-              "available_closes": 7,
+              "available_closes": 9,
               "needed_closes": 21
             }
           }
@@ -197,7 +197,7 @@
             },
             "20": {
               "status": "pending",
-              "available_closes": 7,
+              "available_closes": 9,
               "needed_closes": 21
             }
           }
@@ -276,13 +276,18 @@
           },
           "btc": {
             "5": {
-              "status": "pending",
-              "available_closes": 5,
-              "needed_closes": 6
+              "status": "mature",
+              "entry_date": "2026-11-23",
+              "end_date": "2026-11-28",
+              "entry_value": 61227.54737867492,
+              "end_value": 59331.44831840097,
+              "return_pct": -3.0968071422935117,
+              "max_adverse_from_entry_pct": -3.0968071422935117,
+              "max_close_drawdown_pct": -3.0968071422935117
             },
             "20": {
               "status": "pending",
-              "available_closes": 5,
+              "available_closes": 7,
               "needed_closes": 21
             }
           }
@@ -361,13 +366,18 @@
           },
           "btc": {
             "5": {
-              "status": "pending",
-              "available_closes": 4,
-              "needed_closes": 6
+              "status": "mature",
+              "entry_date": "2026-11-24",
+              "end_date": "2026-11-29",
+              "entry_value": 59758.920537549915,
+              "end_value": 59962.53877745269,
+              "return_pct": 0.34073279448685323,
+              "max_adverse_from_entry_pct": -0.7153278795930307,
+              "max_close_drawdown_pct": -1.9483422089021096
             },
             "20": {
               "status": "pending",
-              "available_closes": 4,
+              "available_closes": 6,
               "needed_closes": 21
             }
           }
@@ -447,12 +457,12 @@
           "btc": {
             "5": {
               "status": "pending",
-              "available_closes": 3,
+              "available_closes": 5,
               "needed_closes": 6
             },
             "20": {
               "status": "pending",
-              "available_closes": 3,
+              "available_closes": 5,
               "needed_closes": 21
             }
           }
@@ -532,12 +542,12 @@
           "btc": {
             "5": {
               "status": "pending",
-              "available_closes": 2,
+              "available_closes": 4,
               "needed_closes": 6
             },
             "20": {
               "status": "pending",
-              "available_closes": 2,
+              "available_closes": 4,
               "needed_closes": 21
             }
           }
@@ -617,12 +627,12 @@
           "btc": {
             "5": {
               "status": "pending",
-              "available_closes": 1,
+              "available_closes": 3,
               "needed_closes": 6
             },
             "20": {
               "status": "pending",
-              "available_closes": 1,
+              "available_closes": 3,
               "needed_closes": 21
             }
           }
@@ -702,6 +712,67 @@
           "btc": {
             "5": {
               "status": "pending",
+              "available_closes": 2,
+              "needed_closes": 6
+            },
+            "20": {
+              "status": "pending",
+              "available_closes": 2,
+              "needed_closes": 21
+            }
+          }
+        }
+      },
+      {
+        "commit": "5a930d812472f58d49f430631af4c682c97232e6",
+        "available_at": "2026-11-29T00:17:28+00:00",
+        "macro": {
+          "complete": true,
+          "mode": "full",
+          "missing": [],
+          "signal_dates": {
+            "dxy": "2026-11-27",
+            "real10y": "2026-11-25",
+            "us2y": "2026-11-25",
+            "hy": "2026-11-26",
+            "vix": "2026-11-26"
+          },
+          "risk_alerts": [
+            {
+              "id": "vix",
+              "as_of": "2026-11-26",
+              "value": 26.8,
+              "unit": "点",
+              "message": "波动率处于较高水平"
+            }
+          ],
+          "state": "金融压力扩散",
+          "reason": "信用利差与波动率共同上升，市场防御需求增强",
+          "uncertainty": "信用或波动风险仍处高位",
+          "signals": [
+            "美元 +2.03% · 2026-11-27",
+            "实际利率 +9bp · 2026-11-25",
+            "HY +51bp · 2026-11-26 / VIX +9.6点 · 2026-11-26"
+          ]
+        },
+        "input_dates": {
+          "dxy": "2026-11-27",
+          "us2y": "2026-11-25",
+          "real10y": "2026-11-25",
+          "vix": "2026-11-26",
+          "hy": "2026-11-26"
+        },
+        "input_statuses": {
+          "dxy": "ok",
+          "us2y": "ok",
+          "real10y": "ok",
+          "vix": "ok",
+          "hy": "ok"
+        },
+        "outcomes": {
+          "sp500": {
+            "5": {
+              "status": "pending",
               "available_closes": 0,
               "needed_closes": 6
             },
@@ -710,11 +781,35 @@
               "available_closes": 0,
               "needed_closes": 21
             }
+          },
+          "nasdaq100": {
+            "5": {
+              "status": "pending",
+              "available_closes": 0,
+              "needed_closes": 6
+            },
+            "20": {
+              "status": "pending",
+              "available_closes": 0,
+              "needed_closes": 21
+            }
+          },
+          "btc": {
+            "5": {
+              "status": "pending",
+              "available_closes": 1,
+              "needed_closes": 6
+            },
+            "20": {
+              "status": "pending",
+              "available_closes": 1,
+              "needed_closes": 21
+            }
           }
         }
       }
     ],
-    "mature_outcomes": 2,
+    "mature_outcomes": 4,
     "limitation": "Before snapshot archival there is no publication-vintage evidence for all five inputs. Daily close drawdown is not intraday drawdown; next complete close is a reference, not an executable trade."
   },
   "descriptive_current_vintage": {
@@ -927,12 +1022,12 @@
             "asset": "btc",
             "horizon": 5,
             "state": "金融压力扩散",
-            "n_daily_overlapping": 12,
-            "n_state_transitions": 4,
-            "mean_max_drawdown_pct": -6.338496260729411,
-            "median_max_drawdown_pct": -4.920766181692693,
+            "n_daily_overlapping": 14,
+            "n_state_transitions": 5,
+            "mean_max_drawdown_pct": -5.79336460571061,
+            "median_max_drawdown_pct": -4.87042315915473,
             "label_drawdown_threshold_pct": -3.0,
-            "risk_event_count": 11
+            "risk_event_count": 12
           },
           {
             "asset": "btc",
@@ -971,12 +1066,12 @@
             "asset": "btc",
             "horizon": 20,
             "state": "金融压力扩散",
-            "n_daily_overlapping": 10,
-            "n_state_transitions": 3,
-            "mean_max_drawdown_pct": -18.93699415336475,
+            "n_daily_overlapping": 11,
+            "n_state_transitions": 4,
+            "mean_max_drawdown_pct": -19.202181622503495,
             "median_max_drawdown_pct": -21.10645318577329,
             "label_drawdown_threshold_pct": -5.0,
-            "risk_event_count": 10
+            "risk_event_count": 11
           },
           {
             "asset": "btc",
@@ -7315,9 +7410,14 @@
                   "max_close_drawdown_pct": -14.809365802044672
                 },
                 "20": {
-                  "status": "pending",
-                  "available_closes": 19,
-                  "needed_closes": 21
+                  "status": "mature",
+                  "entry_date": "2026-11-09",
+                  "end_date": "2026-11-29",
+                  "entry_value": 75266.76731147344,
+                  "end_value": 59962.53877745269,
+                  "return_pct": -20.333314530020765,
+                  "max_adverse_from_entry_pct": -21.85405631389098,
+                  "max_close_drawdown_pct": -21.85405631389098
                 }
               }
             }
@@ -7394,7 +7494,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 18,
+                  "available_closes": 20,
                   "needed_closes": 21
                 }
               }
@@ -7472,7 +7572,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 17,
+                  "available_closes": 19,
                   "needed_closes": 21
                 }
               }
@@ -7550,7 +7650,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 16,
+                  "available_closes": 18,
                   "needed_closes": 21
                 }
               }
@@ -7628,7 +7728,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 15,
+                  "available_closes": 17,
                   "needed_closes": 21
                 }
               }
@@ -7706,7 +7806,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 12,
+                  "available_closes": 14,
                   "needed_closes": 21
                 }
               }
@@ -7784,7 +7884,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 11,
+                  "available_closes": 13,
                   "needed_closes": 21
                 }
               }
@@ -7862,7 +7962,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 10,
+                  "available_closes": 12,
                   "needed_closes": 21
                 }
               }
@@ -7935,7 +8035,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 9,
+                  "available_closes": 11,
                   "needed_closes": 21
                 }
               }
@@ -8003,7 +8103,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 8,
+                  "available_closes": 10,
                   "needed_closes": 21
                 }
               }
@@ -8060,13 +8160,18 @@
               },
               "btc": {
                 "5": {
-                  "status": "pending",
-                  "available_closes": 5,
-                  "needed_closes": 6
+                  "status": "mature",
+                  "entry_date": "2026-11-23",
+                  "end_date": "2026-11-28",
+                  "entry_value": 61227.54737867492,
+                  "end_value": 59331.44831840097,
+                  "return_pct": -3.0968071422935117,
+                  "max_adverse_from_entry_pct": -3.0968071422935117,
+                  "max_close_drawdown_pct": -3.0968071422935117
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 5,
+                  "available_closes": 7,
                   "needed_closes": 21
                 }
               }
@@ -8123,13 +8228,18 @@
               },
               "btc": {
                 "5": {
-                  "status": "pending",
-                  "available_closes": 4,
-                  "needed_closes": 6
+                  "status": "mature",
+                  "entry_date": "2026-11-24",
+                  "end_date": "2026-11-29",
+                  "entry_value": 59758.920537549915,
+                  "end_value": 59962.53877745269,
+                  "return_pct": 0.34073279448685323,
+                  "max_adverse_from_entry_pct": -0.7153278795930307,
+                  "max_close_drawdown_pct": -1.9483422089021096
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 4,
+                  "available_closes": 6,
                   "needed_closes": 21
                 }
               }
@@ -8187,12 +8297,12 @@
               "btc": {
                 "5": {
                   "status": "pending",
-                  "available_closes": 3,
+                  "available_closes": 5,
                   "needed_closes": 6
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 3,
+                  "available_closes": 5,
                   "needed_closes": 21
                 }
               }
@@ -8427,12 +8537,12 @@
             "asset": "btc",
             "horizon": 5,
             "state": "中性/信号分歧",
-            "n_daily_overlapping": 19,
-            "n_state_transitions": 8,
-            "mean_max_drawdown_pct": -3.212516036335987,
-            "median_max_drawdown_pct": -2.6718086692710363,
+            "n_daily_overlapping": 20,
+            "n_state_transitions": 9,
+            "mean_max_drawdown_pct": -3.2067305916338635,
+            "median_max_drawdown_pct": -2.8605461799443344,
             "label_drawdown_threshold_pct": -3.0,
-            "risk_event_count": 9
+            "risk_event_count": 10
           },
           {
             "asset": "btc",
@@ -8460,10 +8570,10 @@
             "asset": "btc",
             "horizon": 5,
             "state": "金融压力扩散",
-            "n_daily_overlapping": 10,
-            "n_state_transitions": 4,
-            "mean_max_drawdown_pct": -8.070406081413918,
-            "median_max_drawdown_pct": -6.352689135676542,
+            "n_daily_overlapping": 11,
+            "n_state_transitions": 5,
+            "mean_max_drawdown_pct": -7.513854820276481,
+            "median_max_drawdown_pct": -5.616738176885527,
             "label_drawdown_threshold_pct": -3.0,
             "risk_event_count": 10
           },
@@ -8515,12 +8625,12 @@
             "asset": "btc",
             "horizon": 20,
             "state": "金融压力扩散",
-            "n_daily_overlapping": 7,
-            "n_state_transitions": 3,
-            "mean_max_drawdown_pct": -20.073817157542766,
+            "n_daily_overlapping": 8,
+            "n_state_transitions": 4,
+            "mean_max_drawdown_pct": -20.29634705208629,
             "median_max_drawdown_pct": -21.10645318577329,
             "label_drawdown_threshold_pct": -5.0,
-            "risk_event_count": 7
+            "risk_event_count": 8
           },
           {
             "asset": "btc",
@@ -14755,9 +14865,14 @@
                   "max_close_drawdown_pct": -14.809365802044672
                 },
                 "20": {
-                  "status": "pending",
-                  "available_closes": 19,
-                  "needed_closes": 21
+                  "status": "mature",
+                  "entry_date": "2026-11-09",
+                  "end_date": "2026-11-29",
+                  "entry_value": 75266.76731147344,
+                  "end_value": 59962.53877745269,
+                  "return_pct": -20.333314530020765,
+                  "max_adverse_from_entry_pct": -21.85405631389098,
+                  "max_close_drawdown_pct": -21.85405631389098
                 }
               }
             }
@@ -14834,7 +14949,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 18,
+                  "available_closes": 20,
                   "needed_closes": 21
                 }
               }
@@ -14912,7 +15027,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 17,
+                  "available_closes": 19,
                   "needed_closes": 21
                 }
               }
@@ -14986,7 +15101,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 16,
+                  "available_closes": 18,
                   "needed_closes": 21
                 }
               }
@@ -15060,7 +15175,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 15,
+                  "available_closes": 17,
                   "needed_closes": 21
                 }
               }
@@ -15138,7 +15253,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 12,
+                  "available_closes": 14,
                   "needed_closes": 21
                 }
               }
@@ -15216,7 +15331,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 11,
+                  "available_closes": 13,
                   "needed_closes": 21
                 }
               }
@@ -15294,7 +15409,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 10,
+                  "available_closes": 12,
                   "needed_closes": 21
                 }
               }
@@ -15363,7 +15478,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 9,
+                  "available_closes": 11,
                   "needed_closes": 21
                 }
               }
@@ -15427,7 +15542,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 8,
+                  "available_closes": 10,
                   "needed_closes": 21
                 }
               }
@@ -15484,13 +15599,18 @@
               },
               "btc": {
                 "5": {
-                  "status": "pending",
-                  "available_closes": 5,
-                  "needed_closes": 6
+                  "status": "mature",
+                  "entry_date": "2026-11-23",
+                  "end_date": "2026-11-28",
+                  "entry_value": 61227.54737867492,
+                  "end_value": 59331.44831840097,
+                  "return_pct": -3.0968071422935117,
+                  "max_adverse_from_entry_pct": -3.0968071422935117,
+                  "max_close_drawdown_pct": -3.0968071422935117
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 5,
+                  "available_closes": 7,
                   "needed_closes": 21
                 }
               }
@@ -15547,13 +15667,18 @@
               },
               "btc": {
                 "5": {
-                  "status": "pending",
-                  "available_closes": 4,
-                  "needed_closes": 6
+                  "status": "mature",
+                  "entry_date": "2026-11-24",
+                  "end_date": "2026-11-29",
+                  "entry_value": 59758.920537549915,
+                  "end_value": 59962.53877745269,
+                  "return_pct": 0.34073279448685323,
+                  "max_adverse_from_entry_pct": -0.7153278795930307,
+                  "max_close_drawdown_pct": -1.9483422089021096
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 4,
+                  "available_closes": 6,
                   "needed_closes": 21
                 }
               }
@@ -15611,12 +15736,12 @@
               "btc": {
                 "5": {
                   "status": "pending",
-                  "available_closes": 3,
+                  "available_closes": 5,
                   "needed_closes": 6
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 3,
+                  "available_closes": 5,
                   "needed_closes": 21
                 }
               }
