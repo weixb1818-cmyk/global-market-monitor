@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T00:15:58.313777+00:00",
+  "generated_at": "2026-12-01T16:11:15.865906+00:00",
   "timezone": "Asia/Tokyo",
   "indicators": [
     {
@@ -15,10 +15,10 @@
       "series_definition": "sina-diniw-dxy-daily-v1",
       "source_url": "https://finance.sina.com.cn/money/forex/hq/DINIW.shtml",
       "quote_note": "新浪DINIW美元指数日线；非DX期货、非其他美元指数。保守排除纽约当日未确认日线。",
-      "value": 104.0378,
-      "change_1": 0.24512590645517918,
-      "change_20": 2.03095318186588,
-      "as_of": "2026-11-27",
+      "value": 104.4323,
+      "change_1": 0.3791891024223837,
+      "change_20": 2.5900897582118,
+      "as_of": "2026-11-30",
       "observation_count": 120,
       "source": "新浪财经 / DINIW / 美元指数日线，非DX期货",
       "status": "ok",
@@ -129,15 +129,15 @@
       "unit": "点",
       "kind": "points",
       "calendar": "nyse",
-      "value": 23.81,
-      "change_1": -2.990000000000002,
-      "change_20": 4.389999999999997,
-      "as_of": "2026-11-27",
-      "observation_count": 100,
+      "value": 21.96,
+      "change_1": -1.8499999999999979,
+      "change_20": 0.8100000000000023,
+      "as_of": "2026-11-30",
+      "observation_count": 101,
       "source": "FRED / VIXCLS",
       "status": "ok",
       "error": null,
-      "interpretation": "波动率预期上升，风险偏好降温"
+      "interpretation": "波动预期变化有限，关注市场风险"
     },
     {
       "id": "hy",
@@ -167,11 +167,11 @@
       "unit": "点",
       "kind": "price",
       "calendar": "nyse",
-      "value": 7297.49,
-      "change_1": 1.5970139695215435,
-      "change_20": -5.477702551295993,
-      "as_of": "2026-11-27",
-      "observation_count": 98,
+      "value": 7344.73,
+      "change_1": 0.6473458682368927,
+      "change_20": -3.1047206688064932,
+      "as_of": "2026-11-30",
+      "observation_count": 99,
       "source": "FRED / SP500",
       "status": "ok",
       "error": null,
@@ -186,11 +186,11 @@
       "unit": "点",
       "kind": "price",
       "calendar": "nyse",
-      "value": 26726.39,
-      "change_1": 2.6087173521609053,
-      "change_20": -9.101671932090149,
-      "as_of": "2026-11-27",
-      "observation_count": 98,
+      "value": 27065.43,
+      "change_1": 1.2685589037651601,
+      "change_20": -4.6483247225192255,
+      "as_of": "2026-11-30",
+      "observation_count": 99,
       "source": "FRED / NASDAQ100",
       "status": "ok",
       "error": null,
@@ -209,9 +209,9 @@
       "source_url": "https://frankfurter.dev/",
       "source_label": null,
       "quote_note": "多源合成参考价，非现货收盘或COMEX期货；上游可能不同日。",
-      "value": 3641.35,
-      "change_1": 1.180089361134562,
-      "change_20": -10.814398624503719,
+      "value": 3641.48,
+      "change_1": 1.1837015960521002,
+      "change_20": -10.811214605340824,
       "as_of": "2026-11-30",
       "observation_count": 120,
       "source": "Frankfurter / XAU/USD / 多源合成参考价，非收盘",
@@ -268,17 +268,16 @@
         },
         {
           "provider": "PMA",
-          "date": "2026-11-29"
+          "date": "2026-11-30"
         }
       ],
       "component_dates": [
         "2026-11-22",
         "2026-11-27",
-        "2026-11-29",
         "2026-11-30"
       ],
       "mixed_component_dates": true,
-      "warning": "合成参考价混合不同来源日期：2026-11-22,2026-11-27,2026-11-29,2026-11-30；历史可能修订",
+      "warning": "合成参考价混合不同来源日期：2026-11-22,2026-11-27,2026-11-30；历史可能修订",
       "interpretation": "合成参考近20期下跌；成分日期混合，历史可能修订"
     },
     {
@@ -322,10 +321,10 @@
       "as_of": "2026-11-27",
       "observation_count": 105,
       "source": "东方财富 / 101.HG00Y / COMEX铜日线；供数方换月序列",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "东方财富铜品种或报价单位不符",
       "warning": "换月口径未完全核实；跨换月历史变化谨慎解读",
-      "interpretation": "近20期下跌，换月口径未完全核实，跨期变化谨慎解读"
+      "interpretation": "本轮获取失败或状态未核实；仅保留历史，截至2026-11-27"
     },
     {
       "id": "btc",
@@ -336,11 +335,11 @@
       "unit": "USD",
       "kind": "price",
       "calendar": "crypto",
-      "value": 59962.53877745269,
-      "change_1": 1.06366939782927,
-      "change_20": -20.333314530020765,
-      "as_of": "2026-11-29",
-      "observation_count": 100,
+      "value": 59551.72759038619,
+      "change_1": -0.6851130646605919,
+      "change_20": -19.220331900682186,
+      "as_of": "2026-11-30",
+      "observation_count": 101,
       "source": "CoinGecko / UTC 00:00",
       "status": "ok",
       "error": null,
@@ -355,11 +354,11 @@
       "unit": "USD",
       "kind": "price",
       "calendar": "crypto",
-      "value": 1654.8389922644114,
-      "change_1": 0.5287988174472069,
-      "change_20": -22.38593674022804,
-      "as_of": "2026-11-29",
-      "observation_count": 100,
+      "value": 1663.6669361372897,
+      "change_1": 0.5334624041459346,
+      "change_20": -18.858909060352435,
+      "as_of": "2026-11-30",
+      "observation_count": 101,
       "source": "CoinGecko / UTC 00:00",
       "status": "ok",
       "error": null,
@@ -399,9 +398,9 @@
       "series_definition": "cnh-blended-reference-v1",
       "source_url": "https://frankfurter.dev/currencies/cnh/",
       "quote_note": "准确CNH离岸人民币，多源合成参考汇率，非纽约收盘；上游可能不同日。",
-      "value": 6.6506,
-      "change_1": -0.04959497437593274,
-      "change_20": -0.1920941261218001,
+      "value": 6.6504,
+      "change_1": -0.05260073039871083,
+      "change_20": -0.19509559684245392,
       "as_of": "2026-11-30",
       "observation_count": 120,
       "source": "Frankfurter / USD/CNH / 多源合成参考价，非收盘",
@@ -418,7 +417,7 @@
         },
         {
           "provider": "BCRA",
-          "date": "2026-11-27"
+          "date": "2026-11-30"
         },
         {
           "provider": "BI",
@@ -442,11 +441,9 @@
         }
       ],
       "component_dates": [
-        "2026-11-27",
         "2026-11-30"
       ],
-      "mixed_component_dates": true,
-      "warning": "合成参考价混合不同来源日期：2026-11-27,2026-11-30；历史可能修订",
+      "mixed_component_dates": false,
       "interpretation": "美元相对离岸人民币贬值，关注汇率波动"
     }
   ],
@@ -455,20 +452,20 @@
     "mode": "full",
     "missing": [],
     "signal_dates": {
-      "dxy": "2026-11-27",
+      "dxy": "2026-11-30",
       "real10y": "2026-11-27",
       "us2y": "2026-11-27",
       "hy": "2026-11-27",
-      "vix": "2026-11-27"
+      "vix": "2026-11-30"
     },
     "risk_alerts": [],
     "state": "中性/信号分歧",
-    "reason": "美元走强、实际利率变化有限；信用或波动恶化，信号未形成一致方向",
+    "reason": "美元走强、实际利率变化有限；信用和波动未显著恶化，信号未形成一致方向",
     "uncertainty": "信用利差暂未显著恶化",
     "signals": [
-      "美元 +2.03% · 2026-11-27",
+      "美元 +2.59% · 2026-11-30",
       "实际利率 +12bp · 2026-11-27",
-      "HY +24bp · 2026-11-27 / VIX +4.4点 · 2026-11-27"
+      "HY +24bp · 2026-11-27 / VIX +0.8点 · 2026-11-30"
     ]
   },
   "limited_macro": {
@@ -481,16 +478,16 @@
       "real10y": "2026-11-27",
       "us2y": "2026-11-27",
       "hy": "2026-11-27",
-      "vix": "2026-11-27"
+      "vix": "2026-11-30"
     },
     "risk_alerts": [],
     "state": "有限风险提示",
-    "reason": "波动率上升，风险偏好降温；信用尚未共同恶化",
+    "reason": "信用与波动未共同恶化；不能据此确认整体宽松",
     "uncertainty": "DXY异常、缺失或过期，结论不完整；不判断美元相关整体金融条件",
     "signals": [
       "实际利率 +12bp · 2026-11-27",
       "HY +24bp · 2026-11-27",
-      "VIX +4.4点 · 2026-11-27"
+      "VIX +0.8点 · 2026-11-30"
     ]
   },
   "risk_alerts": [],
@@ -5616,14 +5613,14 @@
       "2027-11-11"
     ]
   },
-  "sources_failed": 0,
+  "sources_failed": 1,
   "update_context": {
-    "event": "workflow_dispatch",
-    "schedule": null,
-    "run_url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/46543623567",
-    "origin": "host_cron",
-    "planned_at": "2026-12-01T08:15:00+08:00",
-    "requested_at": "2026-12-01T00:15:01.651035+00:00",
-    "dispatch_id": "2026-12-01_0815-642d4b8e9358"
+    "event": "schedule",
+    "schedule": "15 0 * * *",
+    "run_url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/46687937872",
+    "origin": "github_schedule",
+    "planned_at": null,
+    "requested_at": null,
+    "dispatch_id": null
   }
 }
