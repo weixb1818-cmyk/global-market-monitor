@@ -5414,64 +5414,6 @@
     ],
     "gold": [
       {
-        "date": "2026-08-02",
-        "value": 4068.3,
-        "components": [
-          {
-            "provider": "BCBO",
-            "date": "2026-07-31"
-          },
-          {
-            "provider": "BCP",
-            "date": "2026-07-31"
-          },
-          {
-            "provider": "BNR",
-            "date": "2026-07-31"
-          },
-          {
-            "provider": "BOM",
-            "date": "2026-08-02"
-          },
-          {
-            "provider": "CBA",
-            "date": "2026-07-31"
-          },
-          {
-            "provider": "CBAR",
-            "date": "2026-07-31"
-          },
-          {
-            "provider": "CBO",
-            "date": "2026-08-02"
-          },
-          {
-            "provider": "CBR",
-            "date": "2026-07-31"
-          },
-          {
-            "provider": "CBSL",
-            "date": "2026-07-31"
-          },
-          {
-            "provider": "NBM",
-            "date": "2026-07-31"
-          },
-          {
-            "provider": "NBP",
-            "date": "2026-07-31"
-          },
-          {
-            "provider": "NBU",
-            "date": "2026-07-31"
-          },
-          {
-            "provider": "PMA",
-            "date": "2026-08-02"
-          }
-        ]
-      },
-      {
         "date": "2026-08-03",
         "value": 4050.34,
         "components": [
@@ -11969,7 +11911,7 @@
       },
       {
         "date": "2026-11-23",
-        "value": 3604.71,
+        "value": 3608.55,
         "components": [
           {
             "provider": "BCBO",
@@ -11985,7 +11927,7 @@
           },
           {
             "provider": "BOM",
-            "date": "2026-11-22"
+            "date": "2026-11-23"
           },
           {
             "provider": "CBA",
@@ -12027,7 +11969,7 @@
       },
       {
         "date": "2026-11-24",
-        "value": 3612.67,
+        "value": 3616.72,
         "components": [
           {
             "provider": "BCBO",
@@ -12043,7 +11985,7 @@
           },
           {
             "provider": "BOM",
-            "date": "2026-11-22"
+            "date": "2026-11-24"
           },
           {
             "provider": "CBA",
@@ -12085,7 +12027,7 @@
       },
       {
         "date": "2026-11-25",
-        "value": 3577.12,
+        "value": 3573.53,
         "components": [
           {
             "provider": "BCBO",
@@ -12101,7 +12043,7 @@
           },
           {
             "provider": "BOM",
-            "date": "2026-11-22"
+            "date": "2026-11-25"
           },
           {
             "provider": "CBA",
@@ -12143,7 +12085,7 @@
       },
       {
         "date": "2026-11-26",
-        "value": 3559.79,
+        "value": 3556.52,
         "components": [
           {
             "provider": "BCBO",
@@ -12159,7 +12101,7 @@
           },
           {
             "provider": "BOM",
-            "date": "2026-11-22"
+            "date": "2026-11-26"
           },
           {
             "provider": "CBA",
@@ -12201,7 +12143,7 @@
       },
       {
         "date": "2026-11-27",
-        "value": 3589.42,
+        "value": 3595.19,
         "components": [
           {
             "provider": "BCBO",
@@ -12217,7 +12159,65 @@
           },
           {
             "provider": "BOM",
-            "date": "2026-11-22"
+            "date": "2026-11-27"
+          },
+          {
+            "provider": "CBA",
+            "date": "2026-11-27"
+          },
+          {
+            "provider": "CBAR",
+            "date": "2026-11-27"
+          },
+          {
+            "provider": "CBO",
+            "date": "2026-11-24"
+          },
+          {
+            "provider": "CBR",
+            "date": "2026-11-27"
+          },
+          {
+            "provider": "CBSL",
+            "date": "2026-11-27"
+          },
+          {
+            "provider": "NBM",
+            "date": "2026-11-27"
+          },
+          {
+            "provider": "NBP",
+            "date": "2026-11-27"
+          },
+          {
+            "provider": "NBU",
+            "date": "2026-11-27"
+          },
+          {
+            "provider": "PMA",
+            "date": "2026-11-26"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-28",
+        "value": 3594.16,
+        "components": [
+          {
+            "provider": "BCBO",
+            "date": "2026-11-27"
+          },
+          {
+            "provider": "BCP",
+            "date": "2026-11-27"
+          },
+          {
+            "provider": "BNR",
+            "date": "2026-11-27"
+          },
+          {
+            "provider": "BOM",
+            "date": "2026-11-28"
           },
           {
             "provider": "CBA",
@@ -12259,7 +12259,7 @@
       },
       {
         "date": "2026-11-29",
-        "value": 3598.88,
+        "value": 3603.68,
         "components": [
           {
             "provider": "BCBO",
@@ -12275,7 +12275,7 @@
           },
           {
             "provider": "BOM",
-            "date": "2026-11-22"
+            "date": "2026-11-29"
           },
           {
             "provider": "CBA",
@@ -12317,7 +12317,7 @@
       },
       {
         "date": "2026-11-30",
-        "value": 3641.48,
+        "value": 3658.42,
         "components": [
           {
             "provider": "BCBO",
@@ -12333,7 +12333,7 @@
           },
           {
             "provider": "BOM",
-            "date": "2026-11-22"
+            "date": "2026-11-30"
           },
           {
             "provider": "CBA",
@@ -12346,10 +12346,6 @@
           {
             "provider": "CBO",
             "date": "2026-11-30"
-          },
-          {
-            "provider": "CBR",
-            "date": "2026-11-27"
           },
           {
             "provider": "CBSL",

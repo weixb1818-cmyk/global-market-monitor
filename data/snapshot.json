@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:41:58.130634+00:00",
+  "generated_at": "2026-12-01T19:10:35.237038+00:00",
   "timezone": "Asia/Tokyo",
   "indicators": [
     {
@@ -209,9 +209,9 @@
       "source_url": "https://frankfurter.dev/",
       "source_label": null,
       "quote_note": "多源合成参考价，非现货收盘或COMEX期货；上游可能不同日。",
-      "value": 3641.48,
-      "change_1": 1.1837015960521002,
-      "change_20": -10.811214605340824,
+      "value": 3658.42,
+      "change_1": 1.5190027971407005,
+      "change_20": -10.721031593024444,
       "as_of": "2026-11-30",
       "observation_count": 120,
       "source": "Frankfurter / XAU/USD / 多源合成参考价，非收盘",
@@ -232,7 +232,7 @@
         },
         {
           "provider": "BOM",
-          "date": "2026-11-22"
+          "date": "2026-11-30"
         },
         {
           "provider": "CBA",
@@ -245,10 +245,6 @@
         {
           "provider": "CBO",
           "date": "2026-11-30"
-        },
-        {
-          "provider": "CBR",
-          "date": "2026-11-27"
         },
         {
           "provider": "CBSL",
@@ -272,12 +268,11 @@
         }
       ],
       "component_dates": [
-        "2026-11-22",
         "2026-11-27",
         "2026-11-30"
       ],
       "mixed_component_dates": true,
-      "warning": "合成参考价混合不同来源日期：2026-11-22,2026-11-27,2026-11-30；历史可能修订",
+      "warning": "合成参考价混合不同来源日期：2026-11-27,2026-11-30；历史可能修订",
       "interpretation": "合成参考近20期下跌；成分日期混合，历史可能修订"
     },
     {
@@ -5616,8 +5611,8 @@
   "sources_failed": 1,
   "update_context": {
     "event": "schedule",
-    "schedule": "45 0 * * *",
-    "run_url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/46694186834",
+    "schedule": "15 2 * * *",
+    "run_url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/46723135197",
     "origin": "github_schedule",
     "planned_at": null,
     "requested_at": null,

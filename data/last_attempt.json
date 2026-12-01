@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-01T16:41:58.130634+00:00",
+  "at": "2026-12-01T19:10:35.237038+00:00",
   "status": "partial",
   "message": "1 项来源未更新",
   "update_context": {
     "event": "schedule",
-    "schedule": "45 0 * * *",
-    "run_url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/46694186834",
+    "schedule": "15 2 * * *",
+    "run_url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/46723135197",
     "origin": "github_schedule",
     "planned_at": null,
     "requested_at": null,

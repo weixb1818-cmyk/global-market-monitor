@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:42:53.665219+00:00",
+  "generated_at": "2026-12-01T19:11:26.122168+00:00",
   "thresholds": {
     "dxy_pct": 1.0,
     "real_bp": 15,
@@ -18,7 +18,7 @@
     "macro_date_gap_days": 3
   },
   "thresholds_sha256": "fbe8f2bd1bb11b5f5e92701c4c4613ebd51cb2acbed114d50f3c686c5a84bd1c",
-  "history_sha256": "c846ed01881b906a18c671266a18dfce3ae1d1ffb234dea4ec41763b3bd6832c",
+  "history_sha256": "eac431163d1d685b6aebb4a7b573cf7c20eb2b03c823f9b83776a4cabbf8da86",
   "strict_archived_availability": {
     "method": "Earliest archived snapshot each Beijing day; available=max(generated_at, Git commit time). New status boundary applied to then-archived inputs. No backfilled historical series used to create old signals.",
     "signals": [
