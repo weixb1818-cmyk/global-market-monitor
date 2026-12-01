@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:11:15.865906+00:00",
+  "generated_at": "2026-12-01T16:41:58.130634+00:00",
   "timezone": "Asia/Tokyo",
   "indicators": [
     {
@@ -148,11 +148,11 @@
       "unit": "bp",
       "kind": "spread",
       "calendar": "nyse",
-      "value": 368.0,
-      "change_1": -8.999999999999986,
-      "change_20": 24.00000000000002,
-      "as_of": "2026-11-27",
-      "observation_count": 100,
+      "value": 360.0,
+      "change_1": -8.000000000000007,
+      "change_20": 16.999999999999993,
+      "as_of": "2026-11-30",
+      "observation_count": 101,
       "source": "FRED / BAMLH0A0HYM2",
       "status": "ok",
       "error": null,
@@ -322,7 +322,7 @@
       "observation_count": 105,
       "source": "东方财富 / 101.HG00Y / COMEX铜日线；供数方换月序列",
       "status": "error",
-      "error": "东方财富铜品种或报价单位不符",
+      "error": "数据源网络请求失败",
       "warning": "换月口径未完全核实；跨换月历史变化谨慎解读",
       "interpretation": "本轮获取失败或状态未核实；仅保留历史，截至2026-11-27"
     },
@@ -455,7 +455,7 @@
       "dxy": "2026-11-30",
       "real10y": "2026-11-27",
       "us2y": "2026-11-27",
-      "hy": "2026-11-27",
+      "hy": "2026-11-30",
       "vix": "2026-11-30"
     },
     "risk_alerts": [],
@@ -465,7 +465,7 @@
     "signals": [
       "美元 +2.59% · 2026-11-30",
       "实际利率 +12bp · 2026-11-27",
-      "HY +24bp · 2026-11-27 / VIX +0.8点 · 2026-11-30"
+      "HY +17bp · 2026-11-30 / VIX +0.8点 · 2026-11-30"
     ]
   },
   "limited_macro": {
@@ -477,7 +477,7 @@
     "signal_dates": {
       "real10y": "2026-11-27",
       "us2y": "2026-11-27",
-      "hy": "2026-11-27",
+      "hy": "2026-11-30",
       "vix": "2026-11-30"
     },
     "risk_alerts": [],
@@ -486,7 +486,7 @@
     "uncertainty": "DXY异常、缺失或过期，结论不完整；不判断美元相关整体金融条件",
     "signals": [
       "实际利率 +12bp · 2026-11-27",
-      "HY +24bp · 2026-11-27",
+      "HY +17bp · 2026-11-30",
       "VIX +0.8点 · 2026-11-30"
     ]
   },
@@ -5616,8 +5616,8 @@
   "sources_failed": 1,
   "update_context": {
     "event": "schedule",
-    "schedule": "15 0 * * *",
-    "run_url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/46687937872",
+    "schedule": "45 0 * * *",
+    "run_url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/46694186834",
     "origin": "github_schedule",
     "planned_at": null,
     "requested_at": null,
