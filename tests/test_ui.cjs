@@ -3,6 +3,10 @@ const fs=require('node:fs');
 const vm=require('node:vm');
 const snap=JSON.parse(fs.readFileSync('data/snapshot.json','utf8'));
 // Unit fixtures, kept independent of live data and not written to the snapshot.
+snap.spread_checks=[
+ {id:'spread10y3m',status:'ok',as_of:'2026-11-19'},
+ {id:'spread10y2y',status:'not_comparable'}
+];
 for(const c of snap.indicators)Object.assign(c,{as_of:'2026-11-19',status:'ok',value:100,change_1:0,change_20:0,error:null});
 Object.assign(snap.indicators.find(c=>c.id==='dxy'),{value:null,change_20:null,status:'missing'});
 Object.assign(snap.indicators.find(c=>c.id==='vix'),{value:28});
@@ -26,7 +30,8 @@ setTimeout(()=>{
  assert.match(vm.runInContext("spreadCheckText(undefined)",context),/尚未完成/);
  assert.match(vm.runInContext("spreadCheckText({status:'ok',as_of:'2026-11-19'})",context),/已完成.*2026-11-19/);
  assert.match(vm.runInContext("spreadCheckText({status:'warning',as_of:'2026-11-19'})",context),/存在差异/);
- assert.match(elements['spread10y2y-check'].textContent,/尚未完成/);
+ assert.match(elements['spread10y2y-check'].textContent,/尚未完成同日底层交叉核验/);
+ assert.equal(elements['spread10y3m-check'].textContent,'已完成同日底层交叉核验 · 2026-11-19');
  for(const status of ['stale','error']){
   const html=vm.runInContext(`cardHTML({...input.indicators[0],value:100,as_of:'2026-11-01',status:'${status}',error:'network'},input)`,context);
   assert.match(html,/数据延迟 · 更新失败，沿用历史/);assert.match(html,/截至 2026-11-01/);
