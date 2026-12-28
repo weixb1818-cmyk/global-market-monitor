@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:44:55.225029+00:00",
+  "generated_at": "2026-12-28T07:28:39.622088+00:00",
   "timezone": "Asia/Tokyo",
   "indicators": [
     {
@@ -320,16 +320,16 @@
       "series_definition": "em-hg00y-completed-session-v1",
       "source_url": "https://quote.eastmoney.com/globalfuture/HG00Y.html",
       "quote_note": "东方财富HG00Y期货序列，换月规则由供数方维护、尚未核实；历史失败时仅累积纽约17:00末笔快照，非官方结算；不足21期不判断趋势。",
-      "value": 5.612,
-      "change_1": 3.2851753013711127,
-      "change_20": -13.787541285813044,
-      "as_of": "2026-11-27",
-      "observation_count": 105,
+      "value": 5.5125,
+      "change_1": 0.07261504946900477,
+      "change_20": 1.4539431305788053,
+      "as_of": "2026-12-24",
+      "observation_count": 120,
       "source": "东方财富 / 101.HG00Y / COMEX铜日线；供数方换月序列",
-      "status": "stale",
-      "error": "数据源网络请求失败",
+      "status": "ok",
+      "error": null,
       "warning": "换月口径未完全核实；跨换月历史变化谨慎解读",
-      "interpretation": "数据暂未更新，截至2026-11-27"
+      "interpretation": "近20期震荡，换月口径未完全核实，跨期变化谨慎解读"
     },
     {
       "id": "btc",
@@ -2845,12 +2845,12 @@
     {
       "id": "copper",
       "status": "ok",
-      "observations": 105,
-      "unique_dates": 105,
+      "observations": 120,
+      "unique_dates": 120,
       "ascending": true,
-      "first_date": "2026-07-06",
-      "last_date": "2026-11-27",
-      "expected_cme_sessions": 105,
+      "first_date": "2026-07-10",
+      "last_date": "2026-12-24",
+      "expected_cme_sessions": 120,
       "missing_sessions": [],
       "unexpected_dates": [],
       "rollover_rule_verified": false
@@ -5971,11 +5971,11 @@
       "2027-11-11"
     ]
   },
-  "sources_failed": 1,
+  "sources_failed": 0,
   "update_context": {
     "event": "schedule",
-    "schedule": "15 0 * * *",
-    "run_url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/52241838426",
+    "schedule": "45 0 * * *",
+    "run_url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/52248034783",
     "origin": "github_schedule",
     "planned_at": null,
     "requested_at": null,

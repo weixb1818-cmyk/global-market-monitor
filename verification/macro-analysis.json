@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:46:08.751063+00:00",
+  "generated_at": "2026-12-28T07:29:43.155907+00:00",
   "thresholds": {
     "dxy_pct": 1.0,
     "real_bp": 15,
@@ -18,7 +18,7 @@
     "macro_date_gap_days": 3
   },
   "thresholds_sha256": "fbe8f2bd1bb11b5f5e92701c4c4613ebd51cb2acbed114d50f3c686c5a84bd1c",
-  "history_sha256": "95bb50e0c08ba8e95683f41d2ff19aa934c57559d5c8ec7e063e29cae9bc8b41",
+  "history_sha256": "c5c1a37454c032ee387ad61fb14eaa4848fba642d9c86593c5ba325c043de7e5",
   "strict_archived_availability": {
     "method": "Earliest archived snapshot each Beijing day; available=max(generated_at, Git commit time). New status boundary applied to then-archived inputs. No backfilled historical series used to create old signals.",
     "signals": [
@@ -1308,6 +1308,83 @@
               "return_pct": -24.5459038558419,
               "max_adverse_from_entry_pct": -27.820983508708885,
               "max_close_drawdown_pct": -27.820983508708885
+            }
+          }
+        }
+      },
+      {
+        "commit": "8d48cb87d603ff8c6297f4c41e0621ad47eda132",
+        "available_at": "2026-12-28T06:46:57+00:00",
+        "macro": {
+          "complete": true,
+          "mode": "full",
+          "missing": [],
+          "signal_dates": {
+            "dxy": "2026-12-25",
+            "real10y": "2026-12-22",
+            "us2y": "2026-12-22",
+            "hy": "2026-12-23",
+            "vix": "2026-12-23"
+          },
+          "risk_alerts": [],
+          "state": "中性/信号分歧",
+          "reason": "美元走强、实际利率变化有限；信用和波动未显著恶化，信号未形成一致方向",
+          "uncertainty": "信用利差暂未显著恶化",
+          "signals": [
+            "美元 +2.00% · 2026-12-25",
+            "实际利率 +7bp · 2026-12-22",
+            "HY -22bp · 2026-12-23 / VIX -12.6点 · 2026-12-23"
+          ]
+        },
+        "input_dates": {
+          "dxy": "2026-12-25",
+          "us2y": "2026-12-22",
+          "real10y": "2026-12-22",
+          "vix": "2026-12-23",
+          "hy": "2026-12-23"
+        },
+        "input_statuses": {
+          "dxy": "ok",
+          "us2y": "ok",
+          "real10y": "ok",
+          "vix": "ok",
+          "hy": "ok"
+        },
+        "outcomes": {
+          "sp500": {
+            "5": {
+              "status": "pending",
+              "available_closes": 0,
+              "needed_closes": 6
+            },
+            "20": {
+              "status": "pending",
+              "available_closes": 0,
+              "needed_closes": 21
+            }
+          },
+          "nasdaq100": {
+            "5": {
+              "status": "pending",
+              "available_closes": 0,
+              "needed_closes": 6
+            },
+            "20": {
+              "status": "pending",
+              "available_closes": 0,
+              "needed_closes": 21
+            }
+          },
+          "btc": {
+            "5": {
+              "status": "pending",
+              "available_closes": 0,
+              "needed_closes": 6
+            },
+            "20": {
+              "status": "pending",
+              "available_closes": 0,
+              "needed_closes": 21
             }
           }
         }
