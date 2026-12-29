@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:15:40.077004+00:00",
+  "generated_at": "2026-12-29T00:45:37.568523+00:00",
   "timezone": "Asia/Tokyo",
   "indicators": [
     {
@@ -325,10 +325,10 @@
       "as_of": "2026-12-24",
       "observation_count": 120,
       "source": "东方财富 / 101.HG00Y / COMEX铜日线；供数方换月序列",
-      "status": "error",
-      "error": "铜快照不是已完成交易时段，拒绝把盘中价格当收盘",
+      "status": "ok",
+      "error": null,
       "warning": "换月口径未完全核实；跨换月历史变化谨慎解读",
-      "interpretation": "本轮获取失败或状态未核实；仅保留历史，截至2026-12-24"
+      "interpretation": "近20期震荡，换月口径未完全核实，跨期变化谨慎解读"
     },
     {
       "id": "btc",
@@ -339,10 +339,10 @@
       "unit": "USD",
       "kind": "price",
       "calendar": "crypto",
-      "value": 49237.51602701338,
-      "change_1": -0.13314712305847465,
-      "change_20": 3.837090437741675,
-      "as_of": "2026-12-27",
+      "value": 48988.812189241035,
+      "change_1": -0.5051104479679602,
+      "change_20": 3.569822636362896,
+      "as_of": "2026-12-28",
       "observation_count": 120,
       "source": "CoinGecko / UTC 00:00",
       "status": "ok",
@@ -358,10 +358,10 @@
       "unit": "USD",
       "kind": "price",
       "calendar": "crypto",
-      "value": 1577.5660640793083,
-      "change_1": -0.02862036778428223,
-      "change_20": 9.289837029537807,
-      "as_of": "2026-12-27",
+      "value": 1573.4641157780381,
+      "change_1": -0.260017529197043,
+      "change_20": 10.14183757082574,
+      "as_of": "2026-12-28",
       "observation_count": 120,
       "source": "CoinGecko / UTC 00:00",
       "status": "ok",
@@ -6007,14 +6007,14 @@
       "2027-11-11"
     ]
   },
-  "sources_failed": 1,
+  "sources_failed": 0,
   "update_context": {
     "event": "workflow_dispatch",
     "schedule": null,
-    "run_url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/52415243583",
+    "run_url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/52419426262",
     "origin": "host_cron",
-    "planned_at": "2026-12-29T08:15:00+08:00",
-    "requested_at": "2026-12-29T00:15:01.315655+00:00",
-    "dispatch_id": "2026-12-29_0815-5f70347bcaab"
+    "planned_at": "2026-12-29T08:45:00+08:00",
+    "requested_at": "2026-12-29T00:45:01.861310+00:00",
+    "dispatch_id": "2026-12-29_0845-fc8e64dadc3f"
   }
 }

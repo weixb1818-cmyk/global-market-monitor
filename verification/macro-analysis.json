@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:16:38.544807+00:00",
+  "generated_at": "2026-12-29T00:46:23.244788+00:00",
   "thresholds": {
     "dxy_pct": 1.0,
     "real_bp": 15,
@@ -18,7 +18,7 @@
     "macro_date_gap_days": 3
   },
   "thresholds_sha256": "fbe8f2bd1bb11b5f5e92701c4c4613ebd51cb2acbed114d50f3c686c5a84bd1c",
-  "history_sha256": "f7e15754ae1aa7a3a71ee86c7753f6fe704d74faf1b6e12c6bb8c2cd76ea527e",
+  "history_sha256": "f476a1fd3268b81ad3674f80d8ff7fba6a0213bb3ff2fa6a025586152c0b77e1",
   "strict_archived_availability": {
     "method": "Earliest archived snapshot each Beijing day; available=max(generated_at, Git commit time). New status boundary applied to then-archived inputs. No backfilled historical series used to create old signals.",
     "signals": [
@@ -1383,6 +1383,83 @@
           "btc": {
             "5": {
               "status": "pending",
+              "available_closes": 1,
+              "needed_closes": 6
+            },
+            "20": {
+              "status": "pending",
+              "available_closes": 1,
+              "needed_closes": 21
+            }
+          }
+        }
+      },
+      {
+        "commit": "c9401a102b06e116eb3d277b1d5d7c6c1b2fe985",
+        "available_at": "2026-12-29T00:17:20+00:00",
+        "macro": {
+          "complete": true,
+          "mode": "full",
+          "missing": [],
+          "signal_dates": {
+            "dxy": "2026-12-25",
+            "real10y": "2026-12-24",
+            "us2y": "2026-12-24",
+            "hy": "2026-12-24",
+            "vix": "2026-12-24"
+          },
+          "risk_alerts": [],
+          "state": "中性/信号分歧",
+          "reason": "美元走强、实际利率变化有限；信用和波动未显著恶化，信号未形成一致方向",
+          "uncertainty": "信用利差暂未显著恶化",
+          "signals": [
+            "美元 +2.00% · 2026-12-25",
+            "实际利率 +14bp · 2026-12-24",
+            "HY -24bp · 2026-12-24 / VIX -12.0点 · 2026-12-24"
+          ]
+        },
+        "input_dates": {
+          "dxy": "2026-12-25",
+          "us2y": "2026-12-24",
+          "real10y": "2026-12-24",
+          "vix": "2026-12-24",
+          "hy": "2026-12-24"
+        },
+        "input_statuses": {
+          "dxy": "ok",
+          "us2y": "ok",
+          "real10y": "ok",
+          "vix": "ok",
+          "hy": "ok"
+        },
+        "outcomes": {
+          "sp500": {
+            "5": {
+              "status": "pending",
+              "available_closes": 0,
+              "needed_closes": 6
+            },
+            "20": {
+              "status": "pending",
+              "available_closes": 0,
+              "needed_closes": 21
+            }
+          },
+          "nasdaq100": {
+            "5": {
+              "status": "pending",
+              "available_closes": 0,
+              "needed_closes": 6
+            },
+            "20": {
+              "status": "pending",
+              "available_closes": 0,
+              "needed_closes": 21
+            }
+          },
+          "btc": {
+            "5": {
+              "status": "pending",
               "available_closes": 0,
               "needed_closes": 6
             },
@@ -1586,10 +1663,10 @@
             "asset": "btc",
             "horizon": 5,
             "state": "中性/信号分歧",
-            "n_daily_overlapping": 46,
+            "n_daily_overlapping": 47,
             "n_state_transitions": 8,
-            "mean_max_drawdown_pct": -4.874079289325103,
-            "median_max_drawdown_pct": -2.1625421381722356,
+            "mean_max_drawdown_pct": -4.807588425683539,
+            "median_max_drawdown_pct": -2.1176158769905973,
             "label_drawdown_threshold_pct": -3.0,
             "risk_event_count": 17
           },
@@ -1663,12 +1740,12 @@
             "asset": "btc",
             "horizon": 20,
             "state": "金融条件趋紧",
-            "n_daily_overlapping": 25,
+            "n_daily_overlapping": 26,
             "n_state_transitions": 3,
-            "mean_max_drawdown_pct": -8.527371957861172,
-            "median_max_drawdown_pct": -5.967794007696892,
+            "mean_max_drawdown_pct": -8.689645014656376,
+            "median_max_drawdown_pct": -6.20499104455825,
             "label_drawdown_threshold_pct": -5.0,
-            "risk_event_count": 23
+            "risk_event_count": 24
           }
         ],
         "first_cases": {
@@ -1744,22 +1821,22 @@
               "btc": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-04",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 79671.25767420157,
-                  "return_pct": 2.5921609434228055,
-                  "max_adverse_from_entry_pct": -0.4649833689735927,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-05",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 79821.69873179746,
+                  "return_pct": 1.615371745823846,
+                  "max_adverse_from_entry_pct": -1.5984741313606277,
                   "max_close_drawdown_pct": -1.9608068770061604
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-19",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 81236.41383660372,
-                  "return_pct": 4.607602366117303,
-                  "max_adverse_from_entry_pct": -2.6629329268046398,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-20",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 81169.03511950027,
+                  "return_pct": 3.3305706212965136,
+                  "max_adverse_from_entry_pct": -3.7713937489322613,
                   "max_close_drawdown_pct": -6.982683383797106
                 }
               }
@@ -2114,22 +2191,22 @@
               "btc": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-04",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 79671.25767420157,
-                  "return_pct": 2.5921609434228055,
-                  "max_adverse_from_entry_pct": -0.4649833689735927,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-05",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 79821.69873179746,
+                  "return_pct": 1.615371745823846,
+                  "max_adverse_from_entry_pct": -1.5984741313606277,
                   "max_close_drawdown_pct": -1.9608068770061604
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-19",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 81236.41383660372,
-                  "return_pct": 4.607602366117303,
-                  "max_adverse_from_entry_pct": -2.6629329268046398,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-20",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 81169.03511950027,
+                  "return_pct": 3.3305706212965136,
+                  "max_adverse_from_entry_pct": -3.7713937489322613,
                   "max_close_drawdown_pct": -6.982683383797106
                 }
               }
@@ -2203,22 +2280,22 @@
               "btc": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-04",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 79671.25767420157,
-                  "return_pct": 2.5921609434228055,
-                  "max_adverse_from_entry_pct": -0.4649833689735927,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-05",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 79821.69873179746,
+                  "return_pct": 1.615371745823846,
+                  "max_adverse_from_entry_pct": -1.5984741313606277,
                   "max_close_drawdown_pct": -1.9608068770061604
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-19",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 81236.41383660372,
-                  "return_pct": 4.607602366117303,
-                  "max_adverse_from_entry_pct": -2.6629329268046398,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-20",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 81169.03511950027,
+                  "return_pct": 3.3305706212965136,
+                  "max_adverse_from_entry_pct": -3.7713937489322613,
                   "max_close_drawdown_pct": -6.982683383797106
                 }
               }
@@ -2296,22 +2373,22 @@
               "btc": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-04",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 79671.25767420157,
-                  "return_pct": 2.5921609434228055,
-                  "max_adverse_from_entry_pct": -0.4649833689735927,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-05",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 79821.69873179746,
+                  "return_pct": 1.615371745823846,
+                  "max_adverse_from_entry_pct": -1.5984741313606277,
                   "max_close_drawdown_pct": -1.9608068770061604
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-19",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 81236.41383660372,
-                  "return_pct": 4.607602366117303,
-                  "max_adverse_from_entry_pct": -2.6629329268046398,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-20",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 81169.03511950027,
+                  "return_pct": 3.3305706212965136,
+                  "max_adverse_from_entry_pct": -3.7713937489322613,
                   "max_close_drawdown_pct": -6.982683383797106
                 }
               }
@@ -2389,22 +2466,22 @@
               "btc": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-04",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 79671.25767420157,
-                  "return_pct": 2.5921609434228055,
-                  "max_adverse_from_entry_pct": -0.4649833689735927,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-05",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 79821.69873179746,
+                  "return_pct": 1.615371745823846,
+                  "max_adverse_from_entry_pct": -1.5984741313606277,
                   "max_close_drawdown_pct": -1.9608068770061604
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-19",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 81236.41383660372,
-                  "return_pct": 4.607602366117303,
-                  "max_adverse_from_entry_pct": -2.6629329268046398,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-20",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 81169.03511950027,
+                  "return_pct": 3.3305706212965136,
+                  "max_adverse_from_entry_pct": -3.7713937489322613,
                   "max_close_drawdown_pct": -6.982683383797106
                 }
               }
@@ -2482,22 +2559,22 @@
               "btc": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-04",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 79671.25767420157,
-                  "return_pct": 2.5921609434228055,
-                  "max_adverse_from_entry_pct": -0.4649833689735927,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-05",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 79821.69873179746,
+                  "return_pct": 1.615371745823846,
+                  "max_adverse_from_entry_pct": -1.5984741313606277,
                   "max_close_drawdown_pct": -1.9608068770061604
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-19",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 81236.41383660372,
-                  "return_pct": 4.607602366117303,
-                  "max_adverse_from_entry_pct": -2.6629329268046398,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-20",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 81169.03511950027,
+                  "return_pct": 3.3305706212965136,
+                  "max_adverse_from_entry_pct": -3.7713937489322613,
                   "max_close_drawdown_pct": -6.982683383797106
                 }
               }
@@ -2575,22 +2652,22 @@
               "btc": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-04",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 79671.25767420157,
-                  "return_pct": 2.5921609434228055,
-                  "max_adverse_from_entry_pct": -0.4649833689735927,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-05",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 79821.69873179746,
+                  "return_pct": 1.615371745823846,
+                  "max_adverse_from_entry_pct": -1.5984741313606277,
                   "max_close_drawdown_pct": -1.9608068770061604
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-19",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 81236.41383660372,
-                  "return_pct": 4.607602366117303,
-                  "max_adverse_from_entry_pct": -2.6629329268046398,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-20",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 81169.03511950027,
+                  "return_pct": 3.3305706212965136,
+                  "max_adverse_from_entry_pct": -3.7713937489322613,
                   "max_close_drawdown_pct": -6.982683383797106
                 }
               }
@@ -2668,22 +2745,22 @@
               "btc": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-04",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 79671.25767420157,
-                  "return_pct": 2.5921609434228055,
-                  "max_adverse_from_entry_pct": -0.4649833689735927,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-05",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 79821.69873179746,
+                  "return_pct": 1.615371745823846,
+                  "max_adverse_from_entry_pct": -1.5984741313606277,
                   "max_close_drawdown_pct": -1.9608068770061604
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-19",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 81236.41383660372,
-                  "return_pct": 4.607602366117303,
-                  "max_adverse_from_entry_pct": -2.6629329268046398,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-20",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 81169.03511950027,
+                  "return_pct": 3.3305706212965136,
+                  "max_adverse_from_entry_pct": -3.7713937489322613,
                   "max_close_drawdown_pct": -6.982683383797106
                 }
               }
@@ -2761,22 +2838,22 @@
               "btc": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-04",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 79671.25767420157,
-                  "return_pct": 2.5921609434228055,
-                  "max_adverse_from_entry_pct": -0.4649833689735927,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-05",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 79821.69873179746,
+                  "return_pct": 1.615371745823846,
+                  "max_adverse_from_entry_pct": -1.5984741313606277,
                   "max_close_drawdown_pct": -1.9608068770061604
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-19",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 81236.41383660372,
-                  "return_pct": 4.607602366117303,
-                  "max_adverse_from_entry_pct": -2.6629329268046398,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-20",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 81169.03511950027,
+                  "return_pct": 3.3305706212965136,
+                  "max_adverse_from_entry_pct": -3.7713937489322613,
                   "max_close_drawdown_pct": -6.982683383797106
                 }
               }
@@ -2854,22 +2931,22 @@
               "btc": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-04",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 79671.25767420157,
-                  "return_pct": 2.5921609434228055,
-                  "max_adverse_from_entry_pct": -0.4649833689735927,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-05",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 79821.69873179746,
+                  "return_pct": 1.615371745823846,
+                  "max_adverse_from_entry_pct": -1.5984741313606277,
                   "max_close_drawdown_pct": -1.9608068770061604
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-19",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 81236.41383660372,
-                  "return_pct": 4.607602366117303,
-                  "max_adverse_from_entry_pct": -2.6629329268046398,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-20",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 81169.03511950027,
+                  "return_pct": 3.3305706212965136,
+                  "max_adverse_from_entry_pct": -3.7713937489322613,
                   "max_close_drawdown_pct": -6.982683383797106
                 }
               }
@@ -2947,22 +3024,22 @@
               "btc": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-04",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 79671.25767420157,
-                  "return_pct": 2.5921609434228055,
-                  "max_adverse_from_entry_pct": -0.4649833689735927,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-05",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 79821.69873179746,
+                  "return_pct": 1.615371745823846,
+                  "max_adverse_from_entry_pct": -1.5984741313606277,
                   "max_close_drawdown_pct": -1.9608068770061604
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-19",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 81236.41383660372,
-                  "return_pct": 4.607602366117303,
-                  "max_adverse_from_entry_pct": -2.6629329268046398,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-20",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 81169.03511950027,
+                  "return_pct": 3.3305706212965136,
+                  "max_adverse_from_entry_pct": -3.7713937489322613,
                   "max_close_drawdown_pct": -6.982683383797106
                 }
               }
@@ -3040,22 +3117,22 @@
               "btc": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-04",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 79671.25767420157,
-                  "return_pct": 2.5921609434228055,
-                  "max_adverse_from_entry_pct": -0.4649833689735927,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-05",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 79821.69873179746,
+                  "return_pct": 1.615371745823846,
+                  "max_adverse_from_entry_pct": -1.5984741313606277,
                   "max_close_drawdown_pct": -1.9608068770061604
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-19",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 81236.41383660372,
-                  "return_pct": 4.607602366117303,
-                  "max_adverse_from_entry_pct": -2.6629329268046398,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-20",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 81169.03511950027,
+                  "return_pct": 3.3305706212965136,
+                  "max_adverse_from_entry_pct": -3.7713937489322613,
                   "max_close_drawdown_pct": -6.982683383797106
                 }
               }
@@ -3133,22 +3210,22 @@
               "btc": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-04",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 79671.25767420157,
-                  "return_pct": 2.5921609434228055,
-                  "max_adverse_from_entry_pct": -0.4649833689735927,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-05",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 79821.69873179746,
+                  "return_pct": 1.615371745823846,
+                  "max_adverse_from_entry_pct": -1.5984741313606277,
                   "max_close_drawdown_pct": -1.9608068770061604
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-19",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 81236.41383660372,
-                  "return_pct": 4.607602366117303,
-                  "max_adverse_from_entry_pct": -2.6629329268046398,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-20",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 81169.03511950027,
+                  "return_pct": 3.3305706212965136,
+                  "max_adverse_from_entry_pct": -3.7713937489322613,
                   "max_close_drawdown_pct": -6.982683383797106
                 }
               }
@@ -3226,22 +3303,22 @@
               "btc": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-04",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 79671.25767420157,
-                  "return_pct": 2.5921609434228055,
-                  "max_adverse_from_entry_pct": -0.4649833689735927,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-05",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 79821.69873179746,
+                  "return_pct": 1.615371745823846,
+                  "max_adverse_from_entry_pct": -1.5984741313606277,
                   "max_close_drawdown_pct": -1.9608068770061604
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-19",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 81236.41383660372,
-                  "return_pct": 4.607602366117303,
-                  "max_adverse_from_entry_pct": -2.6629329268046398,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-20",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 81169.03511950027,
+                  "return_pct": 3.3305706212965136,
+                  "max_adverse_from_entry_pct": -3.7713937489322613,
                   "max_close_drawdown_pct": -6.982683383797106
                 }
               }
@@ -3319,22 +3396,22 @@
               "btc": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-04",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 79671.25767420157,
-                  "return_pct": 2.5921609434228055,
-                  "max_adverse_from_entry_pct": -0.4649833689735927,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-05",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 79821.69873179746,
+                  "return_pct": 1.615371745823846,
+                  "max_adverse_from_entry_pct": -1.5984741313606277,
                   "max_close_drawdown_pct": -1.9608068770061604
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-19",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 81236.41383660372,
-                  "return_pct": 4.607602366117303,
-                  "max_adverse_from_entry_pct": -2.6629329268046398,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-20",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 81169.03511950027,
+                  "return_pct": 3.3305706212965136,
+                  "max_adverse_from_entry_pct": -3.7713937489322613,
                   "max_close_drawdown_pct": -6.982683383797106
                 }
               }
@@ -3412,22 +3489,22 @@
               "btc": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-04",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 79671.25767420157,
-                  "return_pct": 2.5921609434228055,
-                  "max_adverse_from_entry_pct": -0.4649833689735927,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-05",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 79821.69873179746,
+                  "return_pct": 1.615371745823846,
+                  "max_adverse_from_entry_pct": -1.5984741313606277,
                   "max_close_drawdown_pct": -1.9608068770061604
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-19",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 81236.41383660372,
-                  "return_pct": 4.607602366117303,
-                  "max_adverse_from_entry_pct": -2.6629329268046398,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-20",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 81169.03511950027,
+                  "return_pct": 3.3305706212965136,
+                  "max_adverse_from_entry_pct": -3.7713937489322613,
                   "max_close_drawdown_pct": -6.982683383797106
                 }
               }
@@ -9851,9 +9928,14 @@
                   "max_close_drawdown_pct": -6.991788598893367
                 },
                 "20": {
-                  "status": "pending",
-                  "available_closes": 20,
-                  "needed_closes": 21
+                  "status": "mature",
+                  "entry_date": "2026-12-08",
+                  "end_date": "2026-12-28",
+                  "entry_value": 47300.27622161948,
+                  "end_value": 48988.812189241035,
+                  "return_pct": 3.569822636362896,
+                  "max_adverse_from_entry_pct": -6.982090090048376,
+                  "max_close_drawdown_pct": -12.74647143453651
                 }
               }
             }
@@ -9930,7 +10012,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 19,
+                  "available_closes": 20,
                   "needed_closes": 21
                 }
               }
@@ -10008,7 +10090,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 18,
+                  "available_closes": 19,
                   "needed_closes": 21
                 }
               }
@@ -10086,7 +10168,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 17,
+                  "available_closes": 18,
                   "needed_closes": 21
                 }
               }
@@ -10164,7 +10246,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 14,
+                  "available_closes": 15,
                   "needed_closes": 21
                 }
               }
@@ -10242,7 +10324,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 13,
+                  "available_closes": 14,
                   "needed_closes": 21
                 }
               }
@@ -10320,7 +10402,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 12,
+                  "available_closes": 13,
                   "needed_closes": 21
                 }
               }
@@ -10398,7 +10480,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 11,
+                  "available_closes": 12,
                   "needed_closes": 21
                 }
               }
@@ -10466,7 +10548,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 10,
+                  "available_closes": 11,
                   "needed_closes": 21
                 }
               }
@@ -10534,7 +10616,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 7,
+                  "available_closes": 8,
                   "needed_closes": 21
                 }
               }
@@ -10602,7 +10684,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 6,
+                  "available_closes": 7,
                   "needed_closes": 21
                 }
               }
@@ -10659,13 +10741,18 @@
               },
               "btc": {
                 "5": {
-                  "status": "pending",
-                  "available_closes": 5,
-                  "needed_closes": 6
+                  "status": "mature",
+                  "entry_date": "2026-12-23",
+                  "end_date": "2026-12-28",
+                  "entry_value": 47005.32981073412,
+                  "end_value": 48988.812189241035,
+                  "return_pct": 4.219696758842795,
+                  "max_adverse_from_entry_pct": 0,
+                  "max_close_drawdown_pct": -1.7490086981716058
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 5,
+                  "available_closes": 6,
                   "needed_closes": 21
                 }
               }
@@ -10723,12 +10810,12 @@
               "btc": {
                 "5": {
                   "status": "pending",
-                  "available_closes": 4,
+                  "available_closes": 5,
                   "needed_closes": 6
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 4,
+                  "available_closes": 5,
                   "needed_closes": 21
                 }
               }
@@ -10963,10 +11050,10 @@
             "asset": "btc",
             "horizon": 5,
             "state": "中性/信号分歧",
-            "n_daily_overlapping": 24,
+            "n_daily_overlapping": 25,
             "n_state_transitions": 11,
-            "mean_max_drawdown_pct": -5.1481870603675315,
-            "median_max_drawdown_pct": -2.1625421381722356,
+            "mean_max_drawdown_pct": -5.012219925879695,
+            "median_max_drawdown_pct": -2.1176158769905973,
             "label_drawdown_threshold_pct": -3.0,
             "risk_event_count": 9
           },
@@ -11062,12 +11149,12 @@
             "asset": "btc",
             "horizon": 20,
             "state": "金融条件趋紧",
-            "n_daily_overlapping": 13,
+            "n_daily_overlapping": 14,
             "n_state_transitions": 5,
-            "mean_max_drawdown_pct": -6.978309065714103,
-            "median_max_drawdown_pct": -5.8751360769325744,
+            "mean_max_drawdown_pct": -7.390320663487132,
+            "median_max_drawdown_pct": -6.158662079176091,
             "label_drawdown_threshold_pct": -5.0,
-            "risk_event_count": 12
+            "risk_event_count": 13
           }
         ],
         "first_cases": {
@@ -11143,22 +11230,22 @@
               "btc": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-04",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 79671.25767420157,
-                  "return_pct": 2.5921609434228055,
-                  "max_adverse_from_entry_pct": -0.4649833689735927,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-05",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 79821.69873179746,
+                  "return_pct": 1.615371745823846,
+                  "max_adverse_from_entry_pct": -1.5984741313606277,
                   "max_close_drawdown_pct": -1.9608068770061604
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-19",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 81236.41383660372,
-                  "return_pct": 4.607602366117303,
-                  "max_adverse_from_entry_pct": -2.6629329268046398,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-20",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 81169.03511950027,
+                  "return_pct": 3.3305706212965136,
+                  "max_adverse_from_entry_pct": -3.7713937489322613,
                   "max_close_drawdown_pct": -6.982683383797106
                 }
               }
@@ -11513,22 +11600,22 @@
               "btc": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-04",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 79671.25767420157,
-                  "return_pct": 2.5921609434228055,
-                  "max_adverse_from_entry_pct": -0.4649833689735927,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-05",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 79821.69873179746,
+                  "return_pct": 1.615371745823846,
+                  "max_adverse_from_entry_pct": -1.5984741313606277,
                   "max_close_drawdown_pct": -1.9608068770061604
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-19",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 81236.41383660372,
-                  "return_pct": 4.607602366117303,
-                  "max_adverse_from_entry_pct": -2.6629329268046398,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-20",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 81169.03511950027,
+                  "return_pct": 3.3305706212965136,
+                  "max_adverse_from_entry_pct": -3.7713937489322613,
                   "max_close_drawdown_pct": -6.982683383797106
                 }
               }
@@ -11602,22 +11689,22 @@
               "btc": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-04",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 79671.25767420157,
-                  "return_pct": 2.5921609434228055,
-                  "max_adverse_from_entry_pct": -0.4649833689735927,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-05",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 79821.69873179746,
+                  "return_pct": 1.615371745823846,
+                  "max_adverse_from_entry_pct": -1.5984741313606277,
                   "max_close_drawdown_pct": -1.9608068770061604
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-19",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 81236.41383660372,
-                  "return_pct": 4.607602366117303,
-                  "max_adverse_from_entry_pct": -2.6629329268046398,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-20",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 81169.03511950027,
+                  "return_pct": 3.3305706212965136,
+                  "max_adverse_from_entry_pct": -3.7713937489322613,
                   "max_close_drawdown_pct": -6.982683383797106
                 }
               }
@@ -11691,22 +11778,22 @@
               "btc": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-04",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 79671.25767420157,
-                  "return_pct": 2.5921609434228055,
-                  "max_adverse_from_entry_pct": -0.4649833689735927,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-05",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 79821.69873179746,
+                  "return_pct": 1.615371745823846,
+                  "max_adverse_from_entry_pct": -1.5984741313606277,
                   "max_close_drawdown_pct": -1.9608068770061604
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-19",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 81236.41383660372,
-                  "return_pct": 4.607602366117303,
-                  "max_adverse_from_entry_pct": -2.6629329268046398,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-20",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 81169.03511950027,
+                  "return_pct": 3.3305706212965136,
+                  "max_adverse_from_entry_pct": -3.7713937489322613,
                   "max_close_drawdown_pct": -6.982683383797106
                 }
               }
@@ -11780,22 +11867,22 @@
               "btc": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-04",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 79671.25767420157,
-                  "return_pct": 2.5921609434228055,
-                  "max_adverse_from_entry_pct": -0.4649833689735927,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-05",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 79821.69873179746,
+                  "return_pct": 1.615371745823846,
+                  "max_adverse_from_entry_pct": -1.5984741313606277,
                   "max_close_drawdown_pct": -1.9608068770061604
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-19",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 81236.41383660372,
-                  "return_pct": 4.607602366117303,
-                  "max_adverse_from_entry_pct": -2.6629329268046398,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-20",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 81169.03511950027,
+                  "return_pct": 3.3305706212965136,
+                  "max_adverse_from_entry_pct": -3.7713937489322613,
                   "max_close_drawdown_pct": -6.982683383797106
                 }
               }
@@ -11869,22 +11956,22 @@
               "btc": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-04",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 79671.25767420157,
-                  "return_pct": 2.5921609434228055,
-                  "max_adverse_from_entry_pct": -0.4649833689735927,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-05",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 79821.69873179746,
+                  "return_pct": 1.615371745823846,
+                  "max_adverse_from_entry_pct": -1.5984741313606277,
                   "max_close_drawdown_pct": -1.9608068770061604
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-19",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 81236.41383660372,
-                  "return_pct": 4.607602366117303,
-                  "max_adverse_from_entry_pct": -2.6629329268046398,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-20",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 81169.03511950027,
+                  "return_pct": 3.3305706212965136,
+                  "max_adverse_from_entry_pct": -3.7713937489322613,
                   "max_close_drawdown_pct": -6.982683383797106
                 }
               }
@@ -11962,22 +12049,22 @@
               "btc": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-04",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 79671.25767420157,
-                  "return_pct": 2.5921609434228055,
-                  "max_adverse_from_entry_pct": -0.4649833689735927,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-05",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 79821.69873179746,
+                  "return_pct": 1.615371745823846,
+                  "max_adverse_from_entry_pct": -1.5984741313606277,
                   "max_close_drawdown_pct": -1.9608068770061604
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-19",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 81236.41383660372,
-                  "return_pct": 4.607602366117303,
-                  "max_adverse_from_entry_pct": -2.6629329268046398,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-20",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 81169.03511950027,
+                  "return_pct": 3.3305706212965136,
+                  "max_adverse_from_entry_pct": -3.7713937489322613,
                   "max_close_drawdown_pct": -6.982683383797106
                 }
               }
@@ -12055,22 +12142,22 @@
               "btc": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-04",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 79671.25767420157,
-                  "return_pct": 2.5921609434228055,
-                  "max_adverse_from_entry_pct": -0.4649833689735927,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-05",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 79821.69873179746,
+                  "return_pct": 1.615371745823846,
+                  "max_adverse_from_entry_pct": -1.5984741313606277,
                   "max_close_drawdown_pct": -1.9608068770061604
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-19",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 81236.41383660372,
-                  "return_pct": 4.607602366117303,
-                  "max_adverse_from_entry_pct": -2.6629329268046398,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-20",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 81169.03511950027,
+                  "return_pct": 3.3305706212965136,
+                  "max_adverse_from_entry_pct": -3.7713937489322613,
                   "max_close_drawdown_pct": -6.982683383797106
                 }
               }
@@ -12148,22 +12235,22 @@
               "btc": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-04",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 79671.25767420157,
-                  "return_pct": 2.5921609434228055,
-                  "max_adverse_from_entry_pct": -0.4649833689735927,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-05",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 79821.69873179746,
+                  "return_pct": 1.615371745823846,
+                  "max_adverse_from_entry_pct": -1.5984741313606277,
                   "max_close_drawdown_pct": -1.9608068770061604
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-19",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 81236.41383660372,
-                  "return_pct": 4.607602366117303,
-                  "max_adverse_from_entry_pct": -2.6629329268046398,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-20",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 81169.03511950027,
+                  "return_pct": 3.3305706212965136,
+                  "max_adverse_from_entry_pct": -3.7713937489322613,
                   "max_close_drawdown_pct": -6.982683383797106
                 }
               }
@@ -12237,22 +12324,22 @@
               "btc": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-04",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 79671.25767420157,
-                  "return_pct": 2.5921609434228055,
-                  "max_adverse_from_entry_pct": -0.4649833689735927,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-05",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 79821.69873179746,
+                  "return_pct": 1.615371745823846,
+                  "max_adverse_from_entry_pct": -1.5984741313606277,
                   "max_close_drawdown_pct": -1.9608068770061604
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-19",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 81236.41383660372,
-                  "return_pct": 4.607602366117303,
-                  "max_adverse_from_entry_pct": -2.6629329268046398,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-20",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 81169.03511950027,
+                  "return_pct": 3.3305706212965136,
+                  "max_adverse_from_entry_pct": -3.7713937489322613,
                   "max_close_drawdown_pct": -6.982683383797106
                 }
               }
@@ -12326,22 +12413,22 @@
               "btc": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-04",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 79671.25767420157,
-                  "return_pct": 2.5921609434228055,
-                  "max_adverse_from_entry_pct": -0.4649833689735927,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-05",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 79821.69873179746,
+                  "return_pct": 1.615371745823846,
+                  "max_adverse_from_entry_pct": -1.5984741313606277,
                   "max_close_drawdown_pct": -1.9608068770061604
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-19",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 81236.41383660372,
-                  "return_pct": 4.607602366117303,
-                  "max_adverse_from_entry_pct": -2.6629329268046398,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-20",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 81169.03511950027,
+                  "return_pct": 3.3305706212965136,
+                  "max_adverse_from_entry_pct": -3.7713937489322613,
                   "max_close_drawdown_pct": -6.982683383797106
                 }
               }
@@ -12419,22 +12506,22 @@
               "btc": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-04",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 79671.25767420157,
-                  "return_pct": 2.5921609434228055,
-                  "max_adverse_from_entry_pct": -0.4649833689735927,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-05",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 79821.69873179746,
+                  "return_pct": 1.615371745823846,
+                  "max_adverse_from_entry_pct": -1.5984741313606277,
                   "max_close_drawdown_pct": -1.9608068770061604
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-19",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 81236.41383660372,
-                  "return_pct": 4.607602366117303,
-                  "max_adverse_from_entry_pct": -2.6629329268046398,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-20",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 81169.03511950027,
+                  "return_pct": 3.3305706212965136,
+                  "max_adverse_from_entry_pct": -3.7713937489322613,
                   "max_close_drawdown_pct": -6.982683383797106
                 }
               }
@@ -12512,22 +12599,22 @@
               "btc": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-04",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 79671.25767420157,
-                  "return_pct": 2.5921609434228055,
-                  "max_adverse_from_entry_pct": -0.4649833689735927,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-05",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 79821.69873179746,
+                  "return_pct": 1.615371745823846,
+                  "max_adverse_from_entry_pct": -1.5984741313606277,
                   "max_close_drawdown_pct": -1.9608068770061604
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-19",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 81236.41383660372,
-                  "return_pct": 4.607602366117303,
-                  "max_adverse_from_entry_pct": -2.6629329268046398,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-20",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 81169.03511950027,
+                  "return_pct": 3.3305706212965136,
+                  "max_adverse_from_entry_pct": -3.7713937489322613,
                   "max_close_drawdown_pct": -6.982683383797106
                 }
               }
@@ -12605,22 +12692,22 @@
               "btc": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-04",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 79671.25767420157,
-                  "return_pct": 2.5921609434228055,
-                  "max_adverse_from_entry_pct": -0.4649833689735927,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-05",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 79821.69873179746,
+                  "return_pct": 1.615371745823846,
+                  "max_adverse_from_entry_pct": -1.5984741313606277,
                   "max_close_drawdown_pct": -1.9608068770061604
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-19",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 81236.41383660372,
-                  "return_pct": 4.607602366117303,
-                  "max_adverse_from_entry_pct": -2.6629329268046398,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-20",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 81169.03511950027,
+                  "return_pct": 3.3305706212965136,
+                  "max_adverse_from_entry_pct": -3.7713937489322613,
                   "max_close_drawdown_pct": -6.982683383797106
                 }
               }
@@ -12694,22 +12781,22 @@
               "btc": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-04",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 79671.25767420157,
-                  "return_pct": 2.5921609434228055,
-                  "max_adverse_from_entry_pct": -0.4649833689735927,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-05",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 79821.69873179746,
+                  "return_pct": 1.615371745823846,
+                  "max_adverse_from_entry_pct": -1.5984741313606277,
                   "max_close_drawdown_pct": -1.9608068770061604
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-19",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 81236.41383660372,
-                  "return_pct": 4.607602366117303,
-                  "max_adverse_from_entry_pct": -2.6629329268046398,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-20",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 81169.03511950027,
+                  "return_pct": 3.3305706212965136,
+                  "max_adverse_from_entry_pct": -3.7713937489322613,
                   "max_close_drawdown_pct": -6.982683383797106
                 }
               }
@@ -12783,22 +12870,22 @@
               "btc": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-04",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 79671.25767420157,
-                  "return_pct": 2.5921609434228055,
-                  "max_adverse_from_entry_pct": -0.4649833689735927,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-05",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 79821.69873179746,
+                  "return_pct": 1.615371745823846,
+                  "max_adverse_from_entry_pct": -1.5984741313606277,
                   "max_close_drawdown_pct": -1.9608068770061604
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-30",
-                  "end_date": "2026-09-19",
-                  "entry_value": 77658.23133225394,
-                  "end_value": 81236.41383660372,
-                  "return_pct": 4.607602366117303,
-                  "max_adverse_from_entry_pct": -2.6629329268046398,
+                  "entry_date": "2026-08-31",
+                  "end_date": "2026-09-20",
+                  "entry_value": 78552.77932895812,
+                  "end_value": 81169.03511950027,
+                  "return_pct": 3.3305706212965136,
+                  "max_adverse_from_entry_pct": -3.7713937489322613,
                   "max_close_drawdown_pct": -6.982683383797106
                 }
               }
@@ -19122,9 +19209,14 @@
                   "max_close_drawdown_pct": -6.991788598893367
                 },
                 "20": {
-                  "status": "pending",
-                  "available_closes": 20,
-                  "needed_closes": 21
+                  "status": "mature",
+                  "entry_date": "2026-12-08",
+                  "end_date": "2026-12-28",
+                  "entry_value": 47300.27622161948,
+                  "end_value": 48988.812189241035,
+                  "return_pct": 3.569822636362896,
+                  "max_adverse_from_entry_pct": -6.982090090048376,
+                  "max_close_drawdown_pct": -12.74647143453651
                 }
               }
             }
@@ -19201,7 +19293,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 19,
+                  "available_closes": 20,
                   "needed_closes": 21
                 }
               }
@@ -19275,7 +19367,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 18,
+                  "available_closes": 19,
                   "needed_closes": 21
                 }
               }
@@ -19349,7 +19441,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 17,
+                  "available_closes": 18,
                   "needed_closes": 21
                 }
               }
@@ -19427,7 +19519,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 14,
+                  "available_closes": 15,
                   "needed_closes": 21
                 }
               }
@@ -19505,7 +19597,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 13,
+                  "available_closes": 14,
                   "needed_closes": 21
                 }
               }
@@ -19583,7 +19675,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 12,
+                  "available_closes": 13,
                   "needed_closes": 21
                 }
               }
@@ -19657,7 +19749,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 11,
+                  "available_closes": 12,
                   "needed_closes": 21
                 }
               }
@@ -19721,7 +19813,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 10,
+                  "available_closes": 11,
                   "needed_closes": 21
                 }
               }
@@ -19789,7 +19881,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 7,
+                  "available_closes": 8,
                   "needed_closes": 21
                 }
               }
@@ -19857,7 +19949,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 6,
+                  "available_closes": 7,
                   "needed_closes": 21
                 }
               }
@@ -19914,13 +20006,18 @@
               },
               "btc": {
                 "5": {
-                  "status": "pending",
-                  "available_closes": 5,
-                  "needed_closes": 6
+                  "status": "mature",
+                  "entry_date": "2026-12-23",
+                  "end_date": "2026-12-28",
+                  "entry_value": 47005.32981073412,
+                  "end_value": 48988.812189241035,
+                  "return_pct": 4.219696758842795,
+                  "max_adverse_from_entry_pct": 0,
+                  "max_close_drawdown_pct": -1.7490086981716058
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 5,
+                  "available_closes": 6,
                   "needed_closes": 21
                 }
               }
@@ -19974,12 +20071,12 @@
               "btc": {
                 "5": {
                   "status": "pending",
-                  "available_closes": 4,
+                  "available_closes": 5,
                   "needed_closes": 6
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 4,
+                  "available_closes": 5,
                   "needed_closes": 21
                 }
               }

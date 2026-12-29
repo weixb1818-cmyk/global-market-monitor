@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T00:15:56.230056+00:00",
+  "checked_at": "2026-12-29T00:45:44.520331+00:00",
   "planned_beijing": "08:15",
   "window_days": 10,
   "observed_days": 10,
@@ -1209,6 +1209,26 @@
       "status": "observed",
       "runs": [
         {
+          "run_id": 52419426262,
+          "url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/52419426262",
+          "event": "workflow_dispatch",
+          "head_sha": "c9401a102b06e116eb3d277b1d5d7c6c1b2fe985",
+          "trigger_origin": "host_cron",
+          "display_title": "host_cron | 2026-12-29_0845-fc8e64dadc3f",
+          "created_at": "2026-12-29T00:45:06Z",
+          "started_at": "2026-12-29T00:45:06Z",
+          "completed_at": "2026-12-29T00:45:13Z",
+          "conclusion": null,
+          "job_conclusions": {
+            "gate": "success",
+            "update": null
+          },
+          "source_all_success": null,
+          "matched_cron": null,
+          "delay_seconds": 1806.0,
+          "timing_note": "Includes native schedule, host cron and separately labelled diagnostic dispatches. Arrival grouped by actual Beijing date; delay relative to that date primary 08:15 target, not proof of nominal schedule date or backup cron. Completed time from last job, not updated_at. Source success unknown unless read against per-run evidence."
+        },
+        {
           "run_id": 52415243583,
           "url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/52415243583",
           "event": "workflow_dispatch",
@@ -1217,11 +1237,12 @@
           "display_title": "host_cron | 2026-12-29_0815-5f70347bcaab",
           "created_at": "2026-12-29T00:15:04Z",
           "started_at": "2026-12-29T00:15:04Z",
-          "completed_at": "2026-12-29T00:15:19Z",
-          "conclusion": null,
+          "completed_at": "2026-12-29T00:17:41Z",
+          "conclusion": "success",
           "job_conclusions": {
             "gate": "success",
-            "update": null
+            "update": "success",
+            "deploy": "success"
           },
           "source_all_success": null,
           "matched_cron": null,
