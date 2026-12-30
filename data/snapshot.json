@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:45:37.568523+00:00",
+  "generated_at": "2026-12-30T00:15:32.178149+00:00",
   "timezone": "Asia/Tokyo",
   "indicators": [
     {
@@ -15,10 +15,10 @@
       "series_definition": "sina-diniw-dxy-daily-v1",
       "source_url": "https://finance.sina.com.cn/money/forex/hq/DINIW.shtml",
       "quote_note": "新浪DINIW美元指数日线；非DX期货、非其他美元指数。保守排除纽约当日未确认日线。",
-      "value": 106.1201,
-      "change_1": 0.00537156125841598,
-      "change_20": 2.0014840759800645,
-      "as_of": "2026-12-25",
+      "value": 106.432,
+      "change_1": 0.2939122748659484,
+      "change_20": 1.9148290327800854,
+      "as_of": "2026-12-28",
       "observation_count": 120,
       "source": "新浪财经 / DINIW / 美元指数日线，非DX期货",
       "status": "ok",
@@ -35,10 +35,10 @@
       "kind": "yield",
       "calendar": "bond",
       "value": 4.85,
-      "change_1": -1.0000000000000675,
-      "change_20": 23.999999999999932,
-      "as_of": "2026-12-24",
-      "observation_count": 115,
+      "change_1": 0.0,
+      "change_20": 15.999999999999925,
+      "as_of": "2026-12-28",
+      "observation_count": 116,
       "source": "FRED / DGS2",
       "status": "ok",
       "error": null,
@@ -54,14 +54,14 @@
       "kind": "yield",
       "calendar": "bond",
       "value": 5.04,
-      "change_1": 0.9999999999999787,
-      "change_20": 19.00000000000004,
-      "as_of": "2026-12-24",
-      "observation_count": 115,
+      "change_1": 0.0,
+      "change_20": 9.999999999999964,
+      "as_of": "2026-12-28",
+      "observation_count": 116,
       "source": "FRED / DGS10",
       "status": "ok",
       "error": null,
-      "interpretation": "长期融资及估值折现压力上升"
+      "interpretation": "长端利率基本稳定，关注后续变化"
     },
     {
       "id": "real10y",
@@ -73,10 +73,10 @@
       "kind": "yield",
       "calendar": "bond",
       "value": 2.87,
-      "change_1": 1.000000000000023,
-      "change_20": 14.000000000000012,
-      "as_of": "2026-12-24",
-      "observation_count": 115,
+      "change_1": 0.0,
+      "change_20": 8.000000000000007,
+      "as_of": "2026-12-28",
+      "observation_count": 116,
       "source": "FRED / DFII10",
       "status": "ok",
       "error": null,
@@ -91,11 +91,11 @@
       "unit": "bp",
       "kind": "spread",
       "calendar": "bond",
-      "value": 19.0,
-      "change_1": 0.0,
-      "change_20": -6.0,
-      "as_of": "2026-12-28",
-      "observation_count": 116,
+      "value": 22.0,
+      "change_1": 3.0,
+      "change_20": 3.0,
+      "as_of": "2026-12-29",
+      "observation_count": 117,
       "source": "FRED / T10Y2Y",
       "status": "ok",
       "error": null,
@@ -110,11 +110,11 @@
       "unit": "bp",
       "kind": "spread",
       "calendar": "bond",
-      "value": 54.0,
-      "change_1": -3.9999999999999925,
-      "change_20": -4.999999999999993,
-      "as_of": "2026-12-28",
-      "observation_count": 116,
+      "value": 60.0,
+      "change_1": 5.999999999999995,
+      "change_20": -1.0000000000000009,
+      "as_of": "2026-12-29",
+      "observation_count": 117,
       "source": "FRED / T10Y3M",
       "status": "ok",
       "error": null,
@@ -129,11 +129,11 @@
       "unit": "点",
       "kind": "points",
       "calendar": "nyse",
-      "value": 14.82,
-      "change_1": -0.8599999999999994,
-      "change_20": -11.98,
-      "as_of": "2026-12-24",
-      "observation_count": 119,
+      "value": 15.43,
+      "change_1": 0.6099999999999994,
+      "change_20": -8.330000000000002,
+      "as_of": "2026-12-28",
+      "observation_count": 120,
       "source": "FRED / VIXCLS",
       "status": "ok",
       "error": null,
@@ -148,11 +148,11 @@
       "unit": "bp",
       "kind": "spread",
       "calendar": "nyse",
-      "value": 353.0,
-      "change_1": -2.0000000000000018,
-      "change_20": -24.00000000000002,
-      "as_of": "2026-12-24",
-      "observation_count": 119,
+      "value": 352.0,
+      "change_1": -0.9999999999999787,
+      "change_20": -16.000000000000014,
+      "as_of": "2026-12-28",
+      "observation_count": 120,
       "source": "FRED / BAMLH0A0HYM2",
       "status": "ok",
       "error": null,
@@ -167,15 +167,15 @@
       "unit": "点",
       "kind": "price",
       "calendar": "nyse",
-      "value": 7430.93,
-      "change_1": 0.7113969890654381,
-      "change_20": 3.454790485021131,
-      "as_of": "2026-12-24",
-      "observation_count": 117,
+      "value": 7418.97,
+      "change_1": -0.16094889872465545,
+      "change_20": 1.664681965991055,
+      "as_of": "2026-12-28",
+      "observation_count": 118,
       "source": "FRED / SP500",
       "status": "ok",
       "error": null,
-      "interpretation": "近20期上涨，关注大盘风险偏好"
+      "interpretation": "近20期震荡，关注大盘风险偏好"
     },
     {
       "id": "nasdaq100",
@@ -186,11 +186,11 @@
       "unit": "点",
       "kind": "price",
       "calendar": "nyse",
-      "value": 28003.51,
-      "change_1": 0.4969309213264994,
-      "change_20": 7.511872814039289,
-      "as_of": "2026-12-24",
-      "observation_count": 117,
+      "value": 27924.63,
+      "change_1": -0.28167897524273844,
+      "change_20": 4.4833589571954935,
+      "as_of": "2026-12-28",
+      "observation_count": 118,
       "source": "FRED / NASDAQ100",
       "status": "ok",
       "error": null,
@@ -209,10 +209,10 @@
       "source_url": "https://frankfurter.dev/",
       "source_label": null,
       "quote_note": "多源合成参考价，非现货收盘或COMEX期货；上游可能不同日。",
-      "value": 3609.42,
-      "change_1": -0.4245739776705504,
-      "change_20": -4.267034453491769,
-      "as_of": "2026-12-28",
+      "value": 3599.08,
+      "change_1": -0.22095618303046294,
+      "change_20": -4.679070383367545,
+      "as_of": "2026-12-29",
       "observation_count": 120,
       "source": "Frankfurter / XAU/USD / 多源合成参考价，非收盘",
       "status": "ok",
@@ -220,68 +220,67 @@
       "source_components": [
         {
           "provider": "BCBO",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "BCP",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "BNR",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "BOM",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "BSH",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "CBA",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "CBAR",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "CBO",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "CBR",
-          "date": "2026-12-25"
+          "date": "2026-12-29"
         },
         {
           "provider": "CBSL",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "NBM",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "NBP",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "NBU",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "PMA",
-          "date": "2026-12-27"
+          "date": "2026-12-28"
         }
       ],
       "component_dates": [
-        "2026-12-25",
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "mixed_component_dates": true,
-      "warning": "合成参考价混合不同来源日期：2026-12-25,2026-12-27,2026-12-28；历史可能修订",
+      "warning": "合成参考价混合不同来源日期：2026-12-28,2026-12-29；历史可能修订",
       "interpretation": "合成参考近20期下跌；成分日期混合，历史可能修订"
     },
     {
@@ -319,10 +318,10 @@
       "series_definition": "em-hg00y-completed-session-v1",
       "source_url": "https://quote.eastmoney.com/globalfuture/HG00Y.html",
       "quote_note": "东方财富HG00Y期货序列，换月规则由供数方维护、尚未核实；历史失败时仅累积纽约17:00末笔快照，非官方结算；不足21期不判断趋势。",
-      "value": 5.5125,
-      "change_1": 0.07261504946900477,
-      "change_20": 1.4539431305788053,
-      "as_of": "2026-12-24",
+      "value": 5.477,
+      "change_1": -0.6439909297052182,
+      "change_20": -2.405559515324296,
+      "as_of": "2026-12-28",
       "observation_count": 120,
       "source": "东方财富 / 101.HG00Y / COMEX铜日线；供数方换月序列",
       "status": "ok",
@@ -380,11 +379,11 @@
       "series_definition": "ecb-reference-cross-v1",
       "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
       "quote_note": "ECB同日EURJPY÷EURUSD，日参考汇率，非纽约收盘。",
-      "value": 162.57375667322282,
-      "change_1": 0.3825603383244447,
-      "change_20": 1.900386240403984,
-      "as_of": "2026-12-28",
-      "observation_count": 90,
+      "value": 162.79309697992872,
+      "change_1": 0.13491741299107574,
+      "change_20": 1.9761944971159462,
+      "as_of": "2026-12-29",
+      "observation_count": 91,
       "source": "ECB / 同日EURJPY÷EURUSD / 日参考汇率，非收盘",
       "status": "ok",
       "error": null,
@@ -402,10 +401,10 @@
       "series_definition": "cnh-blended-reference-v1",
       "source_url": "https://frankfurter.dev/currencies/cnh/",
       "quote_note": "准确CNH离岸人民币，多源合成参考汇率，非纽约收盘；上游可能不同日。",
-      "value": 6.6863,
-      "change_1": -0.09413381944236576,
-      "change_20": 0.38886553360157894,
-      "as_of": "2026-12-28",
+      "value": 6.6763,
+      "change_1": -0.08978944375438447,
+      "change_20": 0.23571450019519435,
+      "as_of": "2026-12-29",
       "observation_count": 120,
       "source": "Frankfurter / USD/CNH / 多源合成参考价，非收盘",
       "status": "ok",
@@ -413,15 +412,15 @@
       "source_components": [
         {
           "provider": "BB",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "BCBO",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "BCRA",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "BI",
@@ -429,35 +428,35 @@
         },
         {
           "provider": "BM",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "BSH",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "CBS",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "CBSL",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "CBUAE",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "NBC",
-          "date": "2026-12-18"
+          "date": "2026-12-28"
         }
       ],
       "component_dates": [
-        "2026-12-18",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "mixed_component_dates": true,
-      "warning": "合成参考价混合不同来源日期：2026-12-18,2026-12-28；历史可能修订",
+      "warning": "合成参考价混合不同来源日期：2026-12-28,2026-12-29；历史可能修订",
       "interpretation": "美元相对离岸人民币升值，关注汇率波动"
     }
   ],
@@ -466,20 +465,20 @@
     "mode": "full",
     "missing": [],
     "signal_dates": {
-      "dxy": "2026-12-25",
-      "real10y": "2026-12-24",
-      "us2y": "2026-12-24",
-      "hy": "2026-12-24",
-      "vix": "2026-12-24"
+      "dxy": "2026-12-28",
+      "real10y": "2026-12-28",
+      "us2y": "2026-12-28",
+      "hy": "2026-12-28",
+      "vix": "2026-12-28"
     },
     "risk_alerts": [],
     "state": "中性/信号分歧",
     "reason": "美元走强、实际利率变化有限；信用和波动未显著恶化，信号未形成一致方向",
     "uncertainty": "信用利差暂未显著恶化",
     "signals": [
-      "美元 +2.00% · 2026-12-25",
-      "实际利率 +14bp · 2026-12-24",
-      "HY -24bp · 2026-12-24 / VIX -12.0点 · 2026-12-24"
+      "美元 +1.91% · 2026-12-28",
+      "实际利率 +8bp · 2026-12-28",
+      "HY -16bp · 2026-12-28 / VIX -8.3点 · 2026-12-28"
     ]
   },
   "limited_macro": {
@@ -489,30 +488,30 @@
       "美元指数 DXY"
     ],
     "signal_dates": {
-      "real10y": "2026-12-24",
-      "us2y": "2026-12-24",
-      "hy": "2026-12-24",
-      "vix": "2026-12-24"
+      "real10y": "2026-12-28",
+      "us2y": "2026-12-28",
+      "hy": "2026-12-28",
+      "vix": "2026-12-28"
     },
     "risk_alerts": [],
     "state": "有限风险提示",
     "reason": "信用与波动未共同恶化；不能据此确认整体宽松",
     "uncertainty": "DXY异常、缺失或过期，结论不完整；不判断美元相关整体金融条件",
     "signals": [
-      "实际利率 +14bp · 2026-12-24",
-      "HY -24bp · 2026-12-24",
-      "VIX -12.0点 · 2026-12-24"
+      "实际利率 +8bp · 2026-12-28",
+      "HY -16bp · 2026-12-28",
+      "VIX -8.3点 · 2026-12-28"
     ]
   },
   "risk_alerts": [],
   "spread_checks": [
     {
       "id": "spread10y2y",
-      "as_of": "2026-12-28",
+      "as_of": "2026-12-29",
       "status": "not_comparable",
       "reason": "尚未完成同日底层交叉核验：缺少同一日期的有效长短端收益率，未跨日期相减",
       "latest_common": {
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "official_bp": 19.0,
         "long_yield_pct": 5.04,
         "short_yield_pct": 4.85,
@@ -524,17 +523,17 @@
     },
     {
       "id": "spread10y3m",
-      "as_of": "2026-12-28",
+      "as_of": "2026-12-29",
       "status": "not_comparable",
       "reason": "尚未完成同日底层交叉核验：缺少同一日期的有效长短端收益率，未跨日期相减",
       "latest_common": {
-        "as_of": "2026-12-24",
-        "official_bp": 57.99999999999999,
+        "as_of": "2026-12-28",
+        "official_bp": 54.0,
         "long_yield_pct": 5.04,
-        "short_yield_pct": 4.46,
-        "same_date_bp": 58.00000000000001,
-        "signed_difference_bp": -1.4210854715202004e-14,
-        "difference_bp": 1.4210854715202004e-14,
+        "short_yield_pct": 4.5,
+        "same_date_bp": 54.0,
+        "signed_difference_bp": 0.0,
+        "difference_bp": 0.0,
         "status": "ok"
       }
     }
@@ -543,10 +542,10 @@
     {
       "id": "spread10y2y",
       "tolerance_bp": 2,
-      "observations": 115,
+      "observations": 116,
       "warnings": 0,
       "latest_common": {
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "official_bp": 19.0,
         "long_yield_pct": 5.04,
         "short_yield_pct": 4.85,
@@ -1705,22 +1704,32 @@
           "signed_difference_bp": -3.907985046680551e-14,
           "difference_bp": 3.907985046680551e-14,
           "status": "ok"
+        },
+        {
+          "as_of": "2026-12-28",
+          "official_bp": 19.0,
+          "long_yield_pct": 5.04,
+          "short_yield_pct": 4.85,
+          "same_date_bp": 19.00000000000004,
+          "signed_difference_bp": -3.907985046680551e-14,
+          "difference_bp": 3.907985046680551e-14,
+          "status": "ok"
         }
       ]
     },
     {
       "id": "spread10y3m",
       "tolerance_bp": 2,
-      "observations": 115,
+      "observations": 116,
       "warnings": 0,
       "latest_common": {
-        "as_of": "2026-12-24",
-        "official_bp": 57.99999999999999,
+        "as_of": "2026-12-28",
+        "official_bp": 54.0,
         "long_yield_pct": 5.04,
-        "short_yield_pct": 4.46,
-        "same_date_bp": 58.00000000000001,
-        "signed_difference_bp": -1.4210854715202004e-14,
-        "difference_bp": 1.4210854715202004e-14,
+        "short_yield_pct": 4.5,
+        "same_date_bp": 54.0,
+        "signed_difference_bp": 0.0,
+        "difference_bp": 0.0,
         "status": "ok"
       },
       "comparisons": [
@@ -2873,6 +2882,16 @@
           "signed_difference_bp": -1.4210854715202004e-14,
           "difference_bp": 1.4210854715202004e-14,
           "status": "ok"
+        },
+        {
+          "as_of": "2026-12-28",
+          "official_bp": 54.0,
+          "long_yield_pct": 5.04,
+          "short_yield_pct": 4.5,
+          "same_date_bp": 54.0,
+          "signed_difference_bp": 0.0,
+          "difference_bp": 0.0,
+          "status": "ok"
         }
       ]
     }
@@ -2884,8 +2903,8 @@
       "observations": 120,
       "unique_dates": 120,
       "ascending": true,
-      "first_date": "2026-07-10",
-      "last_date": "2026-12-24",
+      "first_date": "2026-07-13",
+      "last_date": "2026-12-28",
       "expected_cme_sessions": 120,
       "missing_sessions": [],
       "unexpected_dates": [],
@@ -6011,10 +6030,10 @@
   "update_context": {
     "event": "workflow_dispatch",
     "schedule": null,
-    "run_url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/52419426262",
+    "run_url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/52644016702",
     "origin": "host_cron",
-    "planned_at": "2026-12-29T08:45:00+08:00",
-    "requested_at": "2026-12-29T00:45:01.861310+00:00",
-    "dispatch_id": "2026-12-29_0845-fc8e64dadc3f"
+    "planned_at": "2026-12-30T08:15:00+08:00",
+    "requested_at": "2026-12-30T00:15:01.520245+00:00",
+    "dispatch_id": "2026-12-30_0815-3d7a3f96d5e2"
   }
 }
