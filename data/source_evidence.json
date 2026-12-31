@@ -1,51 +1,35 @@
 {
-  "started_at": "2026-12-31T00:15:50.420394+00:00",
-  "completed_at": "2026-12-31T00:16:03.077526+00:00",
-  "code_commit": "ff258a471a8ed5b06ab879ee1ce6bc5f255755dd",
+  "started_at": "2026-12-31T00:45:40.321773+00:00",
+  "completed_at": "2026-12-31T00:45:49.302819+00:00",
+  "code_commit": "77dff544bb40ae05341ac066bfff429861f1223a",
   "working_tree_dirty_at_start": false,
   "update_context": {
     "event": "workflow_dispatch",
     "schedule": null,
-    "run_url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/52868761691",
+    "run_url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/52873000969",
     "origin": "host_cron",
-    "planned_at": "2026-12-31T08:15:00+08:00",
-    "requested_at": "2026-12-31T00:15:01.599750+00:00",
-    "dispatch_id": "2026-12-31_0815-fd10744b3447"
+    "planned_at": "2026-12-31T08:45:00+08:00",
+    "requested_at": "2026-12-31T00:45:01.319759+00:00",
+    "dispatch_id": "2026-12-31_0845-6832a778e6c5"
   },
   "requests": [
     {
       "indicator": "dxy",
-      "requested_at": "2026-12-31T00:15:50.436723+00:00",
-      "completed_at": "2026-12-31T00:15:51.065985+00:00",
+      "requested_at": "2026-12-31T00:45:40.345133+00:00",
+      "completed_at": "2026-12-31T00:45:41.231281+00:00",
       "endpoint": "https://hq.sinajs.cn/list=DINIW",
       "params": {},
       "status": 200,
-      "response_sha256": "56a3d71fdb2982fc870ca2dfa232f970ff63d9794c340367eea7fe3ed38cea41",
+      "response_sha256": "e70f46bedbf6309c965e20b8ed3652d3e9afcb13119887ee81ba1999fce54ab6",
       "error_type": null,
       "bytes": 116,
       "server_date": null,
       "content_type": "application/javascript; charset=GB18030"
     },
     {
-      "indicator": "real10y",
-      "requested_at": "2026-12-31T00:15:50.437307+00:00",
-      "completed_at": "2026-12-31T00:15:51.822590+00:00",
-      "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
-      "params": {
-        "id": "DFII10",
-        "cosd": "2026-08-23"
-      },
-      "status": 200,
-      "response_sha256": "97ff034ca18c528c24fd2478789c224df2a111972fc0cdd1f3f40a479df325d5",
-      "error_type": null,
-      "bytes": 1476,
-      "server_date": "Thu, 31 Dec 2026 00:15:51 GMT",
-      "content_type": "application/csv"
-    },
-    {
       "indicator": "spread10y3m",
-      "requested_at": "2026-12-31T00:15:50.439145+00:00",
-      "completed_at": "2026-12-31T00:15:51.851704+00:00",
+      "requested_at": "2026-12-31T00:45:40.350709+00:00",
+      "completed_at": "2026-12-31T00:45:41.898379+00:00",
       "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
       "params": {
         "id": "T10Y3M",
@@ -55,90 +39,13 @@
       "response_sha256": "2688cb5d27c9e5989610c23bdae68c38e79ea840456e8c3b7c0ed98077972b8a",
       "error_type": null,
       "bytes": 1492,
-      "server_date": "Thu, 31 Dec 2026 00:15:51 GMT",
+      "server_date": "Thu, 31 Dec 2026 00:45:41 GMT",
       "content_type": "application/csv"
-    },
-    {
-      "indicator": "spread10y2y",
-      "requested_at": "2026-12-31T00:15:50.437530+00:00",
-      "completed_at": "2026-12-31T00:15:51.897255+00:00",
-      "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
-      "params": {
-        "id": "T10Y2Y",
-        "cosd": "2026-08-23"
-      },
-      "status": 200,
-      "response_sha256": "e4c2fafec29dd2efdb005b993ad4c800b9b4ed535c6677f0f3faa5597328c57d",
-      "error_type": null,
-      "bytes": 1492,
-      "server_date": "Thu, 31 Dec 2026 00:15:51 GMT",
-      "content_type": "application/csv"
-    },
-    {
-      "indicator": "us2y",
-      "requested_at": "2026-12-31T00:15:50.437007+00:00",
-      "completed_at": "2026-12-31T00:15:52.640213+00:00",
-      "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
-      "params": {
-        "id": "DGS2",
-        "cosd": "2026-08-23"
-      },
-      "status": 200,
-      "response_sha256": "94022befb8726f464ca186ed386024990663f1190e0086db8ca8edc59f2cf5a1",
-      "error_type": null,
-      "bytes": 1474,
-      "server_date": "Thu, 31 Dec 2026 00:15:52 GMT",
-      "content_type": "application/csv"
-    },
-    {
-      "indicator": "vix",
-      "requested_at": "2026-12-31T00:15:51.825662+00:00",
-      "completed_at": "2026-12-31T00:15:53.323253+00:00",
-      "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
-      "params": {
-        "id": "VIXCLS",
-        "cosd": "2026-08-23"
-      },
-      "status": 200,
-      "response_sha256": "39474e9e9ac0f7fcd171eadbb568a27eae87f9f025f96e4575e68f6b39fe765a",
-      "error_type": null,
-      "bytes": 1571,
-      "server_date": "Thu, 31 Dec 2026 00:15:53 GMT",
-      "content_type": "application/csv"
-    },
-    {
-      "indicator": "hy",
-      "requested_at": "2026-12-31T00:15:51.852553+00:00",
-      "completed_at": "2026-12-31T00:15:53.369440+00:00",
-      "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
-      "params": {
-        "id": "BAMLH0A0HYM2",
-        "cosd": "2026-08-23"
-      },
-      "status": 200,
-      "response_sha256": "62f94de2266ffe1f4daaee1260d804c33b088da60324e61207f73055f93f4d6a",
-      "error_type": null,
-      "bytes": 1486,
-      "server_date": "Thu, 31 Dec 2026 00:15:53 GMT",
-      "content_type": "application/csv"
-    },
-    {
-      "indicator": "gold",
-      "requested_at": "2026-12-31T00:15:53.324135+00:00",
-      "completed_at": "2026-12-31T00:15:53.467506+00:00",
-      "endpoint": "https://api.frankfurter.dev/v2/currency/xau",
-      "params": {},
-      "status": 200,
-      "response_sha256": "385c88449c2d0c37348374733207d0ad58c6959a5eef40404212d2e08d8b2ba1",
-      "error_type": null,
-      "bytes": 285,
-      "server_date": "Thu, 31 Dec 2026 00:15:53 GMT",
-      "content_type": "application/json; charset=utf-8"
     },
     {
       "indicator": "us10y",
-      "requested_at": "2026-12-31T00:15:50.437145+00:00",
-      "completed_at": "2026-12-31T00:15:53.690362+00:00",
+      "requested_at": "2026-12-31T00:45:40.347020+00:00",
+      "completed_at": "2026-12-31T00:45:42.515133+00:00",
       "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
       "params": {
         "id": "DGS10",
@@ -148,13 +55,45 @@
       "response_sha256": "8d033bbb8512d06fe3570745c1397119aeddac904a6fa5bb312adb92b2bef220",
       "error_type": null,
       "bytes": 1475,
-      "server_date": "Thu, 31 Dec 2026 00:15:53 GMT",
+      "server_date": "Thu, 31 Dec 2026 00:45:42 GMT",
+      "content_type": "application/csv"
+    },
+    {
+      "indicator": "us2y",
+      "requested_at": "2026-12-31T00:45:40.345635+00:00",
+      "completed_at": "2026-12-31T00:45:42.788066+00:00",
+      "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+      "params": {
+        "id": "DGS2",
+        "cosd": "2026-08-23"
+      },
+      "status": 200,
+      "response_sha256": "94022befb8726f464ca186ed386024990663f1190e0086db8ca8edc59f2cf5a1",
+      "error_type": null,
+      "bytes": 1474,
+      "server_date": "Thu, 31 Dec 2026 00:45:42 GMT",
+      "content_type": "application/csv"
+    },
+    {
+      "indicator": "vix",
+      "requested_at": "2026-12-31T00:45:41.901442+00:00",
+      "completed_at": "2026-12-31T00:45:42.962948+00:00",
+      "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+      "params": {
+        "id": "VIXCLS",
+        "cosd": "2026-08-23"
+      },
+      "status": 200,
+      "response_sha256": "39474e9e9ac0f7fcd171eadbb568a27eae87f9f025f96e4575e68f6b39fe765a",
+      "error_type": null,
+      "bytes": 1571,
+      "server_date": "Thu, 31 Dec 2026 00:45:42 GMT",
       "content_type": "application/csv"
     },
     {
       "indicator": "dxy",
-      "requested_at": "2026-12-31T00:15:51.143564+00:00",
-      "completed_at": "2026-12-31T00:15:53.728791+00:00",
+      "requested_at": "2026-12-31T00:45:41.243293+00:00",
+      "completed_at": "2026-12-31T00:45:43.190356+00:00",
       "endpoint": "https://vip.stock.finance.sina.com.cn/forex/api/jsonp.php/var%20_DATA=/NewForexService.getDayKLine",
       "params": {
         "symbol": "DINIW"
@@ -163,13 +102,77 @@
       "response_sha256": "c1274a4cfc98ae7cc149434647172bfa5e6879f5587992f170fc2d0fabdce3f1",
       "error_type": null,
       "bytes": 478384,
-      "server_date": "Thu, 31 Dec 2026 00:15:52 GMT",
+      "server_date": "Thu, 31 Dec 2026 00:45:42 GMT",
       "content_type": "application/javascript; charset=gbk"
     },
     {
+      "indicator": "gold",
+      "requested_at": "2026-12-31T00:45:43.304049+00:00",
+      "completed_at": "2026-12-31T00:45:43.366255+00:00",
+      "endpoint": "https://api.frankfurter.dev/v2/currency/xau",
+      "params": {},
+      "status": 200,
+      "response_sha256": "385c88449c2d0c37348374733207d0ad58c6959a5eef40404212d2e08d8b2ba1",
+      "error_type": null,
+      "bytes": 285,
+      "server_date": "Thu, 31 Dec 2026 00:45:43 GMT",
+      "content_type": "application/json; charset=utf-8"
+    },
+    {
+      "indicator": "gold",
+      "requested_at": "2026-12-31T00:45:43.366701+00:00",
+      "completed_at": "2026-12-31T00:45:43.443408+00:00",
+      "endpoint": "https://api.frankfurter.dev/v2/rates",
+      "params": {
+        "base": "XAU",
+        "quotes": "USD",
+        "from": "2026-08-23",
+        "to": "2026-12-30",
+        "expand": "providers"
+      },
+      "status": 200,
+      "response_sha256": "2916927fcdbf7bff96637a036bb5a09bb0eb1eddcbb4b8598d2bb0648da510b5",
+      "error_type": null,
+      "bytes": 107771,
+      "server_date": "Thu, 31 Dec 2026 00:45:43 GMT",
+      "content_type": "application/json; charset=utf-8"
+    },
+    {
+      "indicator": "spread10y2y",
+      "requested_at": "2026-12-31T00:45:40.349263+00:00",
+      "completed_at": "2026-12-31T00:45:43.742094+00:00",
+      "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+      "params": {
+        "id": "T10Y2Y",
+        "cosd": "2026-08-23"
+      },
+      "status": 200,
+      "response_sha256": "e4c2fafec29dd2efdb005b993ad4c800b9b4ed535c6677f0f3faa5597328c57d",
+      "error_type": null,
+      "bytes": 1492,
+      "server_date": "Thu, 31 Dec 2026 00:45:43 GMT",
+      "content_type": "application/csv"
+    },
+    {
+      "indicator": "real10y",
+      "requested_at": "2026-12-31T00:45:40.347372+00:00",
+      "completed_at": "2026-12-31T00:45:43.788863+00:00",
+      "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+      "params": {
+        "id": "DFII10",
+        "cosd": "2026-08-23"
+      },
+      "status": 200,
+      "response_sha256": "97ff034ca18c528c24fd2478789c224df2a111972fc0cdd1f3f40a479df325d5",
+      "error_type": null,
+      "bytes": 1476,
+      "server_date": "Thu, 31 Dec 2026 00:45:43 GMT",
+      "content_type": "application/csv"
+    },
+    {
       "indicator": "btc",
-      "requested_at": "2026-12-31T00:15:53.878336+00:00",
-      "completed_at": "2026-12-31T00:15:53.952119+00:00",
+      "requested_at": "2026-12-31T00:45:43.789957+00:00",
+      "completed_at": "2026-12-31T00:45:43.930942+00:00",
       "endpoint": "https://api.coingecko.com/api/v3/coins/bitcoin/market_chart",
       "params": {
         "vs_currency": "usd",
@@ -177,16 +180,16 @@
         "interval": "daily"
       },
       "status": 200,
-      "response_sha256": "a4caa3f916c09c6ba366b80ed7b091114448843b23fc56c70546da8f53173c3a",
+      "response_sha256": "add56c05c07b3ddd52e56e56606b6ab13f4d298c6a3ba87f970918b1f11b72ba",
       "error_type": null,
-      "bytes": 9318,
-      "server_date": "Thu, 31 Dec 2026 00:15:53 GMT",
+      "bytes": 9422,
+      "server_date": "Thu, 31 Dec 2026 00:45:43 GMT",
       "content_type": "application/json; charset=utf-8"
     },
     {
       "indicator": "eth",
-      "requested_at": "2026-12-31T00:15:53.953388+00:00",
-      "completed_at": "2026-12-31T00:15:54.013019+00:00",
+      "requested_at": "2026-12-31T00:45:43.932171+00:00",
+      "completed_at": "2026-12-31T00:45:44.037836+00:00",
       "endpoint": "https://api.coingecko.com/api/v3/coins/ethereum/market_chart",
       "params": {
         "vs_currency": "usd",
@@ -194,75 +197,64 @@
         "interval": "daily"
       },
       "status": 200,
-      "response_sha256": "443b64f881ca25c2c5d1e2c7acb5bd1cedfdad4cf12bfd82641dc3d8ca7840bd",
+      "response_sha256": "ba158bd1b733f5fe3d62dcf2eae18d0cfb8ea2ce5ad7ac03b3d2c3564dcd7621",
       "error_type": null,
       "bytes": 9475,
-      "server_date": "Thu, 31 Dec 2026 00:15:54 GMT",
+      "server_date": "Thu, 31 Dec 2026 00:45:44 GMT",
       "content_type": "application/json; charset=utf-8"
     },
     {
-      "indicator": "usdjpy",
-      "requested_at": "2026-12-31T00:15:54.014232+00:00",
-      "completed_at": "2026-12-31T00:15:54.570841+00:00",
-      "endpoint": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
-      "params": {},
-      "status": 200,
-      "response_sha256": "71d0e0b23df60f6bfc4fa8c629e48353be1fbfc2f37f002850c66b0d6231f8ce",
-      "error_type": null,
-      "bytes": 68416,
-      "server_date": "Thu, 31 Dec 2026 00:15:54 GMT",
-      "content_type": "text/xml",
-      "raw_path": "data/raw/ecb-71d0e0b23df60f6bfc4fa8c629e48353be1fbfc2f37f002850c66b0d6231f8ce.xml",
-      "raw_reuse_basis": "https://www.ecb.europa.eu/services/disclaimer/html/index.en.html"
-    },
-    {
-      "indicator": "wti",
-      "requested_at": "2026-12-31T00:15:53.370481+00:00",
-      "completed_at": "2026-12-31T00:15:54.666845+00:00",
+      "indicator": "nasdaq100",
+      "requested_at": "2026-12-31T00:45:42.964273+00:00",
+      "completed_at": "2026-12-31T00:45:44.239758+00:00",
       "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
       "params": {
-        "id": "DCOILWTICO",
+        "id": "NASDAQ100",
         "cosd": "2026-08-23"
       },
       "status": 200,
-      "response_sha256": "12994a77a3aa3330f6abcc99486bee7970dda72a2cc8ad6ff1ad1781b95a3bba",
+      "response_sha256": "cfc72aa8e007a6ce11d71a15d75c326e5c2dd50987d014e8ab2277a4a068ba29",
       "error_type": null,
-      "bytes": 1597,
-      "server_date": "Thu, 31 Dec 2026 00:15:54 GMT",
+      "bytes": 1896,
+      "server_date": "Thu, 31 Dec 2026 00:45:44 GMT",
       "content_type": "application/csv"
     },
     {
       "indicator": "usdcnh",
-      "requested_at": "2026-12-31T00:15:54.573820+00:00",
-      "completed_at": "2026-12-31T00:15:54.716772+00:00",
+      "requested_at": "2026-12-31T00:45:44.240953+00:00",
+      "completed_at": "2026-12-31T00:45:44.297743+00:00",
       "endpoint": "https://api.frankfurter.dev/v2/currency/cnh",
       "params": {},
       "status": 200,
       "response_sha256": "5ce582ed1463863662c9a5cdef842c6102907cb1819ee4006f67d18b740e4444",
       "error_type": null,
       "bytes": 266,
-      "server_date": "Thu, 31 Dec 2026 00:15:54 GMT",
+      "server_date": "Thu, 31 Dec 2026 00:45:44 GMT",
       "content_type": "application/json; charset=utf-8"
     },
     {
-      "indicator": "copper",
-      "requested_at": "2026-12-31T00:15:53.691427+00:00",
-      "completed_at": "2026-12-31T00:15:54.864844+00:00",
-      "endpoint": "https://futsse-static.eastmoney.com/redis",
+      "indicator": "usdcnh",
+      "requested_at": "2026-12-31T00:45:44.298362+00:00",
+      "completed_at": "2026-12-31T00:45:44.357008+00:00",
+      "endpoint": "https://api.frankfurter.dev/v2/rates",
       "params": {
-        "msgid": "101_4_info"
+        "base": "USD",
+        "quotes": "CNH",
+        "from": "2026-08-23",
+        "to": "2026-12-30",
+        "expand": "providers"
       },
       "status": 200,
-      "response_sha256": "ff7e3cfbb92e31769f029d17bd709c657d289deb593d094cdd633e84ed9563a6",
+      "response_sha256": "8d11a8548477b33a3fffbeb9b42e57ea05979e8ad6ee0308ac3eec438e3b24ec",
       "error_type": null,
-      "bytes": 705,
-      "server_date": "Thu, 31 Dec 2026 00:15:54 GMT",
-      "content_type": "text/plain;charset=utf-8"
+      "bytes": 63040,
+      "server_date": "Thu, 31 Dec 2026 00:45:44 GMT",
+      "content_type": "application/json; charset=utf-8"
     },
     {
       "indicator": "sp500",
-      "requested_at": "2026-12-31T00:15:51.898228+00:00",
-      "completed_at": "2026-12-31T00:15:55.620951+00:00",
+      "requested_at": "2026-12-31T00:45:42.789258+00:00",
+      "completed_at": "2026-12-31T00:45:44.479686+00:00",
       "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
       "params": {
         "id": "SP500",
@@ -272,13 +264,75 @@
       "response_sha256": "94978e1c43a6f1d9ffd7a878e5f2f14f8a7fb192cdc5a0b85badba09c371b1bc",
       "error_type": null,
       "bytes": 1750,
-      "server_date": "Thu, 31 Dec 2026 00:15:55 GMT",
+      "server_date": "Thu, 31 Dec 2026 00:45:44 GMT",
+      "content_type": "application/csv"
+    },
+    {
+      "indicator": "wti",
+      "requested_at": "2026-12-31T00:45:43.447931+00:00",
+      "completed_at": "2026-12-31T00:45:44.746023+00:00",
+      "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+      "params": {
+        "id": "DCOILWTICO",
+        "cosd": "2026-08-23"
+      },
+      "status": 200,
+      "response_sha256": "12994a77a3aa3330f6abcc99486bee7970dda72a2cc8ad6ff1ad1781b95a3bba",
+      "error_type": null,
+      "bytes": 1597,
+      "server_date": "Thu, 31 Dec 2026 00:45:44 GMT",
       "content_type": "application/csv"
     },
     {
       "indicator": "copper",
-      "requested_at": "2026-12-31T00:15:54.865951+00:00",
-      "completed_at": "2026-12-31T00:15:56.022445+00:00",
+      "requested_at": "2026-12-31T00:45:43.743308+00:00",
+      "completed_at": "2026-12-31T00:45:44.845981+00:00",
+      "endpoint": "https://futsse-static.eastmoney.com/redis",
+      "params": {
+        "msgid": "101_4_info"
+      },
+      "status": 200,
+      "response_sha256": "ff7e3cfbb92e31769f029d17bd709c657d289deb593d094cdd633e84ed9563a6",
+      "error_type": null,
+      "bytes": 705,
+      "server_date": "Thu, 31 Dec 2026 00:45:44 GMT",
+      "content_type": "text/plain;charset=utf-8"
+    },
+    {
+      "indicator": "usdjpy",
+      "requested_at": "2026-12-31T00:45:44.038999+00:00",
+      "completed_at": "2026-12-31T00:45:44.884561+00:00",
+      "endpoint": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
+      "params": {},
+      "status": 200,
+      "response_sha256": "71d0e0b23df60f6bfc4fa8c629e48353be1fbfc2f37f002850c66b0d6231f8ce",
+      "error_type": null,
+      "bytes": 68416,
+      "server_date": "Thu, 31 Dec 2026 00:45:44 GMT",
+      "content_type": "text/xml",
+      "raw_path": "data/raw/ecb-71d0e0b23df60f6bfc4fa8c629e48353be1fbfc2f37f002850c66b0d6231f8ce.xml",
+      "raw_reuse_basis": "https://www.ecb.europa.eu/services/disclaimer/html/index.en.html"
+    },
+    {
+      "indicator": "hy",
+      "requested_at": "2026-12-31T00:45:42.516445+00:00",
+      "completed_at": "2026-12-31T00:45:45.838635+00:00",
+      "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+      "params": {
+        "id": "BAMLH0A0HYM2",
+        "cosd": "2026-08-23"
+      },
+      "status": 200,
+      "response_sha256": "62f94de2266ffe1f4daaee1260d804c33b088da60324e61207f73055f93f4d6a",
+      "error_type": null,
+      "bytes": 1486,
+      "server_date": "Thu, 31 Dec 2026 00:45:45 GMT",
+      "content_type": "application/csv"
+    },
+    {
+      "indicator": "copper",
+      "requested_at": "2026-12-31T00:45:44.847135+00:00",
+      "completed_at": "2026-12-31T00:45:46.145731+00:00",
       "endpoint": "https://push2his.eastmoney.com/api/qt/stock/kline/get",
       "params": {
         "secid": "101.HG00Y",
@@ -294,41 +348,9 @@
       "error_type": "ConnectionError"
     },
     {
-      "indicator": "nasdaq100",
-      "requested_at": "2026-12-31T00:15:52.641272+00:00",
-      "completed_at": "2026-12-31T00:15:56.033417+00:00",
-      "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
-      "params": {
-        "id": "NASDAQ100",
-        "cosd": "2026-08-23"
-      },
-      "status": 200,
-      "response_sha256": "cfc72aa8e007a6ce11d71a15d75c326e5c2dd50987d014e8ab2277a4a068ba29",
-      "error_type": null,
-      "bytes": 1896,
-      "server_date": "Thu, 31 Dec 2026 00:15:56 GMT",
-      "content_type": "application/csv"
-    },
-    {
-      "indicator": "copper",
-      "requested_at": "2026-12-31T00:15:56.022636+00:00",
-      "completed_at": "2026-12-31T00:15:57.255689+00:00",
-      "endpoint": "https://push2.eastmoney.com/api/qt/stock/get",
-      "params": {
-        "secid": "101.HG00Y",
-        "fields": "f43,f57,f58,f59,f86,f107"
-      },
-      "status": 502,
-      "response_sha256": "24fe03fdb26088bfff8b1363911c29c79a19614bca42cdcdb9fefdf52917aeb1",
-      "error_type": "HTTPError",
-      "bytes": 157,
-      "server_date": "Thu, 31 Dec 2026 00:15:57 GMT",
-      "content_type": "text/html"
-    },
-    {
       "indicator": "aux3m",
-      "requested_at": "2026-12-31T00:15:54.667924+00:00",
-      "completed_at": "2026-12-31T00:15:58.102354+00:00",
+      "requested_at": "2026-12-31T00:45:44.360385+00:00",
+      "completed_at": "2026-12-31T00:45:47.986454+00:00",
       "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
       "params": {
         "id": "DGS3MO",
@@ -338,57 +360,27 @@
       "response_sha256": "dad1e552a1c566d08b374ef9986a68626e6873cfceb3fd3aaf11c21e3bff0fd6",
       "error_type": null,
       "bytes": 1476,
-      "server_date": "Thu, 31 Dec 2026 00:15:58 GMT",
+      "server_date": "Thu, 31 Dec 2026 00:45:47 GMT",
       "content_type": "application/csv"
     },
     {
-      "indicator": "gold",
-      "requested_at": "2026-12-31T00:15:53.468221+00:00",
-      "completed_at": "2026-12-31T00:16:01.851753+00:00",
-      "endpoint": "https://api.frankfurter.dev/v2/rates",
+      "indicator": "copper",
+      "requested_at": "2026-12-31T00:45:46.145957+00:00",
+      "completed_at": "2026-12-31T00:45:48.717110+00:00",
+      "endpoint": "https://push2.eastmoney.com/api/qt/stock/get",
       "params": {
-        "base": "XAU",
-        "quotes": "USD",
-        "from": "2026-08-23",
-        "to": "2026-12-30",
-        "expand": "providers"
+        "secid": "101.HG00Y",
+        "fields": "f43,f57,f58,f59,f86,f107"
       },
       "status": 200,
-      "response_sha256": "2916927fcdbf7bff96637a036bb5a09bb0eb1eddcbb4b8598d2bb0648da510b5",
+      "response_sha256": "241d0b7800e7d086933dd1d7cb9abb8f64457bf6449d05cabb3bdab0e60d889e",
       "error_type": null,
-      "bytes": 107771,
-      "server_date": "Thu, 31 Dec 2026 00:15:56 GMT",
-      "content_type": "application/json; charset=utf-8"
-    },
-    {
-      "indicator": "usdcnh",
-      "requested_at": "2026-12-31T00:15:54.717625+00:00",
-      "completed_at": "2026-12-31T00:16:02.725859+00:00",
-      "endpoint": "https://api.frankfurter.dev/v2/rates",
-      "params": {
-        "base": "USD",
-        "quotes": "CNH",
-        "from": "2026-08-23",
-        "to": "2026-12-30",
-        "expand": "providers"
-      },
-      "status": 200,
-      "response_sha256": "8d11a8548477b33a3fffbeb9b42e57ea05979e8ad6ee0308ac3eec438e3b24ec",
-      "error_type": null,
-      "bytes": 63040,
-      "server_date": "Thu, 31 Dec 2026 00:15:57 GMT",
-      "content_type": "application/json; charset=utf-8"
+      "bytes": 165,
+      "server_date": "Thu, 31 Dec 2026 00:45:48 GMT",
+      "content_type": "application/json; charset=UTF-8"
     }
   ],
   "outcomes": [
-    {
-      "id": "real10y",
-      "status": "ok",
-      "error": null,
-      "source_first_date": "2026-08-24",
-      "source_last_date": "2026-12-29",
-      "observations": 87
-    },
     {
       "id": "spread10y3m",
       "status": "ok",
@@ -398,12 +390,12 @@
       "observations": 88
     },
     {
-      "id": "spread10y2y",
+      "id": "us10y",
       "status": "ok",
       "error": null,
       "source_first_date": "2026-08-24",
-      "source_last_date": "2026-12-30",
-      "observations": 88
+      "source_last_date": "2026-12-29",
+      "observations": 87
     },
     {
       "id": "us2y",
@@ -422,92 +414,12 @@
       "observations": 91
     },
     {
-      "id": "hy",
-      "status": "ok",
-      "error": null,
-      "source_first_date": "2026-08-24",
-      "source_last_date": "2026-12-29",
-      "observations": 91
-    },
-    {
-      "id": "us10y",
-      "status": "ok",
-      "error": null,
-      "source_first_date": "2026-08-24",
-      "source_last_date": "2026-12-29",
-      "observations": 87
-    },
-    {
       "id": "dxy",
       "status": "ok",
       "error": null,
       "source_first_date": "2026-07-15",
       "source_last_date": "2026-12-29",
       "observations": 120
-    },
-    {
-      "id": "btc",
-      "status": "ok",
-      "error": null,
-      "source_first_date": "2026-10-02",
-      "source_last_date": "2026-12-29",
-      "observations": 89
-    },
-    {
-      "id": "eth",
-      "status": "ok",
-      "error": null,
-      "source_first_date": "2026-10-02",
-      "source_last_date": "2026-12-30",
-      "observations": 90
-    },
-    {
-      "id": "usdjpy",
-      "status": "ok",
-      "error": null,
-      "source_first_date": "2026-10-02",
-      "source_last_date": "2026-12-30",
-      "observations": 63
-    },
-    {
-      "id": "wti",
-      "status": "ok",
-      "error": null,
-      "source_first_date": "2026-08-24",
-      "source_last_date": "2026-12-29",
-      "observations": 89
-    },
-    {
-      "id": "sp500",
-      "status": "ok",
-      "error": null,
-      "source_first_date": "2026-08-24",
-      "source_last_date": "2026-12-29",
-      "observations": 89
-    },
-    {
-      "id": "nasdaq100",
-      "status": "ok",
-      "error": null,
-      "source_first_date": "2026-08-24",
-      "source_last_date": "2026-12-29",
-      "observations": 89
-    },
-    {
-      "id": "copper",
-      "status": "error",
-      "error": "HTTPError",
-      "source_first_date": null,
-      "source_last_date": null,
-      "observations": 0
-    },
-    {
-      "id": "aux3m",
-      "status": "ok",
-      "error": null,
-      "source_first_date": "2026-08-24",
-      "source_last_date": "2026-12-29",
-      "observations": 87
     },
     {
       "id": "gold",
@@ -518,141 +430,106 @@
       "observations": 120
     },
     {
+      "id": "spread10y2y",
+      "status": "ok",
+      "error": null,
+      "source_first_date": "2026-08-24",
+      "source_last_date": "2026-12-30",
+      "observations": 88
+    },
+    {
+      "id": "real10y",
+      "status": "ok",
+      "error": null,
+      "source_first_date": "2026-08-24",
+      "source_last_date": "2026-12-29",
+      "observations": 87
+    },
+    {
+      "id": "btc",
+      "status": "ok",
+      "error": null,
+      "source_first_date": "2026-10-02",
+      "source_last_date": "2026-12-30",
+      "observations": 90
+    },
+    {
+      "id": "eth",
+      "status": "ok",
+      "error": null,
+      "source_first_date": "2026-10-02",
+      "source_last_date": "2026-12-30",
+      "observations": 90
+    },
+    {
+      "id": "nasdaq100",
+      "status": "ok",
+      "error": null,
+      "source_first_date": "2026-08-24",
+      "source_last_date": "2026-12-29",
+      "observations": 89
+    },
+    {
       "id": "usdcnh",
       "status": "ok",
       "error": null,
       "source_first_date": "2026-08-23",
       "source_last_date": "2026-12-30",
       "observations": 113
-    }
-  ],
-  "revisions": [
+    },
     {
-      "id": "gold",
-      "date": "2026-12-29",
-      "old_value": 3599.08,
-      "new_value": 3599.91,
-      "old_components": [
-        {
-          "provider": "BCBO",
-          "date": "2026-12-29"
-        },
-        {
-          "provider": "BCP",
-          "date": "2026-12-29"
-        },
-        {
-          "provider": "BNR",
-          "date": "2026-12-29"
-        },
-        {
-          "provider": "BOM",
-          "date": "2026-12-29"
-        },
-        {
-          "provider": "BSH",
-          "date": "2026-12-29"
-        },
-        {
-          "provider": "CBA",
-          "date": "2026-12-29"
-        },
-        {
-          "provider": "CBAR",
-          "date": "2026-12-29"
-        },
-        {
-          "provider": "CBO",
-          "date": "2026-12-29"
-        },
-        {
-          "provider": "CBR",
-          "date": "2026-12-29"
-        },
-        {
-          "provider": "CBSL",
-          "date": "2026-12-29"
-        },
-        {
-          "provider": "NBM",
-          "date": "2026-12-29"
-        },
-        {
-          "provider": "NBP",
-          "date": "2026-12-29"
-        },
-        {
-          "provider": "NBU",
-          "date": "2026-12-29"
-        },
-        {
-          "provider": "PMA",
-          "date": "2026-12-28"
-        }
-      ],
-      "new_components": [
-        {
-          "provider": "BCBO",
-          "date": "2026-12-29"
-        },
-        {
-          "provider": "BCP",
-          "date": "2026-12-29"
-        },
-        {
-          "provider": "BNR",
-          "date": "2026-12-29"
-        },
-        {
-          "provider": "BOM",
-          "date": "2026-12-29"
-        },
-        {
-          "provider": "BSH",
-          "date": "2026-12-29"
-        },
-        {
-          "provider": "CBA",
-          "date": "2026-12-29"
-        },
-        {
-          "provider": "CBAR",
-          "date": "2026-12-29"
-        },
-        {
-          "provider": "CBO",
-          "date": "2026-12-29"
-        },
-        {
-          "provider": "CBR",
-          "date": "2026-12-29"
-        },
-        {
-          "provider": "CBSL",
-          "date": "2026-12-29"
-        },
-        {
-          "provider": "NBM",
-          "date": "2026-12-29"
-        },
-        {
-          "provider": "NBP",
-          "date": "2026-12-29"
-        },
-        {
-          "provider": "NBU",
-          "date": "2026-12-29"
-        },
-        {
-          "provider": "PMA",
-          "date": "2026-12-29"
-        }
-      ]
+      "id": "sp500",
+      "status": "ok",
+      "error": null,
+      "source_first_date": "2026-08-24",
+      "source_last_date": "2026-12-29",
+      "observations": 89
+    },
+    {
+      "id": "wti",
+      "status": "ok",
+      "error": null,
+      "source_first_date": "2026-08-24",
+      "source_last_date": "2026-12-29",
+      "observations": 89
+    },
+    {
+      "id": "usdjpy",
+      "status": "ok",
+      "error": null,
+      "source_first_date": "2026-10-02",
+      "source_last_date": "2026-12-30",
+      "observations": 63
+    },
+    {
+      "id": "hy",
+      "status": "ok",
+      "error": null,
+      "source_first_date": "2026-08-24",
+      "source_last_date": "2026-12-29",
+      "observations": 91
+    },
+    {
+      "id": "aux3m",
+      "status": "ok",
+      "error": null,
+      "source_first_date": "2026-08-24",
+      "source_last_date": "2026-12-29",
+      "observations": 87
+    },
+    {
+      "id": "copper",
+      "status": "error",
+      "error": "ValueError",
+      "source_first_date": null,
+      "source_last_date": null,
+      "observations": 0
     }
   ],
+  "revisions": [],
   "generated_files": {
-    "data/snapshot.json": "de0a682dbe3c1df8bbbbc80297afac4a6e580a2b9eb80c6359cd58a64aeb013e",
-    "data/history.json": "39290775fc26a55bf6d15e249c23b758c0185ec754ac50f7bbe313d764779a4c"
+    "data/snapshot.json": "4c426ac3caf9100319069966edfe64c376eb8838bc802f53fd7dab197401da60",
+    "data/history.json": "4f262a23c969e3462bc0da988db8889a781b5e78a3dab883203d7be7a3e5b9e6"
   },
   "raw_policy": "Only bounded public ECB statistical XML retained; other responses have metadata/hash only, not an implied redistribution permission."
 }
