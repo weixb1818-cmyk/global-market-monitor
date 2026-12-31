@@ -1,26 +1,26 @@
 {
-  "started_at": "2026-12-30T00:15:32.167093+00:00",
-  "completed_at": "2026-12-30T00:15:47.176070+00:00",
-  "code_commit": "d5a2169bfb3aab9f33bf763f892aa6d17a272900",
+  "started_at": "2026-12-31T00:15:50.420394+00:00",
+  "completed_at": "2026-12-31T00:16:03.077526+00:00",
+  "code_commit": "ff258a471a8ed5b06ab879ee1ce6bc5f255755dd",
   "working_tree_dirty_at_start": false,
   "update_context": {
     "event": "workflow_dispatch",
     "schedule": null,
-    "run_url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/52644016702",
+    "run_url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/52868761691",
     "origin": "host_cron",
-    "planned_at": "2026-12-30T08:15:00+08:00",
-    "requested_at": "2026-12-30T00:15:01.520245+00:00",
-    "dispatch_id": "2026-12-30_0815-3d7a3f96d5e2"
+    "planned_at": "2026-12-31T08:15:00+08:00",
+    "requested_at": "2026-12-31T00:15:01.599750+00:00",
+    "dispatch_id": "2026-12-31_0815-fd10744b3447"
   },
   "requests": [
     {
       "indicator": "dxy",
-      "requested_at": "2026-12-30T00:15:32.181970+00:00",
-      "completed_at": "2026-12-30T00:15:33.016194+00:00",
+      "requested_at": "2026-12-31T00:15:50.436723+00:00",
+      "completed_at": "2026-12-31T00:15:51.065985+00:00",
       "endpoint": "https://hq.sinajs.cn/list=DINIW",
       "params": {},
       "status": 200,
-      "response_sha256": "f3d5c72f0acc656be96a0f334b3bc599781465000a5df3582930228c3292410c",
+      "response_sha256": "56a3d71fdb2982fc870ca2dfa232f970ff63d9794c340367eea7fe3ed38cea41",
       "error_type": null,
       "bytes": 116,
       "server_date": null,
@@ -28,148 +28,148 @@
     },
     {
       "indicator": "real10y",
-      "requested_at": "2026-12-30T00:15:32.184493+00:00",
-      "completed_at": "2026-12-30T00:15:33.572457+00:00",
+      "requested_at": "2026-12-31T00:15:50.437307+00:00",
+      "completed_at": "2026-12-31T00:15:51.822590+00:00",
       "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
       "params": {
         "id": "DFII10",
-        "cosd": "2026-08-22"
+        "cosd": "2026-08-23"
       },
       "status": 200,
-      "response_sha256": "261de124d0e49c9aa109e0592a9fc84407d8318293bc30675c3a4bff8e0872a9",
+      "response_sha256": "97ff034ca18c528c24fd2478789c224df2a111972fc0cdd1f3f40a479df325d5",
       "error_type": null,
-      "bytes": 1460,
-      "server_date": "Wed, 30 Dec 2026 00:15:33 GMT",
+      "bytes": 1476,
+      "server_date": "Thu, 31 Dec 2026 00:15:51 GMT",
+      "content_type": "application/csv"
+    },
+    {
+      "indicator": "spread10y3m",
+      "requested_at": "2026-12-31T00:15:50.439145+00:00",
+      "completed_at": "2026-12-31T00:15:51.851704+00:00",
+      "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+      "params": {
+        "id": "T10Y3M",
+        "cosd": "2026-08-23"
+      },
+      "status": 200,
+      "response_sha256": "2688cb5d27c9e5989610c23bdae68c38e79ea840456e8c3b7c0ed98077972b8a",
+      "error_type": null,
+      "bytes": 1492,
+      "server_date": "Thu, 31 Dec 2026 00:15:51 GMT",
       "content_type": "application/csv"
     },
     {
       "indicator": "spread10y2y",
-      "requested_at": "2026-12-30T00:15:32.184965+00:00",
-      "completed_at": "2026-12-30T00:15:34.609021+00:00",
+      "requested_at": "2026-12-31T00:15:50.437530+00:00",
+      "completed_at": "2026-12-31T00:15:51.897255+00:00",
       "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
       "params": {
         "id": "T10Y2Y",
-        "cosd": "2026-08-22"
+        "cosd": "2026-08-23"
       },
       "status": 200,
-      "response_sha256": "00419c40fa1473d40b4b0de2142b027d3bc1feda6ca2f63071a99929bd3c871f",
+      "response_sha256": "e4c2fafec29dd2efdb005b993ad4c800b9b4ed535c6677f0f3faa5597328c57d",
       "error_type": null,
-      "bytes": 1476,
-      "server_date": "Wed, 30 Dec 2026 00:15:34 GMT",
+      "bytes": 1492,
+      "server_date": "Thu, 31 Dec 2026 00:15:51 GMT",
+      "content_type": "application/csv"
+    },
+    {
+      "indicator": "us2y",
+      "requested_at": "2026-12-31T00:15:50.437007+00:00",
+      "completed_at": "2026-12-31T00:15:52.640213+00:00",
+      "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+      "params": {
+        "id": "DGS2",
+        "cosd": "2026-08-23"
+      },
+      "status": 200,
+      "response_sha256": "94022befb8726f464ca186ed386024990663f1190e0086db8ca8edc59f2cf5a1",
+      "error_type": null,
+      "bytes": 1474,
+      "server_date": "Thu, 31 Dec 2026 00:15:52 GMT",
+      "content_type": "application/csv"
+    },
+    {
+      "indicator": "vix",
+      "requested_at": "2026-12-31T00:15:51.825662+00:00",
+      "completed_at": "2026-12-31T00:15:53.323253+00:00",
+      "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+      "params": {
+        "id": "VIXCLS",
+        "cosd": "2026-08-23"
+      },
+      "status": 200,
+      "response_sha256": "39474e9e9ac0f7fcd171eadbb568a27eae87f9f025f96e4575e68f6b39fe765a",
+      "error_type": null,
+      "bytes": 1571,
+      "server_date": "Thu, 31 Dec 2026 00:15:53 GMT",
+      "content_type": "application/csv"
+    },
+    {
+      "indicator": "hy",
+      "requested_at": "2026-12-31T00:15:51.852553+00:00",
+      "completed_at": "2026-12-31T00:15:53.369440+00:00",
+      "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+      "params": {
+        "id": "BAMLH0A0HYM2",
+        "cosd": "2026-08-23"
+      },
+      "status": 200,
+      "response_sha256": "62f94de2266ffe1f4daaee1260d804c33b088da60324e61207f73055f93f4d6a",
+      "error_type": null,
+      "bytes": 1486,
+      "server_date": "Thu, 31 Dec 2026 00:15:53 GMT",
+      "content_type": "application/csv"
+    },
+    {
+      "indicator": "gold",
+      "requested_at": "2026-12-31T00:15:53.324135+00:00",
+      "completed_at": "2026-12-31T00:15:53.467506+00:00",
+      "endpoint": "https://api.frankfurter.dev/v2/currency/xau",
+      "params": {},
+      "status": 200,
+      "response_sha256": "385c88449c2d0c37348374733207d0ad58c6959a5eef40404212d2e08d8b2ba1",
+      "error_type": null,
+      "bytes": 285,
+      "server_date": "Thu, 31 Dec 2026 00:15:53 GMT",
+      "content_type": "application/json; charset=utf-8"
+    },
+    {
+      "indicator": "us10y",
+      "requested_at": "2026-12-31T00:15:50.437145+00:00",
+      "completed_at": "2026-12-31T00:15:53.690362+00:00",
+      "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+      "params": {
+        "id": "DGS10",
+        "cosd": "2026-08-23"
+      },
+      "status": 200,
+      "response_sha256": "8d033bbb8512d06fe3570745c1397119aeddac904a6fa5bb312adb92b2bef220",
+      "error_type": null,
+      "bytes": 1475,
+      "server_date": "Thu, 31 Dec 2026 00:15:53 GMT",
       "content_type": "application/csv"
     },
     {
       "indicator": "dxy",
-      "requested_at": "2026-12-30T00:15:33.029523+00:00",
-      "completed_at": "2026-12-30T00:15:34.774197+00:00",
+      "requested_at": "2026-12-31T00:15:51.143564+00:00",
+      "completed_at": "2026-12-31T00:15:53.728791+00:00",
       "endpoint": "https://vip.stock.finance.sina.com.cn/forex/api/jsonp.php/var%20_DATA=/NewForexService.getDayKLine",
       "params": {
         "symbol": "DINIW"
       },
       "status": 200,
-      "response_sha256": "0c851b4af10360ffbc2f162c3061fb975ac22bb41cf58c0cdf26ac1e91665a3f",
+      "response_sha256": "c1274a4cfc98ae7cc149434647172bfa5e6879f5587992f170fc2d0fabdce3f1",
       "error_type": null,
-      "bytes": 478336,
-      "server_date": "Wed, 30 Dec 2026 00:15:33 GMT",
+      "bytes": 478384,
+      "server_date": "Thu, 31 Dec 2026 00:15:52 GMT",
       "content_type": "application/javascript; charset=gbk"
     },
     {
-      "indicator": "spread10y3m",
-      "requested_at": "2026-12-30T00:15:32.185505+00:00",
-      "completed_at": "2026-12-30T00:15:34.888285+00:00",
-      "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
-      "params": {
-        "id": "T10Y3M",
-        "cosd": "2026-08-22"
-      },
-      "status": 200,
-      "response_sha256": "f7acc73651d91deea0cf57533bdbae39c117c6a5b44b93aba04f36d8bd015d32",
-      "error_type": null,
-      "bytes": 1476,
-      "server_date": "Wed, 30 Dec 2026 00:15:34 GMT",
-      "content_type": "application/csv"
-    },
-    {
-      "indicator": "us10y",
-      "requested_at": "2026-12-30T00:15:32.183270+00:00",
-      "completed_at": "2026-12-30T00:15:35.682525+00:00",
-      "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
-      "params": {
-        "id": "DGS10",
-        "cosd": "2026-08-22"
-      },
-      "status": 200,
-      "response_sha256": "d353873eaa24e718de047c948aa1e084414b8be7f58827253afa24294a0f7b8c",
-      "error_type": null,
-      "bytes": 1459,
-      "server_date": "Wed, 30 Dec 2026 00:15:35 GMT",
-      "content_type": "application/csv"
-    },
-    {
-      "indicator": "us2y",
-      "requested_at": "2026-12-30T00:15:32.182376+00:00",
-      "completed_at": "2026-12-30T00:15:35.786183+00:00",
-      "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
-      "params": {
-        "id": "DGS2",
-        "cosd": "2026-08-22"
-      },
-      "status": 200,
-      "response_sha256": "4056bd113a8c1468b0a08106cc23b4bacf1e6bb40d67830410c9f9208c4eae4e",
-      "error_type": null,
-      "bytes": 1458,
-      "server_date": "Wed, 30 Dec 2026 00:15:35 GMT",
-      "content_type": "application/csv"
-    },
-    {
-      "indicator": "gold",
-      "requested_at": "2026-12-30T00:15:35.683576+00:00",
-      "completed_at": "2026-12-30T00:15:35.915083+00:00",
-      "endpoint": "https://api.frankfurter.dev/v2/currency/xau",
-      "params": {},
-      "status": 200,
-      "response_sha256": "e09ec938746f71740ac9abde9b140b0a6ca03236fec3bad22c3f7ae556232576",
-      "error_type": null,
-      "bytes": 285,
-      "server_date": "Wed, 30 Dec 2026 00:15:35 GMT",
-      "content_type": "application/json; charset=utf-8"
-    },
-    {
-      "indicator": "vix",
-      "requested_at": "2026-12-30T00:15:33.575148+00:00",
-      "completed_at": "2026-12-30T00:15:35.938522+00:00",
-      "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
-      "params": {
-        "id": "VIXCLS",
-        "cosd": "2026-08-22"
-      },
-      "status": 200,
-      "response_sha256": "5adeba27114f9c682d490a12fe617064d1ffef0d2eb390ac92ef8a79aaa139a6",
-      "error_type": null,
-      "bytes": 1554,
-      "server_date": "Wed, 30 Dec 2026 00:15:35 GMT",
-      "content_type": "application/csv"
-    },
-    {
-      "indicator": "hy",
-      "requested_at": "2026-12-30T00:15:34.610136+00:00",
-      "completed_at": "2026-12-30T00:15:35.987769+00:00",
-      "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
-      "params": {
-        "id": "BAMLH0A0HYM2",
-        "cosd": "2026-08-22"
-      },
-      "status": 200,
-      "response_sha256": "447eef6f5f9c2dbc29c42208689823c9c86d883af1d1108d24c08b965e5dcfbb",
-      "error_type": null,
-      "bytes": 1470,
-      "server_date": "Wed, 30 Dec 2026 00:15:35 GMT",
-      "content_type": "application/csv"
-    },
-    {
       "indicator": "btc",
-      "requested_at": "2026-12-30T00:15:35.989017+00:00",
-      "completed_at": "2026-12-30T00:15:36.057474+00:00",
+      "requested_at": "2026-12-31T00:15:53.878336+00:00",
+      "completed_at": "2026-12-31T00:15:53.952119+00:00",
       "endpoint": "https://api.coingecko.com/api/v3/coins/bitcoin/market_chart",
       "params": {
         "vs_currency": "usd",
@@ -177,16 +177,16 @@
         "interval": "daily"
       },
       "status": 200,
-      "response_sha256": "b2b61561de40e5363cd23583af3f60f4f0c9ea9f9403a0f31bd92eb0a903dcc5",
+      "response_sha256": "a4caa3f916c09c6ba366b80ed7b091114448843b23fc56c70546da8f53173c3a",
       "error_type": null,
-      "bytes": 9317,
-      "server_date": "Wed, 30 Dec 2026 00:15:36 GMT",
+      "bytes": 9318,
+      "server_date": "Thu, 31 Dec 2026 00:15:53 GMT",
       "content_type": "application/json; charset=utf-8"
     },
     {
       "indicator": "eth",
-      "requested_at": "2026-12-30T00:15:36.058681+00:00",
-      "completed_at": "2026-12-30T00:15:36.093281+00:00",
+      "requested_at": "2026-12-31T00:15:53.953388+00:00",
+      "completed_at": "2026-12-31T00:15:54.013019+00:00",
       "endpoint": "https://api.coingecko.com/api/v3/coins/ethereum/market_chart",
       "params": {
         "vs_currency": "usd",
@@ -194,44 +194,60 @@
         "interval": "daily"
       },
       "status": 200,
-      "response_sha256": "e8185ad56bb5910c1ecc5f48ff27a350d3d0fe9189d62deb77c6cd3b9422df84",
+      "response_sha256": "443b64f881ca25c2c5d1e2c7acb5bd1cedfdad4cf12bfd82641dc3d8ca7840bd",
       "error_type": null,
-      "bytes": 9373,
-      "server_date": "Wed, 30 Dec 2026 00:15:36 GMT",
+      "bytes": 9475,
+      "server_date": "Thu, 31 Dec 2026 00:15:54 GMT",
       "content_type": "application/json; charset=utf-8"
     },
     {
       "indicator": "usdjpy",
-      "requested_at": "2026-12-30T00:15:36.094016+00:00",
-      "completed_at": "2026-12-30T00:15:36.815808+00:00",
+      "requested_at": "2026-12-31T00:15:54.014232+00:00",
+      "completed_at": "2026-12-31T00:15:54.570841+00:00",
       "endpoint": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
       "params": {},
       "status": 200,
-      "response_sha256": "3d0274e40d5f6078faa5766f009fc3c192397ed4c8564f7c05dc651487d7dd48",
+      "response_sha256": "71d0e0b23df60f6bfc4fa8c629e48353be1fbfc2f37f002850c66b0d6231f8ce",
       "error_type": null,
-      "bytes": 68415,
-      "server_date": "Wed, 30 Dec 2026 00:15:36 GMT",
+      "bytes": 68416,
+      "server_date": "Thu, 31 Dec 2026 00:15:54 GMT",
       "content_type": "text/xml",
-      "raw_path": "data/raw/ecb-3d0274e40d5f6078faa5766f009fc3c192397ed4c8564f7c05dc651487d7dd48.xml",
+      "raw_path": "data/raw/ecb-71d0e0b23df60f6bfc4fa8c629e48353be1fbfc2f37f002850c66b0d6231f8ce.xml",
       "raw_reuse_basis": "https://www.ecb.europa.eu/services/disclaimer/html/index.en.html"
     },
     {
+      "indicator": "wti",
+      "requested_at": "2026-12-31T00:15:53.370481+00:00",
+      "completed_at": "2026-12-31T00:15:54.666845+00:00",
+      "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+      "params": {
+        "id": "DCOILWTICO",
+        "cosd": "2026-08-23"
+      },
+      "status": 200,
+      "response_sha256": "12994a77a3aa3330f6abcc99486bee7970dda72a2cc8ad6ff1ad1781b95a3bba",
+      "error_type": null,
+      "bytes": 1597,
+      "server_date": "Thu, 31 Dec 2026 00:15:54 GMT",
+      "content_type": "application/csv"
+    },
+    {
       "indicator": "usdcnh",
-      "requested_at": "2026-12-30T00:15:36.818205+00:00",
-      "completed_at": "2026-12-30T00:15:37.003343+00:00",
+      "requested_at": "2026-12-31T00:15:54.573820+00:00",
+      "completed_at": "2026-12-31T00:15:54.716772+00:00",
       "endpoint": "https://api.frankfurter.dev/v2/currency/cnh",
       "params": {},
       "status": 200,
-      "response_sha256": "281ac83041f4c0f3bc5bce574c00b8c21387aa89de73c413439dc83d34e953a4",
+      "response_sha256": "5ce582ed1463863662c9a5cdef842c6102907cb1819ee4006f67d18b740e4444",
       "error_type": null,
       "bytes": 266,
-      "server_date": "Wed, 30 Dec 2026 00:15:36 GMT",
+      "server_date": "Thu, 31 Dec 2026 00:15:54 GMT",
       "content_type": "application/json; charset=utf-8"
     },
     {
       "indicator": "copper",
-      "requested_at": "2026-12-30T00:15:35.939540+00:00",
-      "completed_at": "2026-12-30T00:15:37.007971+00:00",
+      "requested_at": "2026-12-31T00:15:53.691427+00:00",
+      "completed_at": "2026-12-31T00:15:54.864844+00:00",
       "endpoint": "https://futsse-static.eastmoney.com/redis",
       "params": {
         "msgid": "101_4_info"
@@ -240,13 +256,29 @@
       "response_sha256": "ff7e3cfbb92e31769f029d17bd709c657d289deb593d094cdd633e84ed9563a6",
       "error_type": null,
       "bytes": 705,
-      "server_date": "Wed, 30 Dec 2026 00:15:36 GMT",
+      "server_date": "Thu, 31 Dec 2026 00:15:54 GMT",
       "content_type": "text/plain;charset=utf-8"
     },
     {
+      "indicator": "sp500",
+      "requested_at": "2026-12-31T00:15:51.898228+00:00",
+      "completed_at": "2026-12-31T00:15:55.620951+00:00",
+      "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+      "params": {
+        "id": "SP500",
+        "cosd": "2026-08-23"
+      },
+      "status": 200,
+      "response_sha256": "94978e1c43a6f1d9ffd7a878e5f2f14f8a7fb192cdc5a0b85badba09c371b1bc",
+      "error_type": null,
+      "bytes": 1750,
+      "server_date": "Thu, 31 Dec 2026 00:15:55 GMT",
+      "content_type": "application/csv"
+    },
+    {
       "indicator": "copper",
-      "requested_at": "2026-12-30T00:15:37.008995+00:00",
-      "completed_at": "2026-12-30T00:15:37.859255+00:00",
+      "requested_at": "2026-12-31T00:15:54.865951+00:00",
+      "completed_at": "2026-12-31T00:15:56.022445+00:00",
       "endpoint": "https://push2his.eastmoney.com/api/qt/stock/kline/get",
       "params": {
         "secid": "101.HG00Y",
@@ -257,113 +289,94 @@
         "fields1": "f1,f2,f3,f4,f5,f6",
         "fields2": "f51,f52,f53,f54,f55,f56"
       },
-      "status": 200,
-      "response_sha256": "8b0b36e50b13cce866ba426d4df2d09ed97440138eaceb4568b4cbf319d79d78",
-      "error_type": null,
-      "bytes": 4879,
-      "server_date": "Wed, 30 Dec 2026 00:15:37 GMT",
-      "content_type": "application/json; charset=UTF-8"
-    },
-    {
-      "indicator": "wti",
-      "requested_at": "2026-12-30T00:15:35.787171+00:00",
-      "completed_at": "2026-12-30T00:15:38.041376+00:00",
-      "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
-      "params": {
-        "id": "DCOILWTICO",
-        "cosd": "2026-08-22"
-      },
-      "status": 200,
-      "response_sha256": "f69b3d0bc34c854d7af5fc2c48661c805ea8a3cceae5be0a88d0d2004a656d6f",
-      "error_type": null,
-      "bytes": 1517,
-      "server_date": "Wed, 30 Dec 2026 00:15:38 GMT",
-      "content_type": "application/csv"
-    },
-    {
-      "indicator": "sp500",
-      "requested_at": "2026-12-30T00:15:34.847574+00:00",
-      "completed_at": "2026-12-30T00:15:38.473143+00:00",
-      "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
-      "params": {
-        "id": "SP500",
-        "cosd": "2026-08-22"
-      },
-      "status": 200,
-      "response_sha256": "53358c13691a62aaf6944c6c00f6167f5895b12d2680c53409556845ddc4e503",
-      "error_type": null,
-      "bytes": 1731,
-      "server_date": "Wed, 30 Dec 2026 00:15:38 GMT",
-      "content_type": "application/csv"
+      "status": null,
+      "response_sha256": null,
+      "error_type": "ConnectionError"
     },
     {
       "indicator": "nasdaq100",
-      "requested_at": "2026-12-30T00:15:34.889268+00:00",
-      "completed_at": "2026-12-30T00:15:38.713170+00:00",
+      "requested_at": "2026-12-31T00:15:52.641272+00:00",
+      "completed_at": "2026-12-31T00:15:56.033417+00:00",
       "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
       "params": {
         "id": "NASDAQ100",
-        "cosd": "2026-08-22"
+        "cosd": "2026-08-23"
       },
       "status": 200,
-      "response_sha256": "4d0edcc8c44346aec7456475c8ece972870257136f3552fc8683598967fa3f6d",
+      "response_sha256": "cfc72aa8e007a6ce11d71a15d75c326e5c2dd50987d014e8ab2277a4a068ba29",
       "error_type": null,
-      "bytes": 1875,
-      "server_date": "Wed, 30 Dec 2026 00:15:38 GMT",
+      "bytes": 1896,
+      "server_date": "Thu, 31 Dec 2026 00:15:56 GMT",
       "content_type": "application/csv"
+    },
+    {
+      "indicator": "copper",
+      "requested_at": "2026-12-31T00:15:56.022636+00:00",
+      "completed_at": "2026-12-31T00:15:57.255689+00:00",
+      "endpoint": "https://push2.eastmoney.com/api/qt/stock/get",
+      "params": {
+        "secid": "101.HG00Y",
+        "fields": "f43,f57,f58,f59,f86,f107"
+      },
+      "status": 502,
+      "response_sha256": "24fe03fdb26088bfff8b1363911c29c79a19614bca42cdcdb9fefdf52917aeb1",
+      "error_type": "HTTPError",
+      "bytes": 157,
+      "server_date": "Thu, 31 Dec 2026 00:15:57 GMT",
+      "content_type": "text/html"
     },
     {
       "indicator": "aux3m",
-      "requested_at": "2026-12-30T00:15:37.885135+00:00",
-      "completed_at": "2026-12-30T00:15:39.248923+00:00",
+      "requested_at": "2026-12-31T00:15:54.667924+00:00",
+      "completed_at": "2026-12-31T00:15:58.102354+00:00",
       "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
       "params": {
         "id": "DGS3MO",
-        "cosd": "2026-08-22"
+        "cosd": "2026-08-23"
       },
       "status": 200,
-      "response_sha256": "81bbacbfd83028735d8900a688bbb183ca6de348f1d6dfcd5bf47d75b6bf1ff0",
+      "response_sha256": "dad1e552a1c566d08b374ef9986a68626e6873cfceb3fd3aaf11c21e3bff0fd6",
       "error_type": null,
-      "bytes": 1460,
-      "server_date": "Wed, 30 Dec 2026 00:15:39 GMT",
+      "bytes": 1476,
+      "server_date": "Thu, 31 Dec 2026 00:15:58 GMT",
       "content_type": "application/csv"
     },
     {
-      "indicator": "usdcnh",
-      "requested_at": "2026-12-30T00:15:37.004218+00:00",
-      "completed_at": "2026-12-30T00:15:44.776158+00:00",
-      "endpoint": "https://api.frankfurter.dev/v2/rates",
-      "params": {
-        "base": "USD",
-        "quotes": "CNH",
-        "from": "2026-08-22",
-        "to": "2026-12-29",
-        "expand": "providers"
-      },
-      "status": 200,
-      "response_sha256": "3ad293cd45cb36253b964c0ef1c8a5243fb25d28c47cf18db3dcd8a5a21fe370",
-      "error_type": null,
-      "bytes": 63039,
-      "server_date": "Wed, 30 Dec 2026 00:15:39 GMT",
-      "content_type": "application/json; charset=utf-8"
-    },
-    {
       "indicator": "gold",
-      "requested_at": "2026-12-30T00:15:35.915832+00:00",
-      "completed_at": "2026-12-30T00:15:46.792070+00:00",
+      "requested_at": "2026-12-31T00:15:53.468221+00:00",
+      "completed_at": "2026-12-31T00:16:01.851753+00:00",
       "endpoint": "https://api.frankfurter.dev/v2/rates",
       "params": {
         "base": "XAU",
         "quotes": "USD",
-        "from": "2026-08-22",
-        "to": "2026-12-29",
+        "from": "2026-08-23",
+        "to": "2026-12-30",
         "expand": "providers"
       },
       "status": 200,
-      "response_sha256": "6f221e957a164bfe86a9628eba0ffccb19d463068d5e646e9da6000ba9a68193",
+      "response_sha256": "2916927fcdbf7bff96637a036bb5a09bb0eb1eddcbb4b8598d2bb0648da510b5",
       "error_type": null,
       "bytes": 107771,
-      "server_date": "Wed, 30 Dec 2026 00:15:41 GMT",
+      "server_date": "Thu, 31 Dec 2026 00:15:56 GMT",
+      "content_type": "application/json; charset=utf-8"
+    },
+    {
+      "indicator": "usdcnh",
+      "requested_at": "2026-12-31T00:15:54.717625+00:00",
+      "completed_at": "2026-12-31T00:16:02.725859+00:00",
+      "endpoint": "https://api.frankfurter.dev/v2/rates",
+      "params": {
+        "base": "USD",
+        "quotes": "CNH",
+        "from": "2026-08-23",
+        "to": "2026-12-30",
+        "expand": "providers"
+      },
+      "status": 200,
+      "response_sha256": "8d11a8548477b33a3fffbeb9b42e57ea05979e8ad6ee0308ac3eec438e3b24ec",
+      "error_type": null,
+      "bytes": 63040,
+      "server_date": "Thu, 31 Dec 2026 00:15:57 GMT",
       "content_type": "application/json; charset=utf-8"
     }
   ],
@@ -373,11 +386,51 @@
       "status": "ok",
       "error": null,
       "source_first_date": "2026-08-24",
-      "source_last_date": "2026-12-28",
-      "observations": 86
+      "source_last_date": "2026-12-29",
+      "observations": 87
+    },
+    {
+      "id": "spread10y3m",
+      "status": "ok",
+      "error": null,
+      "source_first_date": "2026-08-24",
+      "source_last_date": "2026-12-30",
+      "observations": 88
     },
     {
       "id": "spread10y2y",
+      "status": "ok",
+      "error": null,
+      "source_first_date": "2026-08-24",
+      "source_last_date": "2026-12-30",
+      "observations": 88
+    },
+    {
+      "id": "us2y",
+      "status": "ok",
+      "error": null,
+      "source_first_date": "2026-08-24",
+      "source_last_date": "2026-12-29",
+      "observations": 87
+    },
+    {
+      "id": "vix",
+      "status": "ok",
+      "error": null,
+      "source_first_date": "2026-08-24",
+      "source_last_date": "2026-12-29",
+      "observations": 91
+    },
+    {
+      "id": "hy",
+      "status": "ok",
+      "error": null,
+      "source_first_date": "2026-08-24",
+      "source_last_date": "2026-12-29",
+      "observations": 91
+    },
+    {
+      "id": "us10y",
       "status": "ok",
       "error": null,
       "source_first_date": "2026-08-24",
@@ -388,12 +441,68 @@
       "id": "dxy",
       "status": "ok",
       "error": null,
-      "source_first_date": "2026-07-14",
-      "source_last_date": "2026-12-28",
+      "source_first_date": "2026-07-15",
+      "source_last_date": "2026-12-29",
       "observations": 120
     },
     {
-      "id": "spread10y3m",
+      "id": "btc",
+      "status": "ok",
+      "error": null,
+      "source_first_date": "2026-10-02",
+      "source_last_date": "2026-12-29",
+      "observations": 89
+    },
+    {
+      "id": "eth",
+      "status": "ok",
+      "error": null,
+      "source_first_date": "2026-10-02",
+      "source_last_date": "2026-12-30",
+      "observations": 90
+    },
+    {
+      "id": "usdjpy",
+      "status": "ok",
+      "error": null,
+      "source_first_date": "2026-10-02",
+      "source_last_date": "2026-12-30",
+      "observations": 63
+    },
+    {
+      "id": "wti",
+      "status": "ok",
+      "error": null,
+      "source_first_date": "2026-08-24",
+      "source_last_date": "2026-12-29",
+      "observations": 89
+    },
+    {
+      "id": "sp500",
+      "status": "ok",
+      "error": null,
+      "source_first_date": "2026-08-24",
+      "source_last_date": "2026-12-29",
+      "observations": 89
+    },
+    {
+      "id": "nasdaq100",
+      "status": "ok",
+      "error": null,
+      "source_first_date": "2026-08-24",
+      "source_last_date": "2026-12-29",
+      "observations": 89
+    },
+    {
+      "id": "copper",
+      "status": "error",
+      "error": "HTTPError",
+      "source_first_date": null,
+      "source_last_date": null,
+      "observations": 0
+    },
+    {
+      "id": "aux3m",
       "status": "ok",
       "error": null,
       "source_first_date": "2026-08-24",
@@ -401,875 +510,149 @@
       "observations": 87
     },
     {
-      "id": "us10y",
+      "id": "gold",
       "status": "ok",
       "error": null,
-      "source_first_date": "2026-08-24",
-      "source_last_date": "2026-12-28",
-      "observations": 86
-    },
-    {
-      "id": "us2y",
-      "status": "ok",
-      "error": null,
-      "source_first_date": "2026-08-24",
-      "source_last_date": "2026-12-28",
-      "observations": 86
-    },
-    {
-      "id": "vix",
-      "status": "ok",
-      "error": null,
-      "source_first_date": "2026-08-24",
-      "source_last_date": "2026-12-28",
-      "observations": 90
-    },
-    {
-      "id": "hy",
-      "status": "ok",
-      "error": null,
-      "source_first_date": "2026-08-24",
-      "source_last_date": "2026-12-28",
-      "observations": 90
-    },
-    {
-      "id": "btc",
-      "status": "ok",
-      "error": null,
-      "source_first_date": "2026-10-01",
-      "source_last_date": "2026-12-28",
-      "observations": 89
-    },
-    {
-      "id": "eth",
-      "status": "ok",
-      "error": null,
-      "source_first_date": "2026-10-01",
-      "source_last_date": "2026-12-28",
-      "observations": 89
-    },
-    {
-      "id": "usdjpy",
-      "status": "ok",
-      "error": null,
-      "source_first_date": "2026-10-01",
-      "source_last_date": "2026-12-29",
-      "observations": 63
-    },
-    {
-      "id": "copper",
-      "status": "ok",
-      "error": null,
-      "source_first_date": "2026-08-12",
-      "source_last_date": "2026-12-28",
-      "observations": 98
-    },
-    {
-      "id": "wti",
-      "status": "ok",
-      "error": null,
-      "source_first_date": "2026-08-24",
-      "source_last_date": "2026-12-22",
-      "observations": 85
-    },
-    {
-      "id": "sp500",
-      "status": "ok",
-      "error": null,
-      "source_first_date": "2026-08-24",
-      "source_last_date": "2026-12-28",
-      "observations": 88
-    },
-    {
-      "id": "nasdaq100",
-      "status": "ok",
-      "error": null,
-      "source_first_date": "2026-08-24",
-      "source_last_date": "2026-12-28",
-      "observations": 88
-    },
-    {
-      "id": "aux3m",
-      "status": "ok",
-      "error": null,
-      "source_first_date": "2026-08-24",
-      "source_last_date": "2026-12-28",
-      "observations": 86
+      "source_first_date": "2026-09-02",
+      "source_last_date": "2026-12-30",
+      "observations": 120
     },
     {
       "id": "usdcnh",
       "status": "ok",
       "error": null,
-      "source_first_date": "2026-08-21",
-      "source_last_date": "2026-12-29",
+      "source_first_date": "2026-08-23",
+      "source_last_date": "2026-12-30",
       "observations": 113
-    },
-    {
-      "id": "gold",
-      "status": "ok",
-      "error": null,
-      "source_first_date": "2026-09-01",
-      "source_last_date": "2026-12-29",
-      "observations": 120
     }
   ],
   "revisions": [
     {
-      "id": "usdcnh",
-      "date": "2026-12-21",
-      "old_value": 6.7078,
-      "new_value": 6.7065,
-      "old_components": [
-        {
-          "provider": "BB",
-          "date": "2026-12-21"
-        },
-        {
-          "provider": "BCBO",
-          "date": "2026-12-21"
-        },
-        {
-          "provider": "BCRA",
-          "date": "2026-12-21"
-        },
-        {
-          "provider": "BI",
-          "date": "2026-12-21"
-        },
-        {
-          "provider": "BM",
-          "date": "2026-12-21"
-        },
-        {
-          "provider": "BSH",
-          "date": "2026-12-21"
-        },
-        {
-          "provider": "CBS",
-          "date": "2026-12-21"
-        },
-        {
-          "provider": "CBSL",
-          "date": "2026-12-21"
-        },
-        {
-          "provider": "CBUAE",
-          "date": "2026-12-21"
-        },
-        {
-          "provider": "NBC",
-          "date": "2026-12-18"
-        }
-      ],
-      "new_components": [
-        {
-          "provider": "BB",
-          "date": "2026-12-21"
-        },
-        {
-          "provider": "BCBO",
-          "date": "2026-12-21"
-        },
-        {
-          "provider": "BCRA",
-          "date": "2026-12-21"
-        },
-        {
-          "provider": "BI",
-          "date": "2026-12-21"
-        },
-        {
-          "provider": "BM",
-          "date": "2026-12-21"
-        },
-        {
-          "provider": "BSH",
-          "date": "2026-12-21"
-        },
-        {
-          "provider": "CBS",
-          "date": "2026-12-21"
-        },
-        {
-          "provider": "CBSL",
-          "date": "2026-12-21"
-        },
-        {
-          "provider": "CBUAE",
-          "date": "2026-12-21"
-        },
-        {
-          "provider": "NBC",
-          "date": "2026-12-21"
-        }
-      ]
-    },
-    {
-      "id": "usdcnh",
-      "date": "2026-12-22",
-      "old_value": 6.7083,
-      "new_value": 6.7068,
-      "old_components": [
-        {
-          "provider": "BB",
-          "date": "2026-12-22"
-        },
-        {
-          "provider": "BCBO",
-          "date": "2026-12-22"
-        },
-        {
-          "provider": "BCRA",
-          "date": "2026-12-22"
-        },
-        {
-          "provider": "BI",
-          "date": "2026-12-22"
-        },
-        {
-          "provider": "BM",
-          "date": "2026-12-22"
-        },
-        {
-          "provider": "BSH",
-          "date": "2026-12-22"
-        },
-        {
-          "provider": "CBS",
-          "date": "2026-12-22"
-        },
-        {
-          "provider": "CBSL",
-          "date": "2026-12-22"
-        },
-        {
-          "provider": "CBUAE",
-          "date": "2026-12-22"
-        },
-        {
-          "provider": "NBC",
-          "date": "2026-12-18"
-        }
-      ],
-      "new_components": [
-        {
-          "provider": "BB",
-          "date": "2026-12-22"
-        },
-        {
-          "provider": "BCBO",
-          "date": "2026-12-22"
-        },
-        {
-          "provider": "BCRA",
-          "date": "2026-12-22"
-        },
-        {
-          "provider": "BI",
-          "date": "2026-12-22"
-        },
-        {
-          "provider": "BM",
-          "date": "2026-12-22"
-        },
-        {
-          "provider": "BSH",
-          "date": "2026-12-22"
-        },
-        {
-          "provider": "CBS",
-          "date": "2026-12-22"
-        },
-        {
-          "provider": "CBSL",
-          "date": "2026-12-22"
-        },
-        {
-          "provider": "CBUAE",
-          "date": "2026-12-22"
-        },
-        {
-          "provider": "NBC",
-          "date": "2026-12-22"
-        }
-      ]
-    },
-    {
-      "id": "usdcnh",
-      "date": "2026-12-23",
-      "old_value": 6.7092,
-      "new_value": 6.7072,
-      "old_components": [
-        {
-          "provider": "BB",
-          "date": "2026-12-23"
-        },
-        {
-          "provider": "BCBO",
-          "date": "2026-12-23"
-        },
-        {
-          "provider": "BCRA",
-          "date": "2026-12-23"
-        },
-        {
-          "provider": "BI",
-          "date": "2026-12-23"
-        },
-        {
-          "provider": "BM",
-          "date": "2026-12-23"
-        },
-        {
-          "provider": "BSH",
-          "date": "2026-12-23"
-        },
-        {
-          "provider": "CBS",
-          "date": "2026-12-23"
-        },
-        {
-          "provider": "CBSL",
-          "date": "2026-12-22"
-        },
-        {
-          "provider": "CBUAE",
-          "date": "2026-12-23"
-        },
-        {
-          "provider": "NBC",
-          "date": "2026-12-18"
-        }
-      ],
-      "new_components": [
-        {
-          "provider": "BB",
-          "date": "2026-12-23"
-        },
-        {
-          "provider": "BCBO",
-          "date": "2026-12-23"
-        },
-        {
-          "provider": "BCRA",
-          "date": "2026-12-23"
-        },
-        {
-          "provider": "BI",
-          "date": "2026-12-23"
-        },
-        {
-          "provider": "BM",
-          "date": "2026-12-23"
-        },
-        {
-          "provider": "BSH",
-          "date": "2026-12-23"
-        },
-        {
-          "provider": "CBS",
-          "date": "2026-12-23"
-        },
-        {
-          "provider": "CBSL",
-          "date": "2026-12-22"
-        },
-        {
-          "provider": "CBUAE",
-          "date": "2026-12-23"
-        },
-        {
-          "provider": "NBC",
-          "date": "2026-12-23"
-        }
-      ]
-    },
-    {
-      "id": "usdcnh",
-      "date": "2026-12-24",
-      "old_value": 6.6983,
-      "new_value": 6.6959,
-      "old_components": [
-        {
-          "provider": "BB",
-          "date": "2026-12-24"
-        },
-        {
-          "provider": "BCBO",
-          "date": "2026-12-24"
-        },
-        {
-          "provider": "BCRA",
-          "date": "2026-12-24"
-        },
-        {
-          "provider": "BI",
-          "date": "2026-12-23"
-        },
-        {
-          "provider": "BM",
-          "date": "2026-12-23"
-        },
-        {
-          "provider": "BSH",
-          "date": "2026-12-24"
-        },
-        {
-          "provider": "CBS",
-          "date": "2026-12-24"
-        },
-        {
-          "provider": "CBSL",
-          "date": "2026-12-24"
-        },
-        {
-          "provider": "CBUAE",
-          "date": "2026-12-24"
-        },
-        {
-          "provider": "NBC",
-          "date": "2026-12-18"
-        }
-      ],
-      "new_components": [
-        {
-          "provider": "BB",
-          "date": "2026-12-24"
-        },
-        {
-          "provider": "BCBO",
-          "date": "2026-12-24"
-        },
-        {
-          "provider": "BCRA",
-          "date": "2026-12-24"
-        },
-        {
-          "provider": "BI",
-          "date": "2026-12-23"
-        },
-        {
-          "provider": "BM",
-          "date": "2026-12-23"
-        },
-        {
-          "provider": "BSH",
-          "date": "2026-12-24"
-        },
-        {
-          "provider": "CBS",
-          "date": "2026-12-24"
-        },
-        {
-          "provider": "CBSL",
-          "date": "2026-12-24"
-        },
-        {
-          "provider": "CBUAE",
-          "date": "2026-12-24"
-        },
-        {
-          "provider": "NBC",
-          "date": "2026-12-24"
-        }
-      ]
-    },
-    {
-      "id": "usdcnh",
-      "date": "2026-12-25",
-      "old_value": 6.6956,
-      "new_value": 6.6913,
-      "old_components": [
-        {
-          "provider": "BB",
-          "date": "2026-12-24"
-        },
-        {
-          "provider": "BCBO",
-          "date": "2026-12-25"
-        },
-        {
-          "provider": "BCRA",
-          "date": "2026-12-24"
-        },
-        {
-          "provider": "BI",
-          "date": "2026-12-23"
-        },
-        {
-          "provider": "BM",
-          "date": "2026-12-23"
-        },
-        {
-          "provider": "BSH",
-          "date": "2026-12-24"
-        },
-        {
-          "provider": "CBS",
-          "date": "2026-12-24"
-        },
-        {
-          "provider": "CBSL",
-          "date": "2026-12-24"
-        },
-        {
-          "provider": "CBUAE",
-          "date": "2026-12-25"
-        },
-        {
-          "provider": "NBC",
-          "date": "2026-12-18"
-        }
-      ],
-      "new_components": [
-        {
-          "provider": "BB",
-          "date": "2026-12-24"
-        },
-        {
-          "provider": "BCBO",
-          "date": "2026-12-25"
-        },
-        {
-          "provider": "BCRA",
-          "date": "2026-12-24"
-        },
-        {
-          "provider": "BI",
-          "date": "2026-12-23"
-        },
-        {
-          "provider": "BM",
-          "date": "2026-12-23"
-        },
-        {
-          "provider": "BSH",
-          "date": "2026-12-24"
-        },
-        {
-          "provider": "CBS",
-          "date": "2026-12-24"
-        },
-        {
-          "provider": "CBSL",
-          "date": "2026-12-24"
-        },
-        {
-          "provider": "CBUAE",
-          "date": "2026-12-25"
-        },
-        {
-          "provider": "NBC",
-          "date": "2026-12-25"
-        }
-      ]
-    },
-    {
-      "id": "usdcnh",
-      "date": "2026-12-27",
-      "old_value": 6.6926,
-      "new_value": 6.6881,
-      "old_components": [
-        {
-          "provider": "BB",
-          "date": "2026-12-27"
-        },
-        {
-          "provider": "BCBO",
-          "date": "2026-12-25"
-        },
-        {
-          "provider": "BCRA",
-          "date": "2026-12-24"
-        },
-        {
-          "provider": "BI",
-          "date": "2026-12-23"
-        },
-        {
-          "provider": "BM",
-          "date": "2026-12-23"
-        },
-        {
-          "provider": "BSH",
-          "date": "2026-12-24"
-        },
-        {
-          "provider": "CBS",
-          "date": "2026-12-24"
-        },
-        {
-          "provider": "CBSL",
-          "date": "2026-12-24"
-        },
-        {
-          "provider": "CBUAE",
-          "date": "2026-12-25"
-        },
-        {
-          "provider": "NBC",
-          "date": "2026-12-18"
-        }
-      ],
-      "new_components": [
-        {
-          "provider": "BB",
-          "date": "2026-12-27"
-        },
-        {
-          "provider": "BCBO",
-          "date": "2026-12-25"
-        },
-        {
-          "provider": "BCRA",
-          "date": "2026-12-24"
-        },
-        {
-          "provider": "BI",
-          "date": "2026-12-23"
-        },
-        {
-          "provider": "BM",
-          "date": "2026-12-23"
-        },
-        {
-          "provider": "BSH",
-          "date": "2026-12-24"
-        },
-        {
-          "provider": "CBS",
-          "date": "2026-12-24"
-        },
-        {
-          "provider": "CBSL",
-          "date": "2026-12-24"
-        },
-        {
-          "provider": "CBUAE",
-          "date": "2026-12-25"
-        },
-        {
-          "provider": "NBC",
-          "date": "2026-12-25"
-        }
-      ]
-    },
-    {
-      "id": "usdcnh",
-      "date": "2026-12-28",
-      "old_value": 6.6863,
-      "new_value": 6.6823,
-      "old_components": [
-        {
-          "provider": "BB",
-          "date": "2026-12-28"
-        },
-        {
-          "provider": "BCBO",
-          "date": "2026-12-28"
-        },
-        {
-          "provider": "BCRA",
-          "date": "2026-12-28"
-        },
-        {
-          "provider": "BI",
-          "date": "2026-12-28"
-        },
-        {
-          "provider": "BM",
-          "date": "2026-12-28"
-        },
-        {
-          "provider": "BSH",
-          "date": "2026-12-28"
-        },
-        {
-          "provider": "CBS",
-          "date": "2026-12-28"
-        },
-        {
-          "provider": "CBSL",
-          "date": "2026-12-28"
-        },
-        {
-          "provider": "CBUAE",
-          "date": "2026-12-28"
-        },
-        {
-          "provider": "NBC",
-          "date": "2026-12-18"
-        }
-      ],
-      "new_components": [
-        {
-          "provider": "BB",
-          "date": "2026-12-28"
-        },
-        {
-          "provider": "BCBO",
-          "date": "2026-12-28"
-        },
-        {
-          "provider": "BCRA",
-          "date": "2026-12-28"
-        },
-        {
-          "provider": "BI",
-          "date": "2026-12-28"
-        },
-        {
-          "provider": "BM",
-          "date": "2026-12-28"
-        },
-        {
-          "provider": "BSH",
-          "date": "2026-12-28"
-        },
-        {
-          "provider": "CBS",
-          "date": "2026-12-28"
-        },
-        {
-          "provider": "CBSL",
-          "date": "2026-12-28"
-        },
-        {
-          "provider": "CBUAE",
-          "date": "2026-12-28"
-        },
-        {
-          "provider": "NBC",
-          "date": "2026-12-28"
-        }
-      ]
-    },
-    {
       "id": "gold",
-      "date": "2026-12-28",
-      "old_value": 3609.42,
-      "new_value": 3607.05,
+      "date": "2026-12-29",
+      "old_value": 3599.08,
+      "new_value": 3599.91,
       "old_components": [
         {
           "provider": "BCBO",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "BCP",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "BNR",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "BOM",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "BSH",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "CBA",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "CBAR",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "CBO",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "CBR",
-          "date": "2026-12-25"
+          "date": "2026-12-29"
         },
         {
           "provider": "CBSL",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "NBM",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "NBP",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "NBU",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "PMA",
-          "date": "2026-12-27"
+          "date": "2026-12-28"
         }
       ],
       "new_components": [
         {
           "provider": "BCBO",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "BCP",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "BNR",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "BOM",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "BSH",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "CBA",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "CBAR",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "CBO",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "CBR",
-          "date": "2026-12-25"
+          "date": "2026-12-29"
         },
         {
           "provider": "CBSL",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "NBM",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "NBP",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "NBU",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "provider": "PMA",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         }
       ]
     }
   ],
   "generated_files": {
-    "data/snapshot.json": "181f3688518d33cb8dd12497181abc6a8efb45c1546cd0444451c3b2184d18a3",
-    "data/history.json": "787738906ba9b2c9f120cc808a3a31b597c26a5cb79a2623979ea85591d359fe"
+    "data/snapshot.json": "de0a682dbe3c1df8bbbbc80297afac4a6e580a2b9eb80c6359cd58a64aeb013e",
+    "data/history.json": "39290775fc26a55bf6d15e249c23b758c0185ec754ac50f7bbe313d764779a4c"
   },
   "raw_policy": "Only bounded public ECB statistical XML retained; other responses have metadata/hash only, not an implied redistribution permission."
 }
