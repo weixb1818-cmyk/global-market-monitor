@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:45:40.338694+00:00",
+  "generated_at": "2026-12-31T02:15:50.333611+00:00",
   "timezone": "Asia/Tokyo",
   "indicators": [
     {
@@ -167,11 +167,11 @@
       "unit": "点",
       "kind": "price",
       "calendar": "nyse",
-      "value": 7393.4,
-      "change_1": -0.3446570076439226,
-      "change_20": 0.6626519967378064,
-      "as_of": "2026-12-29",
-      "observation_count": 119,
+      "value": 7331.44,
+      "change_1": -0.8380447426082682,
+      "change_20": -0.9826855028227222,
+      "as_of": "2026-12-30",
+      "observation_count": 120,
       "source": "FRED / SP500",
       "status": "ok",
       "error": null,
@@ -318,16 +318,16 @@
       "series_definition": "em-hg00y-completed-session-v1",
       "source_url": "https://quote.eastmoney.com/globalfuture/HG00Y.html",
       "quote_note": "东方财富HG00Y期货序列，换月规则由供数方维护、尚未核实；历史失败时仅累积纽约17:00末笔快照，非官方结算；不足21期不判断趋势。",
-      "value": 5.477,
-      "change_1": -0.6439909297052182,
-      "change_20": -2.405559515324296,
-      "as_of": "2026-12-28",
+      "value": 5.44,
+      "change_1": -0.6755523096585669,
+      "change_20": -1.9112874143526803,
+      "as_of": "2026-12-29",
       "observation_count": 120,
       "source": "东方财富 / 101.HG00Y / COMEX铜日线；供数方换月序列",
-      "status": "error",
-      "error": "铜快照不是已完成交易时段，拒绝把盘中价格当收盘",
+      "status": "ok",
+      "error": null,
       "warning": "换月口径未完全核实；跨换月历史变化谨慎解读",
-      "interpretation": "本轮获取失败或状态未核实；仅保留历史，截至2026-12-28"
+      "interpretation": "近20期震荡，换月口径未完全核实，跨期变化谨慎解读"
     },
     {
       "id": "btc",
@@ -2924,8 +2924,8 @@
       "observations": 120,
       "unique_dates": 120,
       "ascending": true,
-      "first_date": "2026-07-13",
-      "last_date": "2026-12-28",
+      "first_date": "2026-07-14",
+      "last_date": "2026-12-29",
       "expected_cme_sessions": 120,
       "missing_sessions": [],
       "unexpected_dates": [],
@@ -6047,14 +6047,14 @@
       "2027-11-11"
     ]
   },
-  "sources_failed": 1,
+  "sources_failed": 0,
   "update_context": {
     "event": "workflow_dispatch",
     "schedule": null,
-    "run_url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/52873000969",
+    "run_url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/52884804464",
     "origin": "host_cron",
-    "planned_at": "2026-12-31T08:45:00+08:00",
-    "requested_at": "2026-12-31T00:45:01.319759+00:00",
-    "dispatch_id": "2026-12-31_0845-6832a778e6c5"
+    "planned_at": "2026-12-31T10:15:00+08:00",
+    "requested_at": "2026-12-31T02:15:01.294154+00:00",
+    "dispatch_id": "2026-12-31_1015-5bb3bdd046d8"
   }
 }

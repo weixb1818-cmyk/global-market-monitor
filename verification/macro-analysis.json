@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:46:32.161411+00:00",
+  "generated_at": "2026-12-31T02:16:47.873050+00:00",
   "thresholds": {
     "dxy_pct": 1.0,
     "real_bp": 15,
@@ -18,7 +18,7 @@
     "macro_date_gap_days": 3
   },
   "thresholds_sha256": "fbe8f2bd1bb11b5f5e92701c4c4613ebd51cb2acbed114d50f3c686c5a84bd1c",
-  "history_sha256": "4f262a23c969e3462bc0da988db8889a781b5e78a3dab883203d7be7a3e5b9e6",
+  "history_sha256": "78568bcbace8ad17749f1532c402a79292218d0c38d2cf1b5f440f7df58fc953",
   "strict_archived_availability": {
     "method": "Earliest archived snapshot each Beijing day; available=max(generated_at, Git commit time). New status boundary applied to then-archived inputs. No backfilled historical series used to create old signals.",
     "signals": [
@@ -1224,9 +1224,14 @@
               "max_close_drawdown_pct": -2.4769173019640878
             },
             "20": {
-              "status": "pending",
-              "available_closes": 20,
-              "needed_closes": 21
+              "status": "mature",
+              "entry_date": "2026-12-01",
+              "end_date": "2026-12-30",
+              "entry_value": 7404.2,
+              "end_value": 7331.44,
+              "return_pct": -0.9826855028227222,
+              "max_adverse_from_entry_pct": -6.897976823964768,
+              "max_close_drawdown_pct": -6.920353552129487
             }
           },
           "nasdaq100": {
@@ -1321,9 +1326,14 @@
               "max_close_drawdown_pct": -2.4769173019640878
             },
             "20": {
-              "status": "pending",
-              "available_closes": 20,
-              "needed_closes": 21
+              "status": "mature",
+              "entry_date": "2026-12-01",
+              "end_date": "2026-12-30",
+              "entry_value": 7404.2,
+              "end_value": 7331.44,
+              "return_pct": -0.9826855028227222,
+              "max_adverse_from_entry_pct": -6.897976823964768,
+              "max_close_drawdown_pct": -6.920353552129487
             }
           },
           "nasdaq100": {
@@ -1409,12 +1419,12 @@
           "sp500": {
             "5": {
               "status": "pending",
-              "available_closes": 2,
+              "available_closes": 3,
               "needed_closes": 6
             },
             "20": {
               "status": "pending",
-              "available_closes": 2,
+              "available_closes": 3,
               "needed_closes": 21
             }
           },
@@ -1486,12 +1496,12 @@
           "sp500": {
             "5": {
               "status": "pending",
-              "available_closes": 1,
+              "available_closes": 2,
               "needed_closes": 6
             },
             "20": {
               "status": "pending",
-              "available_closes": 1,
+              "available_closes": 2,
               "needed_closes": 21
             }
           },
@@ -1563,12 +1573,12 @@
           "sp500": {
             "5": {
               "status": "pending",
-              "available_closes": 0,
+              "available_closes": 1,
               "needed_closes": 6
             },
             "20": {
               "status": "pending",
-              "available_closes": 0,
+              "available_closes": 1,
               "needed_closes": 21
             }
           },
@@ -1676,7 +1686,7 @@
         }
       }
     ],
-    "mature_outcomes": 68,
+    "mature_outcomes": 70,
     "limitation": "Before snapshot archival there is no publication-vintage evidence for all five inputs. Daily close drawdown is not intraday drawdown; next complete close is a reference, not an executable trade."
   },
   "descriptive_current_vintage": {
@@ -1691,10 +1701,10 @@
             "asset": "sp500",
             "horizon": 5,
             "state": "中性/信号分歧",
-            "n_daily_overlapping": 43,
+            "n_daily_overlapping": 44,
             "n_state_transitions": 8,
-            "mean_max_drawdown_pct": -2.002348779146797,
-            "median_max_drawdown_pct": -1.3415002595202674,
+            "mean_max_drawdown_pct": -1.9872695653575,
+            "median_max_drawdown_pct": -1.3401818159689993,
             "label_drawdown_threshold_pct": -3.0,
             "risk_event_count": 8
           },
@@ -1746,12 +1756,12 @@
             "asset": "sp500",
             "horizon": 20,
             "state": "中性/信号分歧",
-            "n_daily_overlapping": 37,
+            "n_daily_overlapping": 38,
             "n_state_transitions": 7,
-            "mean_max_drawdown_pct": -4.445544743362391,
+            "mean_max_drawdown_pct": -4.510671290961525,
             "median_max_drawdown_pct": -2.528489063219963,
             "label_drawdown_threshold_pct": -5.0,
-            "risk_event_count": 13
+            "risk_event_count": 14
           },
           {
             "asset": "sp500",
@@ -9587,9 +9597,14 @@
                   "max_close_drawdown_pct": -2.4769173019640878
                 },
                 "20": {
-                  "status": "pending",
-                  "available_closes": 20,
-                  "needed_closes": 21
+                  "status": "mature",
+                  "entry_date": "2026-12-01",
+                  "end_date": "2026-12-30",
+                  "entry_value": 7404.2,
+                  "end_value": 7331.44,
+                  "return_pct": -0.9826855028227222,
+                  "max_adverse_from_entry_pct": -6.897976823964768,
+                  "max_close_drawdown_pct": -6.920353552129487
                 }
               },
               "nasdaq100": {
@@ -9671,7 +9686,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 19,
+                  "available_closes": 20,
                   "needed_closes": 21
                 }
               },
@@ -9754,7 +9769,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 18,
+                  "available_closes": 19,
                   "needed_closes": 21
                 }
               },
@@ -9837,7 +9852,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 17,
+                  "available_closes": 18,
                   "needed_closes": 21
                 }
               },
@@ -9920,7 +9935,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 16,
+                  "available_closes": 17,
                   "needed_closes": 21
                 }
               },
@@ -10003,7 +10018,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 15,
+                  "available_closes": 16,
                   "needed_closes": 21
                 }
               },
@@ -10086,7 +10101,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 14,
+                  "available_closes": 15,
                   "needed_closes": 21
                 }
               },
@@ -10169,7 +10184,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 13,
+                  "available_closes": 14,
                   "needed_closes": 21
                 }
               },
@@ -10252,7 +10267,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 12,
+                  "available_closes": 13,
                   "needed_closes": 21
                 }
               },
@@ -10330,7 +10345,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 11,
+                  "available_closes": 12,
                   "needed_closes": 21
                 }
               },
@@ -10408,7 +10423,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 10,
+                  "available_closes": 11,
                   "needed_closes": 21
                 }
               },
@@ -10486,7 +10501,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 9,
+                  "available_closes": 10,
                   "needed_closes": 21
                 }
               },
@@ -10564,7 +10579,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 8,
+                  "available_closes": 9,
                   "needed_closes": 21
                 }
               },
@@ -10642,7 +10657,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 7,
+                  "available_closes": 8,
                   "needed_closes": 21
                 }
               },
@@ -10720,7 +10735,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 6,
+                  "available_closes": 7,
                   "needed_closes": 21
                 }
               },
@@ -10787,13 +10802,18 @@
             "outcomes": {
               "sp500": {
                 "5": {
-                  "status": "pending",
-                  "available_closes": 5,
-                  "needed_closes": 6
+                  "status": "mature",
+                  "entry_date": "2026-12-22",
+                  "end_date": "2026-12-30",
+                  "entry_value": 7318.07,
+                  "end_value": 7331.44,
+                  "return_pct": 0.1826984437153456,
+                  "max_adverse_from_entry_pct": 0,
+                  "max_close_drawdown_pct": -1.3388633724177312
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 5,
+                  "available_closes": 6,
                   "needed_closes": 21
                 }
               },
@@ -10856,12 +10876,12 @@
               "sp500": {
                 "5": {
                   "status": "pending",
-                  "available_closes": 4,
+                  "available_closes": 5,
                   "needed_closes": 6
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 4,
+                  "available_closes": 5,
                   "needed_closes": 21
                 }
               },
@@ -10924,12 +10944,12 @@
               "sp500": {
                 "5": {
                   "status": "pending",
-                  "available_closes": 3,
+                  "available_closes": 4,
                   "needed_closes": 6
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 3,
+                  "available_closes": 4,
                   "needed_closes": 21
                 }
               },
@@ -10992,12 +11012,12 @@
               "sp500": {
                 "5": {
                   "status": "pending",
-                  "available_closes": 2,
+                  "available_closes": 3,
                   "needed_closes": 6
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 2,
+                  "available_closes": 3,
                   "needed_closes": 21
                 }
               },
@@ -11055,12 +11075,12 @@
               "sp500": {
                 "5": {
                   "status": "pending",
-                  "available_closes": 1,
+                  "available_closes": 2,
                   "needed_closes": 6
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 1,
+                  "available_closes": 2,
                   "needed_closes": 21
                 }
               },
@@ -11099,10 +11119,10 @@
             "asset": "sp500",
             "horizon": 5,
             "state": "中性/信号分歧",
-            "n_daily_overlapping": 23,
+            "n_daily_overlapping": 24,
             "n_state_transitions": 11,
-            "mean_max_drawdown_pct": -1.9942557796653375,
-            "median_max_drawdown_pct": -1.2872866217651269,
+            "mean_max_drawdown_pct": -1.9669477626966871,
+            "median_max_drawdown_pct": -1.313074997091429,
             "label_drawdown_threshold_pct": -3.0,
             "risk_event_count": 4
           },
@@ -11154,12 +11174,12 @@
             "asset": "sp500",
             "horizon": 20,
             "state": "中性/信号分歧",
-            "n_daily_overlapping": 20,
-            "n_state_transitions": 9,
-            "mean_max_drawdown_pct": -3.643571880445236,
+            "n_daily_overlapping": 21,
+            "n_state_transitions": 10,
+            "mean_max_drawdown_pct": -3.7996091029063908,
             "median_max_drawdown_pct": -2.528489063219963,
             "label_drawdown_threshold_pct": -5.0,
-            "risk_event_count": 6
+            "risk_event_count": 7
           },
           {
             "asset": "sp500",
@@ -18879,9 +18899,14 @@
                   "max_close_drawdown_pct": -2.4769173019640878
                 },
                 "20": {
-                  "status": "pending",
-                  "available_closes": 20,
-                  "needed_closes": 21
+                  "status": "mature",
+                  "entry_date": "2026-12-01",
+                  "end_date": "2026-12-30",
+                  "entry_value": 7404.2,
+                  "end_value": 7331.44,
+                  "return_pct": -0.9826855028227222,
+                  "max_adverse_from_entry_pct": -6.897976823964768,
+                  "max_close_drawdown_pct": -6.920353552129487
                 }
               },
               "nasdaq100": {
@@ -18963,7 +18988,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 19,
+                  "available_closes": 20,
                   "needed_closes": 21
                 }
               },
@@ -19042,7 +19067,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 18,
+                  "available_closes": 19,
                   "needed_closes": 21
                 }
               },
@@ -19121,7 +19146,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 17,
+                  "available_closes": 18,
                   "needed_closes": 21
                 }
               },
@@ -19204,7 +19229,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 16,
+                  "available_closes": 17,
                   "needed_closes": 21
                 }
               },
@@ -19287,7 +19312,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 15,
+                  "available_closes": 16,
                   "needed_closes": 21
                 }
               },
@@ -19370,7 +19395,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 14,
+                  "available_closes": 15,
                   "needed_closes": 21
                 }
               },
@@ -19449,7 +19474,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 13,
+                  "available_closes": 14,
                   "needed_closes": 21
                 }
               },
@@ -19528,7 +19553,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 12,
+                  "available_closes": 13,
                   "needed_closes": 21
                 }
               },
@@ -19606,7 +19631,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 11,
+                  "available_closes": 12,
                   "needed_closes": 21
                 }
               },
@@ -19684,7 +19709,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 10,
+                  "available_closes": 11,
                   "needed_closes": 21
                 }
               },
@@ -19762,7 +19787,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 9,
+                  "available_closes": 10,
                   "needed_closes": 21
                 }
               },
@@ -19836,7 +19861,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 8,
+                  "available_closes": 9,
                   "needed_closes": 21
                 }
               },
@@ -19910,7 +19935,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 7,
+                  "available_closes": 8,
                   "needed_closes": 21
                 }
               },
@@ -19988,7 +20013,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 6,
+                  "available_closes": 7,
                   "needed_closes": 21
                 }
               },
@@ -20055,13 +20080,18 @@
             "outcomes": {
               "sp500": {
                 "5": {
-                  "status": "pending",
-                  "available_closes": 5,
-                  "needed_closes": 6
+                  "status": "mature",
+                  "entry_date": "2026-12-22",
+                  "end_date": "2026-12-30",
+                  "entry_value": 7318.07,
+                  "end_value": 7331.44,
+                  "return_pct": 0.1826984437153456,
+                  "max_adverse_from_entry_pct": 0,
+                  "max_close_drawdown_pct": -1.3388633724177312
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 5,
+                  "available_closes": 6,
                   "needed_closes": 21
                 }
               },
@@ -20124,12 +20154,12 @@
               "sp500": {
                 "5": {
                   "status": "pending",
-                  "available_closes": 4,
+                  "available_closes": 5,
                   "needed_closes": 6
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 4,
+                  "available_closes": 5,
                   "needed_closes": 21
                 }
               },
@@ -20188,12 +20218,12 @@
               "sp500": {
                 "5": {
                   "status": "pending",
-                  "available_closes": 3,
+                  "available_closes": 4,
                   "needed_closes": 6
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 3,
+                  "available_closes": 4,
                   "needed_closes": 21
                 }
               },
@@ -20256,12 +20286,12 @@
               "sp500": {
                 "5": {
                   "status": "pending",
-                  "available_closes": 2,
+                  "available_closes": 3,
                   "needed_closes": 6
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 2,
+                  "available_closes": 3,
                   "needed_closes": 21
                 }
               },
@@ -20319,12 +20349,12 @@
               "sp500": {
                 "5": {
                   "status": "pending",
-                  "available_closes": 1,
+                  "available_closes": 2,
                   "needed_closes": 6
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 1,
+                  "available_closes": 2,
                   "needed_closes": 21
                 }
               },
