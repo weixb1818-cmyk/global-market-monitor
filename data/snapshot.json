@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:15:52.157900+00:00",
+  "generated_at": "2027-01-01T00:45:46.179007+00:00",
   "timezone": "Asia/Tokyo",
   "indicators": [
     {
@@ -318,16 +318,16 @@
       "series_definition": "em-hg00y-completed-session-v1",
       "source_url": "https://quote.eastmoney.com/globalfuture/HG00Y.html",
       "quote_note": "东方财富HG00Y期货序列，换月规则由供数方维护、尚未核实；历史失败时仅累积纽约17:00末笔快照，非官方结算；不足21期不判断趋势。",
-      "value": 5.44,
-      "change_1": -0.6755523096585669,
-      "change_20": -1.9112874143526803,
-      "as_of": "2026-12-29",
+      "value": 5.51,
+      "change_1": 1.2867647058823373,
+      "change_20": -1.4928041476714005,
+      "as_of": "2026-12-30",
       "observation_count": 120,
       "source": "东方财富 / 101.HG00Y / COMEX铜日线；供数方换月序列",
-      "status": "error",
-      "error": "铜历史完整性异常：缺少CME交易日：2026-12-30",
+      "status": "ok",
+      "error": null,
       "warning": "换月口径未完全核实；跨换月历史变化谨慎解读",
-      "interpretation": "本轮获取失败或状态未核实；仅保留历史，截至2026-12-29"
+      "interpretation": "近20期震荡，换月口径未完全核实，跨期变化谨慎解读"
     },
     {
       "id": "btc",
@@ -338,10 +338,10 @@
       "unit": "USD",
       "kind": "price",
       "calendar": "crypto",
-      "value": 49962.02764672835,
-      "change_1": 4.0019074136472765,
-      "change_20": 6.5298972011656575,
-      "as_of": "2026-12-30",
+      "value": 49330.542998565,
+      "change_1": -1.2639291836361255,
+      "change_20": 5.0767830490453525,
+      "as_of": "2026-12-31",
       "observation_count": 120,
       "source": "CoinGecko / UTC 00:00",
       "status": "ok",
@@ -2944,8 +2944,8 @@
       "observations": 120,
       "unique_dates": 120,
       "ascending": true,
-      "first_date": "2026-07-14",
-      "last_date": "2026-12-29",
+      "first_date": "2026-07-15",
+      "last_date": "2026-12-30",
       "expected_cme_sessions": 120,
       "missing_sessions": [],
       "unexpected_dates": [],
@@ -6067,14 +6067,14 @@
       "2027-11-11"
     ]
   },
-  "sources_failed": 1,
+  "sources_failed": 0,
   "update_context": {
     "event": "workflow_dispatch",
     "schedule": null,
-    "run_url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/53060719531",
+    "run_url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/53064247829",
     "origin": "host_cron",
-    "planned_at": "2027-01-01T08:15:00+08:00",
-    "requested_at": "2027-01-01T00:15:01.721810+00:00",
-    "dispatch_id": "2027-01-01_0815-bbdadf852f92"
+    "planned_at": "2027-01-01T08:45:00+08:00",
+    "requested_at": "2027-01-01T00:45:01.591412+00:00",
+    "dispatch_id": "2027-01-01_0845-a3466d48140c"
   }
 }
