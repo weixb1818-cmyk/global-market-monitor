@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T00:15:46.776527+00:00",
+  "generated_at": "2027-01-02T00:45:44.923269+00:00",
   "timezone": "Asia/Tokyo",
   "indicators": [
     {
@@ -339,15 +339,15 @@
       "unit": "USD",
       "kind": "price",
       "calendar": "crypto",
-      "value": 49330.542998565,
-      "change_1": -1.2639291836361255,
-      "change_20": 5.0767830490453525,
-      "as_of": "2026-12-31",
+      "value": 47342.683435352636,
+      "change_1": -4.029672982253995,
+      "change_20": -0.5695222380007525,
+      "as_of": "2027-01-01",
       "observation_count": 120,
       "source": "CoinGecko / UTC 00:00",
       "status": "ok",
       "error": null,
-      "interpretation": "近20期上涨，关注价格波动"
+      "interpretation": "近20期震荡，关注价格波动"
     },
     {
       "id": "eth",
@@ -6077,10 +6077,10 @@
   "update_context": {
     "event": "workflow_dispatch",
     "schedule": null,
-    "run_url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/53221518061",
+    "run_url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/53224838812",
     "origin": "host_cron",
-    "planned_at": "2027-01-02T08:15:00+08:00",
-    "requested_at": "2027-01-02T00:15:01.267535+00:00",
-    "dispatch_id": "2027-01-02_0815-de8e71b09cc2"
+    "planned_at": "2027-01-02T08:45:00+08:00",
+    "requested_at": "2027-01-02T00:45:01.432551+00:00",
+    "dispatch_id": "2027-01-02_0845-b24e3dc2c68a"
   }
 }
