@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T00:45:44.923269+00:00",
+  "generated_at": "2027-01-02T02:15:38.658359+00:00",
   "timezone": "Asia/Tokyo",
   "indicators": [
     {
@@ -319,16 +319,16 @@
       "series_definition": "em-hg00y-completed-session-v1",
       "source_url": "https://quote.eastmoney.com/globalfuture/HG00Y.html",
       "quote_note": "东方财富HG00Y期货序列，换月规则由供数方维护、尚未核实；历史失败时仅累积纽约17:00末笔快照，非官方结算；不足21期不判断趋势。",
-      "value": 5.51,
-      "change_1": 1.2867647058823373,
-      "change_20": -1.4928041476714005,
-      "as_of": "2026-12-30",
+      "value": 6.026,
+      "change_1": 9.364791288566243,
+      "change_20": 6.4852447428874305,
+      "as_of": "2026-12-31",
       "observation_count": 120,
       "source": "东方财富 / 101.HG00Y / COMEX铜日线；供数方换月序列",
-      "status": "error",
-      "error": "数据源网络请求失败",
+      "status": "ok",
+      "error": null,
       "warning": "换月口径未完全核实；跨换月历史变化谨慎解读",
-      "interpretation": "本轮获取失败或状态未核实；仅保留历史，截至2026-12-30"
+      "interpretation": "近20期上涨，换月口径未完全核实，跨期变化谨慎解读"
     },
     {
       "id": "btc",
@@ -2946,8 +2946,8 @@
       "observations": 120,
       "unique_dates": 120,
       "ascending": true,
-      "first_date": "2026-07-15",
-      "last_date": "2026-12-30",
+      "first_date": "2026-07-16",
+      "last_date": "2026-12-31",
       "expected_cme_sessions": 120,
       "missing_sessions": [],
       "unexpected_dates": [],
@@ -6073,14 +6073,14 @@
       "2028-11-10"
     ]
   },
-  "sources_failed": 1,
+  "sources_failed": 0,
   "update_context": {
     "event": "workflow_dispatch",
     "schedule": null,
-    "run_url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/53224838812",
+    "run_url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/53234480749",
     "origin": "host_cron",
-    "planned_at": "2027-01-02T08:45:00+08:00",
-    "requested_at": "2027-01-02T00:45:01.432551+00:00",
-    "dispatch_id": "2027-01-02_0845-b24e3dc2c68a"
+    "planned_at": "2027-01-02T10:15:00+08:00",
+    "requested_at": "2027-01-02T02:15:01.434977+00:00",
+    "dispatch_id": "2027-01-02_1015-fb1964f145a5"
   }
 }
