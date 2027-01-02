@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:46:38.949813+00:00",
+  "generated_at": "2027-01-02T00:16:42.308375+00:00",
   "thresholds": {
     "dxy_pct": 1.0,
     "real_bp": 15,
@@ -18,7 +18,7 @@
     "macro_date_gap_days": 3
   },
   "thresholds_sha256": "fbe8f2bd1bb11b5f5e92701c4c4613ebd51cb2acbed114d50f3c686c5a84bd1c",
-  "history_sha256": "e29c9d7be04e4dc29cddb78ae809b42d641fb4b07487c800b6a55b8c69eba713",
+  "history_sha256": "b3170a9b179b67fa6eb40af120f79d31ae2fec055dc47d60c84ca7231280cf6a",
   "strict_archived_availability": {
     "method": "Earliest archived snapshot each Beijing day; available=max(generated_at, Git commit time). New status boundary applied to then-archived inputs. No backfilled historical series used to create old signals.",
     "signals": [
@@ -1441,12 +1441,12 @@
           "nasdaq100": {
             "5": {
               "status": "pending",
-              "available_closes": 3,
+              "available_closes": 4,
               "needed_closes": 6
             },
             "20": {
               "status": "pending",
-              "available_closes": 3,
+              "available_closes": 4,
               "needed_closes": 21
             }
           },
@@ -1518,12 +1518,12 @@
           "nasdaq100": {
             "5": {
               "status": "pending",
-              "available_closes": 2,
+              "available_closes": 3,
               "needed_closes": 6
             },
             "20": {
               "status": "pending",
-              "available_closes": 2,
+              "available_closes": 3,
               "needed_closes": 21
             }
           },
@@ -1595,12 +1595,12 @@
           "nasdaq100": {
             "5": {
               "status": "pending",
-              "available_closes": 1,
+              "available_closes": 2,
               "needed_closes": 6
             },
             "20": {
               "status": "pending",
-              "available_closes": 1,
+              "available_closes": 2,
               "needed_closes": 21
             }
           },
@@ -1672,12 +1672,12 @@
           "nasdaq100": {
             "5": {
               "status": "pending",
-              "available_closes": 0,
+              "available_closes": 1,
               "needed_closes": 6
             },
             "20": {
               "status": "pending",
-              "available_closes": 0,
+              "available_closes": 1,
               "needed_closes": 21
             }
           },
@@ -1798,17 +1798,6 @@
           {
             "asset": "sp500",
             "horizon": 5,
-            "state": "数据不足：暂不判断",
-            "n_daily_overlapping": 1,
-            "n_state_transitions": 1,
-            "mean_max_drawdown_pct": -2.0237235847205826,
-            "median_max_drawdown_pct": -2.0237235847205826,
-            "label_drawdown_threshold_pct": -3.0,
-            "risk_event_count": 0
-          },
-          {
-            "asset": "sp500",
-            "horizon": 5,
             "state": "有限风险提示",
             "n_daily_overlapping": 1,
             "n_state_transitions": 1,
@@ -1853,17 +1842,6 @@
           {
             "asset": "sp500",
             "horizon": 20,
-            "state": "数据不足：暂不判断",
-            "n_daily_overlapping": 1,
-            "n_state_transitions": 1,
-            "mean_max_drawdown_pct": -2.6579082676090104,
-            "median_max_drawdown_pct": -2.6579082676090104,
-            "label_drawdown_threshold_pct": -5.0,
-            "risk_event_count": 0
-          },
-          {
-            "asset": "sp500",
-            "horizon": 20,
             "state": "有限风险提示",
             "n_daily_overlapping": 1,
             "n_state_transitions": 1,
@@ -1898,23 +1876,12 @@
             "asset": "nasdaq100",
             "horizon": 5,
             "state": "中性/信号分歧",
-            "n_daily_overlapping": 43,
+            "n_daily_overlapping": 44,
             "n_state_transitions": 8,
-            "mean_max_drawdown_pct": -2.883687179177633,
-            "median_max_drawdown_pct": -1.5861809856308473,
+            "mean_max_drawdown_pct": -2.8781372557776304,
+            "median_max_drawdown_pct": -1.593579431523462,
             "label_drawdown_threshold_pct": -3.0,
             "risk_event_count": 14
-          },
-          {
-            "asset": "nasdaq100",
-            "horizon": 5,
-            "state": "数据不足：暂不判断",
-            "n_daily_overlapping": 1,
-            "n_state_transitions": 1,
-            "mean_max_drawdown_pct": -2.896308730409347,
-            "median_max_drawdown_pct": -2.896308730409347,
-            "label_drawdown_threshold_pct": -3.0,
-            "risk_event_count": 0
           },
           {
             "asset": "nasdaq100",
@@ -1953,23 +1920,12 @@
             "asset": "nasdaq100",
             "horizon": 20,
             "state": "中性/信号分歧",
-            "n_daily_overlapping": 37,
+            "n_daily_overlapping": 38,
             "n_state_transitions": 7,
-            "mean_max_drawdown_pct": -5.436032022139248,
+            "mean_max_drawdown_pct": -5.472398904919041,
             "median_max_drawdown_pct": -2.3740990690098718,
             "label_drawdown_threshold_pct": -5.0,
-            "risk_event_count": 14
-          },
-          {
-            "asset": "nasdaq100",
-            "horizon": 20,
-            "state": "数据不足：暂不判断",
-            "n_daily_overlapping": 1,
-            "n_state_transitions": 1,
-            "mean_max_drawdown_pct": -3.527796705944919,
-            "median_max_drawdown_pct": -3.527796705944919,
-            "label_drawdown_threshold_pct": -5.0,
-            "risk_event_count": 0
+            "risk_event_count": 15
           },
           {
             "asset": "nasdaq100",
@@ -2018,17 +1974,6 @@
           {
             "asset": "btc",
             "horizon": 5,
-            "state": "数据不足：暂不判断",
-            "n_daily_overlapping": 1,
-            "n_state_transitions": 1,
-            "mean_max_drawdown_pct": -3.4626946739398923,
-            "median_max_drawdown_pct": -3.4626946739398923,
-            "label_drawdown_threshold_pct": -3.0,
-            "risk_event_count": 1
-          },
-          {
-            "asset": "btc",
-            "horizon": 5,
             "state": "有限风险提示",
             "n_daily_overlapping": 1,
             "n_state_transitions": 1,
@@ -2069,17 +2014,6 @@
             "median_max_drawdown_pct": -6.982683383797106,
             "label_drawdown_threshold_pct": -5.0,
             "risk_event_count": 30
-          },
-          {
-            "asset": "btc",
-            "horizon": 20,
-            "state": "数据不足：暂不判断",
-            "n_daily_overlapping": 1,
-            "n_state_transitions": 1,
-            "mean_max_drawdown_pct": -6.982683383797106,
-            "median_max_drawdown_pct": -6.982683383797106,
-            "label_drawdown_threshold_pct": -5.0,
-            "risk_event_count": 1
           },
           {
             "asset": "btc",
@@ -2490,95 +2424,6 @@
           }
         },
         "daily": [
-          {
-            "signal_at": "2026-08-13T08:15:00+08:00",
-            "state": "数据不足：暂不判断",
-            "mode": "insufficient",
-            "state_transition": true,
-            "signals": [],
-            "uncertainty": "无法可靠判断；仅展示本轮获取成功且仍有效的绝对风险水平",
-            "input_dates": {
-              "dxy": "2026-08-11",
-              "real10y": "2026-08-11",
-              "hy": "2026-08-11",
-              "vix": "2026-08-11",
-              "us2y": "2026-08-11",
-              "spread10y2y": "2026-08-11",
-              "spread10y3m": "2026-08-11"
-            },
-            "curve_changes_bp": {
-              "spread10y2y": 7.9999999999999964,
-              "spread10y3m": 7.000000000000006
-            },
-            "outcomes": {
-              "sp500": {
-                "5": {
-                  "status": "mature",
-                  "entry_date": "2026-08-13",
-                  "end_date": "2026-08-20",
-                  "entry_value": 7798.99,
-                  "end_value": 7641.16,
-                  "return_pct": -2.0237235847205826,
-                  "max_adverse_from_entry_pct": -2.0237235847205826,
-                  "max_close_drawdown_pct": -2.0237235847205826
-                },
-                "20": {
-                  "status": "mature",
-                  "entry_date": "2026-08-13",
-                  "end_date": "2026-09-11",
-                  "entry_value": 7798.99,
-                  "end_value": 7656.98,
-                  "return_pct": -1.8208768058428082,
-                  "max_adverse_from_entry_pct": -2.6579082676090104,
-                  "max_close_drawdown_pct": -2.6579082676090104
-                }
-              },
-              "nasdaq100": {
-                "5": {
-                  "status": "mature",
-                  "entry_date": "2026-08-13",
-                  "end_date": "2026-08-20",
-                  "entry_value": 30084.5,
-                  "end_value": 29213.16,
-                  "return_pct": -2.896308730409347,
-                  "max_adverse_from_entry_pct": -2.896308730409347,
-                  "max_close_drawdown_pct": -2.896308730409347
-                },
-                "20": {
-                  "status": "mature",
-                  "entry_date": "2026-08-13",
-                  "end_date": "2026-09-11",
-                  "entry_value": 30084.5,
-                  "end_value": 29368.44,
-                  "return_pct": -2.380162542172881,
-                  "max_adverse_from_entry_pct": -3.527796705944919,
-                  "max_close_drawdown_pct": -3.527796705944919
-                }
-              },
-              "btc": {
-                "5": {
-                  "status": "mature",
-                  "entry_date": "2026-09-03",
-                  "end_date": "2026-09-08",
-                  "entry_value": 81264.70153038795,
-                  "end_value": 78450.75303870205,
-                  "return_pct": -3.4626946739398923,
-                  "max_adverse_from_entry_pct": -3.4626946739398923,
-                  "max_close_drawdown_pct": -3.4626946739398923
-                },
-                "20": {
-                  "status": "mature",
-                  "entry_date": "2026-09-03",
-                  "end_date": "2026-09-23",
-                  "entry_value": 81264.70153038795,
-                  "end_value": 84382.39990356649,
-                  "return_pct": 3.8364730497566946,
-                  "max_adverse_from_entry_pct": -6.982683383797106,
-                  "max_close_drawdown_pct": -6.982683383797106
-                }
-              }
-            }
-          },
           {
             "signal_at": "2026-08-14T08:15:00+08:00",
             "state": "有限风险提示",
@@ -9701,9 +9546,14 @@
                   "max_close_drawdown_pct": -4.189672300775893
                 },
                 "20": {
-                  "status": "pending",
-                  "available_closes": 20,
-                  "needed_closes": 21
+                  "status": "mature",
+                  "entry_date": "2026-12-02",
+                  "end_date": "2026-12-31",
+                  "entry_value": 27367.56,
+                  "end_value": 27264.36,
+                  "return_pct": -0.37708878687029435,
+                  "max_adverse_from_entry_pct": -5.989134581234135,
+                  "max_close_drawdown_pct": -6.817973567771396
                 }
               },
               "btc": {
@@ -9785,7 +9635,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 19,
+                  "available_closes": 20,
                   "needed_closes": 21
                 }
               },
@@ -9868,7 +9718,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 18,
+                  "available_closes": 19,
                   "needed_closes": 21
                 }
               },
@@ -9951,7 +9801,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 17,
+                  "available_closes": 18,
                   "needed_closes": 21
                 }
               },
@@ -10034,7 +9884,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 16,
+                  "available_closes": 17,
                   "needed_closes": 21
                 }
               },
@@ -10117,7 +9967,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 15,
+                  "available_closes": 16,
                   "needed_closes": 21
                 }
               },
@@ -10200,7 +10050,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 14,
+                  "available_closes": 15,
                   "needed_closes": 21
                 }
               },
@@ -10283,7 +10133,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 13,
+                  "available_closes": 14,
                   "needed_closes": 21
                 }
               },
@@ -10366,7 +10216,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 12,
+                  "available_closes": 13,
                   "needed_closes": 21
                 }
               },
@@ -10444,7 +10294,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 11,
+                  "available_closes": 12,
                   "needed_closes": 21
                 }
               },
@@ -10522,7 +10372,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 10,
+                  "available_closes": 11,
                   "needed_closes": 21
                 }
               },
@@ -10600,7 +10450,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 9,
+                  "available_closes": 10,
                   "needed_closes": 21
                 }
               },
@@ -10678,7 +10528,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 8,
+                  "available_closes": 9,
                   "needed_closes": 21
                 }
               },
@@ -10756,7 +10606,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 7,
+                  "available_closes": 8,
                   "needed_closes": 21
                 }
               },
@@ -10834,7 +10684,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 6,
+                  "available_closes": 7,
                   "needed_closes": 21
                 }
               },
@@ -10896,13 +10746,18 @@
               },
               "nasdaq100": {
                 "5": {
-                  "status": "pending",
-                  "available_closes": 5,
-                  "needed_closes": 6
+                  "status": "mature",
+                  "entry_date": "2026-12-23",
+                  "end_date": "2026-12-31",
+                  "entry_value": 27865.04,
+                  "end_value": 27264.36,
+                  "return_pct": -2.1556760729573687,
+                  "max_adverse_from_entry_pct": -2.1556760729573687,
+                  "max_close_drawdown_pct": -2.639490549577528
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 5,
+                  "available_closes": 6,
                   "needed_closes": 21
                 }
               },
@@ -10965,12 +10820,12 @@
               "nasdaq100": {
                 "5": {
                   "status": "pending",
-                  "available_closes": 4,
+                  "available_closes": 5,
                   "needed_closes": 6
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 4,
+                  "available_closes": 5,
                   "needed_closes": 21
                 }
               },
@@ -11033,12 +10888,12 @@
               "nasdaq100": {
                 "5": {
                   "status": "pending",
-                  "available_closes": 3,
+                  "available_closes": 4,
                   "needed_closes": 6
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 3,
+                  "available_closes": 4,
                   "needed_closes": 21
                 }
               },
@@ -11096,12 +10951,12 @@
               "nasdaq100": {
                 "5": {
                   "status": "pending",
-                  "available_closes": 2,
+                  "available_closes": 3,
                   "needed_closes": 6
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 2,
+                  "available_closes": 3,
                   "needed_closes": 21
                 }
               },
@@ -11159,12 +11014,12 @@
               "nasdaq100": {
                 "5": {
                   "status": "pending",
-                  "available_closes": 1,
+                  "available_closes": 2,
                   "needed_closes": 6
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 1,
+                  "available_closes": 2,
                   "needed_closes": 21
                 }
               },
@@ -11191,10 +11046,10 @@
             "asset": "sp500",
             "horizon": 5,
             "state": "中性/信号分歧",
-            "n_daily_overlapping": 24,
+            "n_daily_overlapping": 23,
             "n_state_transitions": 11,
-            "mean_max_drawdown_pct": -1.9669477626966871,
-            "median_max_drawdown_pct": -1.313074997091429,
+            "mean_max_drawdown_pct": -1.9941411324000098,
+            "median_max_drawdown_pct": -1.2872866217651269,
             "label_drawdown_threshold_pct": -3.0,
             "risk_event_count": 4
           },
@@ -11202,10 +11057,10 @@
             "asset": "sp500",
             "horizon": 5,
             "state": "数据不足：暂不判断",
-            "n_daily_overlapping": 35,
+            "n_daily_overlapping": 34,
             "n_state_transitions": 18,
-            "mean_max_drawdown_pct": -1.9605324623294387,
-            "median_max_drawdown_pct": -1.2872866217651269,
+            "mean_max_drawdown_pct": -1.95867389990617,
+            "median_max_drawdown_pct": -1.2478585079196247,
             "label_drawdown_threshold_pct": -3.0,
             "risk_event_count": 7
           },
@@ -11213,10 +11068,10 @@
             "asset": "sp500",
             "horizon": 5,
             "state": "有限风险提示",
-            "n_daily_overlapping": 2,
-            "n_state_transitions": 2,
-            "mean_max_drawdown_pct": -1.422043198689954,
-            "median_max_drawdown_pct": -1.422043198689954,
+            "n_daily_overlapping": 3,
+            "n_state_transitions": 3,
+            "mean_max_drawdown_pct": -1.3951955523000585,
+            "median_max_drawdown_pct": -1.3735180188533702,
             "label_drawdown_threshold_pct": -3.0,
             "risk_event_count": 0
           },
@@ -11246,9 +11101,9 @@
             "asset": "sp500",
             "horizon": 20,
             "state": "中性/信号分歧",
-            "n_daily_overlapping": 21,
+            "n_daily_overlapping": 20,
             "n_state_transitions": 10,
-            "mean_max_drawdown_pct": -3.7996091029063908,
+            "mean_max_drawdown_pct": -3.88505544410062,
             "median_max_drawdown_pct": -2.528489063219963,
             "label_drawdown_threshold_pct": -5.0,
             "risk_event_count": 7
@@ -11257,10 +11112,10 @@
             "asset": "sp500",
             "horizon": 20,
             "state": "数据不足：暂不判断",
-            "n_daily_overlapping": 29,
+            "n_daily_overlapping": 28,
             "n_state_transitions": 15,
-            "mean_max_drawdown_pct": -5.030396751115723,
-            "median_max_drawdown_pct": -3.0548937002889187,
+            "mean_max_drawdown_pct": -5.115128482669535,
+            "median_max_drawdown_pct": -4.127879739974127,
             "label_drawdown_threshold_pct": -5.0,
             "risk_event_count": 14
           },
@@ -11268,10 +11123,10 @@
             "asset": "sp500",
             "horizon": 20,
             "state": "有限风险提示",
-            "n_daily_overlapping": 2,
-            "n_state_transitions": 2,
-            "mean_max_drawdown_pct": -4.188859146278661,
-            "median_max_drawdown_pct": -4.188859146278661,
+            "n_daily_overlapping": 3,
+            "n_state_transitions": 3,
+            "mean_max_drawdown_pct": -3.4894668571930425,
+            "median_max_drawdown_pct": -2.090682279021805,
             "label_drawdown_threshold_pct": -5.0,
             "risk_event_count": 1
           },
@@ -11303,19 +11158,19 @@
             "state": "中性/信号分歧",
             "n_daily_overlapping": 24,
             "n_state_transitions": 11,
-            "mean_max_drawdown_pct": -2.7301180104807687,
+            "mean_max_drawdown_pct": -2.705048208121465,
             "median_max_drawdown_pct": -1.7739739606287386,
             "label_drawdown_threshold_pct": -3.0,
-            "risk_event_count": 7
+            "risk_event_count": 6
           },
           {
             "asset": "nasdaq100",
             "horizon": 5,
             "state": "数据不足：暂不判断",
-            "n_daily_overlapping": 35,
+            "n_daily_overlapping": 34,
             "n_state_transitions": 18,
-            "mean_max_drawdown_pct": -2.926872200764024,
-            "median_max_drawdown_pct": -1.903880902354671,
+            "mean_max_drawdown_pct": -2.9277711263626913,
+            "median_max_drawdown_pct": -1.7507954598259379,
             "label_drawdown_threshold_pct": -3.0,
             "risk_event_count": 11
           },
@@ -11323,12 +11178,12 @@
             "asset": "nasdaq100",
             "horizon": 5,
             "state": "有限风险提示",
-            "n_daily_overlapping": 2,
-            "n_state_transitions": 2,
-            "mean_max_drawdown_pct": -2.0289607002974774,
-            "median_max_drawdown_pct": -2.0289607002974774,
+            "n_daily_overlapping": 3,
+            "n_state_transitions": 3,
+            "mean_max_drawdown_pct": -2.4330290689319245,
+            "median_max_drawdown_pct": -2.591721629684418,
             "label_drawdown_threshold_pct": -3.0,
-            "risk_event_count": 0
+            "risk_event_count": 1
           },
           {
             "asset": "nasdaq100",
@@ -11358,18 +11213,18 @@
             "state": "中性/信号分歧",
             "n_daily_overlapping": 21,
             "n_state_transitions": 10,
-            "mean_max_drawdown_pct": -4.418734149059544,
+            "mean_max_drawdown_pct": -4.575510210025724,
             "median_max_drawdown_pct": -2.3740990690098718,
             "label_drawdown_threshold_pct": -5.0,
-            "risk_event_count": 7
+            "risk_event_count": 8
           },
           {
             "asset": "nasdaq100",
             "horizon": 20,
             "state": "数据不足：暂不判断",
-            "n_daily_overlapping": 29,
+            "n_daily_overlapping": 28,
             "n_state_transitions": 15,
-            "mean_max_drawdown_pct": -7.784911293591748,
+            "mean_max_drawdown_pct": -7.93695110029342,
             "median_max_drawdown_pct": -7.26079266119215,
             "label_drawdown_threshold_pct": -5.0,
             "risk_event_count": 19
@@ -11378,10 +11233,10 @@
             "asset": "nasdaq100",
             "horizon": 20,
             "state": "有限风险提示",
-            "n_daily_overlapping": 2,
-            "n_state_transitions": 2,
-            "mean_max_drawdown_pct": -4.207841792534301,
-            "median_max_drawdown_pct": -4.207841792534301,
+            "n_daily_overlapping": 3,
+            "n_state_transitions": 3,
+            "mean_max_drawdown_pct": -3.9804532908500687,
+            "median_max_drawdown_pct": -3.525676287481605,
             "label_drawdown_threshold_pct": -5.0,
             "risk_event_count": 1
           },
@@ -11411,34 +11266,34 @@
             "asset": "btc",
             "horizon": 5,
             "state": "中性/信号分歧",
-            "n_daily_overlapping": 25,
+            "n_daily_overlapping": 24,
             "n_state_transitions": 11,
-            "mean_max_drawdown_pct": -5.524459461085243,
+            "mean_max_drawdown_pct": -5.610366327216299,
             "median_max_drawdown_pct": -3.4626946739398923,
             "label_drawdown_threshold_pct": -3.0,
-            "risk_event_count": 18
+            "risk_event_count": 17
           },
           {
             "asset": "btc",
             "horizon": 5,
             "state": "数据不足：暂不判断",
-            "n_daily_overlapping": 36,
+            "n_daily_overlapping": 35,
             "n_state_transitions": 19,
-            "mean_max_drawdown_pct": -3.746019920400966,
-            "median_max_drawdown_pct": -3.3835132038474605,
+            "mean_max_drawdown_pct": -3.754114927442711,
+            "median_max_drawdown_pct": -3.304331733755028,
             "label_drawdown_threshold_pct": -3.0,
-            "risk_event_count": 20
+            "risk_event_count": 19
           },
           {
             "asset": "btc",
             "horizon": 5,
             "state": "有限风险提示",
-            "n_daily_overlapping": 2,
-            "n_state_transitions": 2,
-            "mean_max_drawdown_pct": -2.546100080180663,
-            "median_max_drawdown_pct": -2.546100080180663,
+            "n_daily_overlapping": 3,
+            "n_state_transitions": 3,
+            "mean_max_drawdown_pct": -2.8516316114337394,
+            "median_max_drawdown_pct": -3.304331733755028,
             "label_drawdown_threshold_pct": -3.0,
-            "risk_event_count": 1
+            "risk_event_count": 2
           },
           {
             "asset": "btc",
@@ -11466,34 +11321,34 @@
             "asset": "btc",
             "horizon": 20,
             "state": "中性/信号分歧",
-            "n_daily_overlapping": 22,
+            "n_daily_overlapping": 21,
             "n_state_transitions": 10,
-            "mean_max_drawdown_pct": -13.742154783203993,
+            "mean_max_drawdown_pct": -14.06403437365194,
             "median_max_drawdown_pct": -6.982683383797106,
             "label_drawdown_threshold_pct": -5.0,
-            "risk_event_count": 17
+            "risk_event_count": 16
           },
           {
             "asset": "btc",
             "horizon": 20,
             "state": "数据不足：暂不判断",
-            "n_daily_overlapping": 33,
+            "n_daily_overlapping": 32,
             "n_state_transitions": 17,
-            "mean_max_drawdown_pct": -11.50886204760098,
-            "median_max_drawdown_pct": -7.425408662185474,
+            "mean_max_drawdown_pct": -11.65030513084485,
+            "median_max_drawdown_pct": -7.5100513533550854,
             "label_drawdown_threshold_pct": -5.0,
-            "risk_event_count": 30
+            "risk_event_count": 29
           },
           {
             "asset": "btc",
             "horizon": 20,
             "state": "有限风险提示",
-            "n_daily_overlapping": 2,
-            "n_state_transitions": 2,
-            "mean_max_drawdown_pct": -15.908938183776966,
-            "median_max_drawdown_pct": -15.908938183776966,
+            "n_daily_overlapping": 3,
+            "n_state_transitions": 3,
+            "mean_max_drawdown_pct": -12.933519917117012,
+            "median_max_drawdown_pct": -6.982683383797106,
             "label_drawdown_threshold_pct": -5.0,
-            "risk_event_count": 1
+            "risk_event_count": 2
           },
           {
             "asset": "btc",
@@ -11520,72 +11375,72 @@
         ],
         "first_cases": {
           "no_warning_no_drawdown": {
-            "signal_at": "2026-08-17T08:15:00+08:00",
+            "signal_at": "2026-08-18T08:15:00+08:00",
             "state": "中性/信号分歧",
             "mode": "full",
             "state_transition": true,
             "signals": [
-              "美元 -0.77% · 2026-08-13",
-              "实际利率 +4bp · 2026-08-13",
-              "HY +0bp · 2026-08-13 / VIX -2.1点 · 2026-08-13"
+              "美元 -1.11% · 2026-08-14",
+              "实际利率 +10bp · 2026-08-14",
+              "HY -6bp · 2026-08-14 / VIX -4.5点 · 2026-08-14"
             ],
             "uncertainty": "信用利差暂未显著恶化",
             "input_dates": {
-              "dxy": "2026-08-13",
-              "real10y": "2026-08-13",
-              "hy": "2026-08-13",
-              "vix": "2026-08-13",
-              "us2y": "2026-08-13",
-              "spread10y2y": "2026-08-13",
-              "spread10y3m": "2026-08-13"
+              "dxy": "2026-08-14",
+              "real10y": "2026-08-14",
+              "hy": "2026-08-14",
+              "vix": "2026-08-14",
+              "us2y": "2026-08-14",
+              "spread10y2y": "2026-08-14",
+              "spread10y3m": "2026-08-14"
             },
             "curve_changes_bp": {
-              "spread10y2y": 7.000000000000001,
-              "spread10y3m": 3.0000000000000027
+              "spread10y2y": 14.000000000000002,
+              "spread10y3m": 12.0
             },
             "outcomes": {
               "sp500": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-17",
-                  "end_date": "2026-08-24",
-                  "entry_value": 7745.06,
-                  "end_value": 7652.86,
-                  "return_pct": -1.1904362264462898,
-                  "max_adverse_from_entry_pct": -1.3415002595202674,
-                  "max_close_drawdown_pct": -1.3415002595202674
+                  "entry_date": "2026-08-18",
+                  "end_date": "2026-08-25",
+                  "entry_value": 7691.76,
+                  "end_value": 7677.28,
+                  "return_pct": -0.18825340364234666,
+                  "max_adverse_from_entry_pct": -0.6578468386949199,
+                  "max_close_drawdown_pct": -0.8668937905910501
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-17",
-                  "end_date": "2026-09-15",
-                  "entry_value": 7745.06,
-                  "end_value": 7585.73,
-                  "return_pct": -2.057182255528045,
-                  "max_adverse_from_entry_pct": -2.057182255528045,
-                  "max_close_drawdown_pct": -2.090682279021805
+                  "entry_date": "2026-08-18",
+                  "end_date": "2026-09-16",
+                  "entry_value": 7691.76,
+                  "end_value": 7551.81,
+                  "return_pct": -1.8194795469437364,
+                  "max_adverse_from_entry_pct": -1.8194795469437364,
+                  "max_close_drawdown_pct": -2.528489063219963
                 }
               },
               "nasdaq100": {
                 "5": {
                   "status": "mature",
-                  "entry_date": "2026-08-17",
-                  "end_date": "2026-08-24",
-                  "entry_value": 29995.38,
-                  "end_value": 29023.18,
-                  "return_pct": -3.2411658062008186,
-                  "max_adverse_from_entry_pct": -3.2411658062008186,
-                  "max_close_drawdown_pct": -3.2411658062008186
+                  "entry_date": "2026-08-18",
+                  "end_date": "2026-08-25",
+                  "entry_value": 29490.96,
+                  "end_value": 29209.23,
+                  "return_pct": -0.955309694903117,
+                  "max_adverse_from_entry_pct": -1.5861809856308473,
+                  "max_close_drawdown_pct": -1.5861809856308473
                 },
                 "20": {
                   "status": "mature",
-                  "entry_date": "2026-08-17",
-                  "end_date": "2026-09-15",
-                  "entry_value": 29995.38,
-                  "end_value": 28937.84,
-                  "return_pct": -3.525676287481605,
-                  "max_adverse_from_entry_pct": -3.525676287481605,
-                  "max_close_drawdown_pct": -3.525676287481605
+                  "entry_date": "2026-08-18",
+                  "end_date": "2026-09-16",
+                  "entry_value": 29490.96,
+                  "end_value": 28945.06,
+                  "return_pct": -1.851075719474704,
+                  "max_adverse_from_entry_pct": -1.8755577980506533,
+                  "max_close_drawdown_pct": -2.3740990690098718
                 }
               },
               "btc": {
@@ -11894,99 +11749,10 @@
         },
         "daily": [
           {
-            "signal_at": "2026-08-13T08:15:00+08:00",
-            "state": "数据不足：暂不判断",
-            "mode": "insufficient",
-            "state_transition": true,
-            "signals": [],
-            "uncertainty": "无法可靠判断；仅展示本轮获取成功且仍有效的绝对风险水平",
-            "input_dates": {
-              "dxy": "2026-08-07",
-              "real10y": "2026-08-07",
-              "hy": "2026-08-07",
-              "vix": "2026-08-07",
-              "us2y": "2026-08-07",
-              "spread10y2y": "2026-08-07",
-              "spread10y3m": "2026-08-07"
-            },
-            "curve_changes_bp": {
-              "spread10y2y": null,
-              "spread10y3m": null
-            },
-            "outcomes": {
-              "sp500": {
-                "5": {
-                  "status": "mature",
-                  "entry_date": "2026-08-13",
-                  "end_date": "2026-08-20",
-                  "entry_value": 7798.99,
-                  "end_value": 7641.16,
-                  "return_pct": -2.0237235847205826,
-                  "max_adverse_from_entry_pct": -2.0237235847205826,
-                  "max_close_drawdown_pct": -2.0237235847205826
-                },
-                "20": {
-                  "status": "mature",
-                  "entry_date": "2026-08-13",
-                  "end_date": "2026-09-11",
-                  "entry_value": 7798.99,
-                  "end_value": 7656.98,
-                  "return_pct": -1.8208768058428082,
-                  "max_adverse_from_entry_pct": -2.6579082676090104,
-                  "max_close_drawdown_pct": -2.6579082676090104
-                }
-              },
-              "nasdaq100": {
-                "5": {
-                  "status": "mature",
-                  "entry_date": "2026-08-13",
-                  "end_date": "2026-08-20",
-                  "entry_value": 30084.5,
-                  "end_value": 29213.16,
-                  "return_pct": -2.896308730409347,
-                  "max_adverse_from_entry_pct": -2.896308730409347,
-                  "max_close_drawdown_pct": -2.896308730409347
-                },
-                "20": {
-                  "status": "mature",
-                  "entry_date": "2026-08-13",
-                  "end_date": "2026-09-11",
-                  "entry_value": 30084.5,
-                  "end_value": 29368.44,
-                  "return_pct": -2.380162542172881,
-                  "max_adverse_from_entry_pct": -3.527796705944919,
-                  "max_close_drawdown_pct": -3.527796705944919
-                }
-              },
-              "btc": {
-                "5": {
-                  "status": "mature",
-                  "entry_date": "2026-09-03",
-                  "end_date": "2026-09-08",
-                  "entry_value": 81264.70153038795,
-                  "end_value": 78450.75303870205,
-                  "return_pct": -3.4626946739398923,
-                  "max_adverse_from_entry_pct": -3.4626946739398923,
-                  "max_close_drawdown_pct": -3.4626946739398923
-                },
-                "20": {
-                  "status": "mature",
-                  "entry_date": "2026-09-03",
-                  "end_date": "2026-09-23",
-                  "entry_value": 81264.70153038795,
-                  "end_value": 84382.39990356649,
-                  "return_pct": 3.8364730497566946,
-                  "max_adverse_from_entry_pct": -6.982683383797106,
-                  "max_close_drawdown_pct": -6.982683383797106
-                }
-              }
-            }
-          },
-          {
             "signal_at": "2026-08-14T08:15:00+08:00",
             "state": "数据不足：暂不判断",
             "mode": "insufficient",
-            "state_transition": false,
+            "state_transition": true,
             "signals": [],
             "uncertainty": "无法可靠判断；仅展示本轮获取成功且仍有效的绝对风险水平",
             "input_dates": {
@@ -12073,15 +11839,15 @@
           },
           {
             "signal_at": "2026-08-17T08:15:00+08:00",
-            "state": "中性/信号分歧",
-            "mode": "full",
+            "state": "有限风险提示",
+            "mode": "limited",
             "state_transition": true,
             "signals": [
-              "美元 -0.77% · 2026-08-13",
               "实际利率 +4bp · 2026-08-13",
-              "HY +0bp · 2026-08-13 / VIX -2.1点 · 2026-08-13"
+              "HY +0bp · 2026-08-13",
+              "VIX -2.1点 · 2026-08-13"
             ],
-            "uncertainty": "信用利差暂未显著恶化",
+            "uncertainty": "DXY异常、缺失或过期，结论不完整；不判断美元相关整体金融条件",
             "input_dates": {
               "dxy": "2026-08-13",
               "real10y": "2026-08-13",
@@ -12168,7 +11934,7 @@
             "signal_at": "2026-08-18T08:15:00+08:00",
             "state": "中性/信号分歧",
             "mode": "full",
-            "state_transition": false,
+            "state_transition": true,
             "signals": [
               "美元 -1.11% · 2026-08-14",
               "实际利率 +10bp · 2026-08-14",
@@ -18992,9 +18758,14 @@
                   "max_close_drawdown_pct": -4.189672300775893
                 },
                 "20": {
-                  "status": "pending",
-                  "available_closes": 20,
-                  "needed_closes": 21
+                  "status": "mature",
+                  "entry_date": "2026-12-02",
+                  "end_date": "2026-12-31",
+                  "entry_value": 27367.56,
+                  "end_value": 27264.36,
+                  "return_pct": -0.37708878687029435,
+                  "max_adverse_from_entry_pct": -5.989134581234135,
+                  "max_close_drawdown_pct": -6.817973567771396
                 }
               },
               "btc": {
@@ -19072,7 +18843,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 19,
+                  "available_closes": 20,
                   "needed_closes": 21
                 }
               },
@@ -19151,7 +18922,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 18,
+                  "available_closes": 19,
                   "needed_closes": 21
                 }
               },
@@ -19234,7 +19005,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 17,
+                  "available_closes": 18,
                   "needed_closes": 21
                 }
               },
@@ -19317,7 +19088,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 16,
+                  "available_closes": 17,
                   "needed_closes": 21
                 }
               },
@@ -19400,7 +19171,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 15,
+                  "available_closes": 16,
                   "needed_closes": 21
                 }
               },
@@ -19479,7 +19250,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 14,
+                  "available_closes": 15,
                   "needed_closes": 21
                 }
               },
@@ -19558,7 +19329,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 13,
+                  "available_closes": 14,
                   "needed_closes": 21
                 }
               },
@@ -19641,7 +19412,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 12,
+                  "available_closes": 13,
                   "needed_closes": 21
                 }
               },
@@ -19719,7 +19490,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 11,
+                  "available_closes": 12,
                   "needed_closes": 21
                 }
               },
@@ -19797,7 +19568,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 10,
+                  "available_closes": 11,
                   "needed_closes": 21
                 }
               },
@@ -19871,7 +19642,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 9,
+                  "available_closes": 10,
                   "needed_closes": 21
                 }
               },
@@ -19945,7 +19716,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 8,
+                  "available_closes": 9,
                   "needed_closes": 21
                 }
               },
@@ -20023,7 +19794,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 7,
+                  "available_closes": 8,
                   "needed_closes": 21
                 }
               },
@@ -20101,7 +19872,7 @@
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 6,
+                  "available_closes": 7,
                   "needed_closes": 21
                 }
               },
@@ -20163,13 +19934,18 @@
               },
               "nasdaq100": {
                 "5": {
-                  "status": "pending",
-                  "available_closes": 5,
-                  "needed_closes": 6
+                  "status": "mature",
+                  "entry_date": "2026-12-23",
+                  "end_date": "2026-12-31",
+                  "entry_value": 27865.04,
+                  "end_value": 27264.36,
+                  "return_pct": -2.1556760729573687,
+                  "max_adverse_from_entry_pct": -2.1556760729573687,
+                  "max_close_drawdown_pct": -2.639490549577528
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 5,
+                  "available_closes": 6,
                   "needed_closes": 21
                 }
               },
@@ -20228,12 +20004,12 @@
               "nasdaq100": {
                 "5": {
                   "status": "pending",
-                  "available_closes": 4,
+                  "available_closes": 5,
                   "needed_closes": 6
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 4,
+                  "available_closes": 5,
                   "needed_closes": 21
                 }
               },
@@ -20296,12 +20072,12 @@
               "nasdaq100": {
                 "5": {
                   "status": "pending",
-                  "available_closes": 3,
+                  "available_closes": 4,
                   "needed_closes": 6
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 3,
+                  "available_closes": 4,
                   "needed_closes": 21
                 }
               },
@@ -20359,12 +20135,12 @@
               "nasdaq100": {
                 "5": {
                   "status": "pending",
-                  "available_closes": 2,
+                  "available_closes": 3,
                   "needed_closes": 6
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 2,
+                  "available_closes": 3,
                   "needed_closes": 21
                 }
               },
@@ -20422,12 +20198,12 @@
               "nasdaq100": {
                 "5": {
                   "status": "pending",
-                  "available_closes": 1,
+                  "available_closes": 2,
                   "needed_closes": 6
                 },
                 "20": {
                   "status": "pending",
-                  "available_closes": 1,
+                  "available_closes": 2,
                   "needed_closes": 21
                 }
               },

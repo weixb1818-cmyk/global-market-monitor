@@ -1,144 +1,11 @@
 {
-  "checked_at": "2027-01-01T00:45:54.029029+00:00",
+  "checked_at": "2027-01-02T00:16:00.478692+00:00",
   "planned_beijing": "08:15",
   "window_days": 10,
   "observed_days": 10,
   "ten_days_observed": true,
   "ten_days_update_deploy_success": false,
   "records": [
-    {
-      "date": "2026-12-23",
-      "planned_at": "2026-12-23T08:15:00+08:00",
-      "status": "observed",
-      "runs": [
-        {
-          "run_id": 51289583934,
-          "url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/51289583934",
-          "event": "schedule",
-          "head_sha": "7cd9664ce3a99b21917ae7dc1b0e94a03b45a774",
-          "trigger_origin": "github_schedule",
-          "display_title": "schedule | 15 2 * * *",
-          "created_at": "2026-12-23T08:43:42Z",
-          "started_at": "2026-12-23T08:43:42Z",
-          "completed_at": "2026-12-23T08:44:20Z",
-          "conclusion": "failure",
-          "job_conclusions": {
-            "gate": "success",
-            "update": "failure",
-            "deploy": "skipped"
-          },
-          "source_all_success": null,
-          "matched_cron": null,
-          "delay_seconds": 30522.0,
-          "timing_note": "Includes native schedule, host cron and separately labelled diagnostic dispatches. Arrival grouped by actual Beijing date; delay relative to that date primary 08:15 target, not proof of nominal schedule date or backup cron. Completed time from last job, not updated_at. Source success unknown unless read against per-run evidence."
-        },
-        {
-          "run_id": 51267303096,
-          "url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/51267303096",
-          "event": "schedule",
-          "head_sha": "7cd9664ce3a99b21917ae7dc1b0e94a03b45a774",
-          "trigger_origin": "github_schedule",
-          "display_title": "schedule | 45 0 * * *",
-          "created_at": "2026-12-23T06:35:32Z",
-          "started_at": "2026-12-23T06:35:32Z",
-          "completed_at": "2026-12-23T06:36:15Z",
-          "conclusion": "failure",
-          "job_conclusions": {
-            "gate": "success",
-            "update": "failure",
-            "deploy": "skipped"
-          },
-          "source_all_success": null,
-          "matched_cron": null,
-          "delay_seconds": 22832.0,
-          "timing_note": "Includes native schedule, host cron and separately labelled diagnostic dispatches. Arrival grouped by actual Beijing date; delay relative to that date primary 08:15 target, not proof of nominal schedule date or backup cron. Completed time from last job, not updated_at. Source success unknown unless read against per-run evidence."
-        },
-        {
-          "run_id": 51262415639,
-          "url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/51262415639",
-          "event": "schedule",
-          "head_sha": "7cd9664ce3a99b21917ae7dc1b0e94a03b45a774",
-          "trigger_origin": "github_schedule",
-          "display_title": "schedule | 15 0 * * *",
-          "created_at": "2026-12-23T06:06:12Z",
-          "started_at": "2026-12-23T06:06:12Z",
-          "completed_at": "2026-12-23T06:06:47Z",
-          "conclusion": "failure",
-          "job_conclusions": {
-            "gate": "success",
-            "update": "failure",
-            "deploy": "skipped"
-          },
-          "source_all_success": null,
-          "matched_cron": null,
-          "delay_seconds": 21072.0,
-          "timing_note": "Includes native schedule, host cron and separately labelled diagnostic dispatches. Arrival grouped by actual Beijing date; delay relative to that date primary 08:15 target, not proof of nominal schedule date or backup cron. Completed time from last job, not updated_at. Source success unknown unless read against per-run evidence."
-        },
-        {
-          "run_id": 51226172317,
-          "url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/51226172317",
-          "event": "workflow_dispatch",
-          "head_sha": "7cd9664ce3a99b21917ae7dc1b0e94a03b45a774",
-          "trigger_origin": "host_cron",
-          "display_title": "host_cron | 2026-12-23_1015-9081ad9020e7",
-          "created_at": "2026-12-23T02:15:04Z",
-          "started_at": "2026-12-23T02:15:04Z",
-          "completed_at": "2026-12-23T02:15:46Z",
-          "conclusion": "failure",
-          "job_conclusions": {
-            "gate": "success",
-            "update": "failure",
-            "deploy": "skipped"
-          },
-          "source_all_success": null,
-          "matched_cron": null,
-          "delay_seconds": 7204.0,
-          "timing_note": "Includes native schedule, host cron and separately labelled diagnostic dispatches. Arrival grouped by actual Beijing date; delay relative to that date primary 08:15 target, not proof of nominal schedule date or backup cron. Completed time from last job, not updated_at. Source success unknown unless read against per-run evidence."
-        },
-        {
-          "run_id": 51211377295,
-          "url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/51211377295",
-          "event": "workflow_dispatch",
-          "head_sha": "7cd9664ce3a99b21917ae7dc1b0e94a03b45a774",
-          "trigger_origin": "host_cron",
-          "display_title": "host_cron | 2026-12-23_0845-268d33340c48",
-          "created_at": "2026-12-23T00:45:05Z",
-          "started_at": "2026-12-23T00:45:05Z",
-          "completed_at": "2026-12-23T00:45:44Z",
-          "conclusion": "failure",
-          "job_conclusions": {
-            "gate": "success",
-            "update": "failure",
-            "deploy": "skipped"
-          },
-          "source_all_success": null,
-          "matched_cron": null,
-          "delay_seconds": 1805.0,
-          "timing_note": "Includes native schedule, host cron and separately labelled diagnostic dispatches. Arrival grouped by actual Beijing date; delay relative to that date primary 08:15 target, not proof of nominal schedule date or backup cron. Completed time from last job, not updated_at. Source success unknown unless read against per-run evidence."
-        },
-        {
-          "run_id": 51206125087,
-          "url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/51206125087",
-          "event": "workflow_dispatch",
-          "head_sha": "7cd9664ce3a99b21917ae7dc1b0e94a03b45a774",
-          "trigger_origin": "host_cron",
-          "display_title": "host_cron | 2026-12-23_0815-98fded733195",
-          "created_at": "2026-12-23T00:15:05Z",
-          "started_at": "2026-12-23T00:15:05Z",
-          "completed_at": "2026-12-23T00:15:43Z",
-          "conclusion": "failure",
-          "job_conclusions": {
-            "gate": "success",
-            "update": "failure",
-            "deploy": "skipped"
-          },
-          "source_all_success": null,
-          "matched_cron": null,
-          "delay_seconds": 5.0,
-          "timing_note": "Includes native schedule, host cron and separately labelled diagnostic dispatches. Arrival grouped by actual Beijing date; delay relative to that date primary 08:15 target, not proof of nominal schedule date or backup cron. Completed time from last job, not updated_at. Source success unknown unless read against per-run evidence."
-        }
-      ]
-    },
     {
       "date": "2026-12-24",
       "planned_at": "2026-12-24T08:15:00+08:00",
@@ -1146,6 +1013,69 @@
       "status": "observed",
       "runs": [
         {
+          "run_id": 53120699580,
+          "url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/53120699580",
+          "event": "schedule",
+          "head_sha": "a4c3ba7b7c2c4ce965be28aeb2a7506416eafa72",
+          "trigger_origin": "github_schedule",
+          "display_title": "schedule | 15 2 * * *",
+          "created_at": "2027-01-01T09:40:56Z",
+          "started_at": "2027-01-01T09:40:56Z",
+          "completed_at": "2027-01-01T09:41:04Z",
+          "conclusion": "success",
+          "job_conclusions": {
+            "gate": "success",
+            "update": "skipped",
+            "deploy": "skipped"
+          },
+          "source_all_success": null,
+          "matched_cron": null,
+          "delay_seconds": 33956.0,
+          "timing_note": "Includes native schedule, host cron and separately labelled diagnostic dispatches. Arrival grouped by actual Beijing date; delay relative to that date primary 08:15 target, not proof of nominal schedule date or backup cron. Completed time from last job, not updated_at. Source success unknown unless read against per-run evidence."
+        },
+        {
+          "run_id": 53108349118,
+          "url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/53108349118",
+          "event": "schedule",
+          "head_sha": "a4c3ba7b7c2c4ce965be28aeb2a7506416eafa72",
+          "trigger_origin": "github_schedule",
+          "display_title": "schedule | 45 0 * * *",
+          "created_at": "2027-01-01T07:41:43Z",
+          "started_at": "2027-01-01T07:41:43Z",
+          "completed_at": "2027-01-01T07:41:50Z",
+          "conclusion": "success",
+          "job_conclusions": {
+            "gate": "success",
+            "update": "skipped",
+            "deploy": "skipped"
+          },
+          "source_all_success": null,
+          "matched_cron": null,
+          "delay_seconds": 26803.0,
+          "timing_note": "Includes native schedule, host cron and separately labelled diagnostic dispatches. Arrival grouped by actual Beijing date; delay relative to that date primary 08:15 target, not proof of nominal schedule date or backup cron. Completed time from last job, not updated_at. Source success unknown unless read against per-run evidence."
+        },
+        {
+          "run_id": 53103934623,
+          "url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/53103934623",
+          "event": "schedule",
+          "head_sha": "a4c3ba7b7c2c4ce965be28aeb2a7506416eafa72",
+          "trigger_origin": "github_schedule",
+          "display_title": "schedule | 15 0 * * *",
+          "created_at": "2027-01-01T06:59:50Z",
+          "started_at": "2027-01-01T06:59:50Z",
+          "completed_at": "2027-01-01T06:59:57Z",
+          "conclusion": "success",
+          "job_conclusions": {
+            "gate": "success",
+            "update": "skipped",
+            "deploy": "skipped"
+          },
+          "source_all_success": null,
+          "matched_cron": null,
+          "delay_seconds": 24290.0,
+          "timing_note": "Includes native schedule, host cron and separately labelled diagnostic dispatches. Arrival grouped by actual Beijing date; delay relative to that date primary 08:15 target, not proof of nominal schedule date or backup cron. Completed time from last job, not updated_at. Source success unknown unless read against per-run evidence."
+        },
+        {
           "run_id": 53064247829,
           "url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/53064247829",
           "event": "workflow_dispatch",
@@ -1154,11 +1084,12 @@
           "display_title": "host_cron | 2027-01-01_0845-a3466d48140c",
           "created_at": "2027-01-01T00:45:04Z",
           "started_at": "2027-01-01T00:45:04Z",
-          "completed_at": "2027-01-01T00:45:15Z",
-          "conclusion": null,
+          "completed_at": "2027-01-01T00:48:24Z",
+          "conclusion": "success",
           "job_conclusions": {
             "gate": "success",
-            "update": null
+            "update": "success",
+            "deploy": "success"
           },
           "source_all_success": null,
           "matched_cron": null,
@@ -1184,6 +1115,33 @@
           "source_all_success": null,
           "matched_cron": null,
           "delay_seconds": 5.0,
+          "timing_note": "Includes native schedule, host cron and separately labelled diagnostic dispatches. Arrival grouped by actual Beijing date; delay relative to that date primary 08:15 target, not proof of nominal schedule date or backup cron. Completed time from last job, not updated_at. Source success unknown unless read against per-run evidence."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "planned_at": "2027-01-02T08:15:00+08:00",
+      "status": "observed",
+      "runs": [
+        {
+          "run_id": 53221518061,
+          "url": "https://github.com/weixb1818-cmyk/global-market-monitor/actions/runs/53221518061",
+          "event": "workflow_dispatch",
+          "head_sha": "a4c3ba7b7c2c4ce965be28aeb2a7506416eafa72",
+          "trigger_origin": "host_cron",
+          "display_title": "host_cron | 2027-01-02_0815-de8e71b09cc2",
+          "created_at": "2027-01-02T00:15:03Z",
+          "started_at": "2027-01-02T00:15:03Z",
+          "completed_at": "2027-01-02T00:15:13Z",
+          "conclusion": null,
+          "job_conclusions": {
+            "gate": "success",
+            "update": null
+          },
+          "source_all_success": null,
+          "matched_cron": null,
+          "delay_seconds": 3.0,
           "timing_note": "Includes native schedule, host cron and separately labelled diagnostic dispatches. Arrival grouped by actual Beijing date; delay relative to that date primary 08:15 target, not proof of nominal schedule date or backup cron. Completed time from last job, not updated_at. Source success unknown unless read against per-run evidence."
         }
       ]
